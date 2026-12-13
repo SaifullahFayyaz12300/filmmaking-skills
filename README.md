@@ -15,6 +15,7 @@ that watch video and hear audio get the most from the QC checks.
 | [`hollywood-character`](skills/hollywood-character/) | Give a generated character Hollywood-level life and believable performance: identity lock, restrained acting, no fake crowd reactions. |
 | [`continuity-supervisor`](skills/continuity-supervisor/) | Remember the past across clips: subject, wardrobe, light, environment, and motion state stay continuous from shot to shot. |
 | [`streaming-editor`](skills/streaming-editor/) | Edit to streaming-platform standards: measured loudness, caption rules, invisible joins, pass/fail QC. Ships with edit-decision and QC templates. |
+| [`thumbnail-design`](skills/thumbnail-design/) | Thumbnails that earn the click: one promise, three elements maximum, readable at phone size, a three-concept A/B system. Ships with a thumbnail brief template. |
 
 Credit-saving is a headline concern of this library, not an afterthought:
 most generation credits are burned on preventable failures — drifted faces,
