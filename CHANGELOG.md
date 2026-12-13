@@ -3,6 +3,17 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.2.0] - 2026-12-13
+
+### Added
+
+- `thumbnail-design` — new skill: one promise, three elements maximum,
+  title/thumbnail pairing, phone-size pass/fail check, platform dead
+  zones, AI-generation rules (never generate the text, approve the still
+  first, reuse the identity lock, debadge), and a three-concept A/B system
+  (question / number / dramatic moment) with a results log. Ships with
+  `thumbnail-brief-template.md`.
+
 ## [0.1.0] - 2026-12-13
 
 ### Added
