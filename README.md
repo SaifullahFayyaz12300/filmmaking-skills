@@ -1,2 +1,50 @@
 # filmmaking-skills
-Reusable AI filmmaking skills — credit-saving generation, character performance, continuity supervision, streaming-grade editing. Model-agnostic.
+
+Reusable skills for AI filmmaking — the working methods behind real
+productions, packaged so any AI model can follow them.
+
+**Model-agnostic:** every skill works with any AI model that can read
+instructions — GPT/Astra, Claude, Gemini, or open models. Multimodal models
+that watch video and hear audio get the most from the QC checks.
+
+## The skills
+
+| Skill | What it does |
+|-------|--------------|
+| [`credit-saver`](skills/credit-saver/) | Make AI video with far fewer generation credits: plan first, approve cheap stills, generate once, salvage clean seconds instead of regenerating. |
+| [`hollywood-character`](skills/hollywood-character/) | Give a generated character Hollywood-level life and believable performance: identity lock, restrained acting, no fake crowd reactions. |
+| [`continuity-supervisor`](skills/continuity-supervisor/) | Remember the past across clips: subject, wardrobe, light, environment, and motion state stay continuous from shot to shot. |
+| [`streaming-editor`](skills/streaming-editor/) | Edit to streaming-platform standards: measured loudness, caption rules, invisible joins, pass/fail QC. Ships with edit-decision and QC templates. |
+
+Credit-saving is a headline concern of this library, not an afterthought:
+most generation credits are burned on preventable failures — drifted faces,
+corrupted angles, continuity breaks — and every skill here is written to
+prevent the failures that cost the most.
+
+## Using a skill
+
+Each skill is a folder containing a `SKILL.md` instruction file (plus any
+working templates). To use one:
+
+- **With [skillpack](https://github.com/SaifullahFayyaz12300/skillpack):**
+  `skillpack install github:SaifullahFayyaz12300/filmmaking-skills/skills/credit-saver`
+- **Manually:** copy the skill folder into your assistant's skills directory,
+  or paste the `SKILL.md` contents into your model's instructions.
+
+## Skill format
+
+```markdown
+---
+name: credit-saver
+description: One line saying what the skill does and when to use it.
+---
+
+# Instructions the model follows...
+```
+
+The `name` must match the folder name. `tools/check_skills.py` validates
+every skill in this repo; CI runs it on each push.
+
+## License
+
+MIT — use them, share them, build on them.
