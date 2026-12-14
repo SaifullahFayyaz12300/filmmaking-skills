@@ -83,3 +83,36 @@ Before production, estimate: shots × expected attempts. With this skill,
 target **1.2 attempts per finished shot** instead of the usual 3–5. If a
 single shot passes 3 attempts, stop and redesign the shot — the problem is
 the shot design, not luck.
+
+## Corruption angles: what generators ruin, and the safe alternative
+
+Every generator has angles it corrupts almost every time, no matter how
+the prompt is worded. Paying to rediscover them on hero shots is the
+purest credit waste there is. Design around the table instead — the
+safe alternative usually tells the same story:
+
+| Corruption angle | What goes wrong | Safe alternative |
+|------------------|-----------------|------------------|
+| Detailed rear view (vehicle/product) | Hallucinated badging, fake lettering and logos grow on blank panels | Shoot the rear chase wider/further back so detail never resolves; favour front and side angles for detail; trim the seconds where text appears |
+| Close aerial / top-down | Roof/panel colours shift, proportions stretch, markings appear | Higher, wider aerials; keep the subject small in frame; cut aerials short |
+| Interior POV | Dashboards, hands, and controls melt; push-ins inside a cabin are the most failure-prone move | Exterior tracking instead; if interior is essential, locked-off wide with no camera move |
+| Hands gripping props | Fingers merge with the object; pick-ups and hand-offs read fake | Pre-place the prop; character points, taps, or stands beside it — never grips, lifts, or hands over |
+| Faces in crowd / crowd reaction | Extra faces drift, reactions arrive late or swell on cue, crowd appears mid-clip | Keep crowds out of frame or out of earshot; one hero reaction, wide; steady murmur bed instead of cheers |
+| In-scene text (signs, screens, labels) | Gibberish lettering that draws the eye and dates the clip | Blank/debadged surfaces in generation; add real text in the edit, where it is free and exact |
+| Mirror / reflection shots | Reflected subject differs from the real one; doubles appear | Avoid mirrors and glossy reflections of the hero subject; matte surfaces |
+| Eating / drinking close-up | Food and mouths merge; chewing loops wrong | Wide shot, cut away before contact, or imply it with sound |
+| Fast multi-move camera (orbit + push + pan) | Subject morphs mid-move; geography resets | One move per clip, chain clips by end-frame |
+| Long unbroken take | Drift accumulates — face, wardrobe, light all wander | Short clips, chained; salvage clean cores |
+
+Rules for using the table:
+
+- **Test a corruption angle once, cheaply** (lowest setting, shortest
+  clip) per generator, record the result in the generation log, and
+  never pay full price to test it again.
+- **Wider and further is the universal solvent.** Most corruption needs
+  resolved detail; distance denies it detail while keeping the story.
+- **Trim before regen.** Corruption usually arrives in specific seconds
+  (text fades in, a face drifts late). The clean core is the shot.
+- When a corruption angle is unavoidable (the story needs that rear
+  chase), budget it as a known-risk shot with a planned spare — not as
+  a surprise.
