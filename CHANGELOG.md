@@ -3,6 +3,18 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.4.0] - 2026-12-14
+
+### Added
+
+- `sound-design` — new skill: the four audio layers in priority order
+  (voice, sync effects, ambience, music), the unbroken ambience bed that
+  hides clip joins, keeping good generated audio with crossfades, one hero
+  sound per beat, planned silence, fake-crowd avoidance, phone-speaker
+  checks, audio join treatments, and a listen-only QC checklist. Ships
+  with `sound-cue-template.md` (ambience beds, music plan, per-clip cue
+  sheet, silence beats).
+
 ## [0.3.0] - 2026-12-14
 
 ### Added
