@@ -65,3 +65,7 @@ Keep a shot log: shot number, prompt used, take accepted, trims applied,
 known defects kept on purpose. When a defect is consciously kept (a mark
 visible for two seconds), record the decision so it is not re-litigated
 every review.
+
+Ships with `continuity-lock-template.md` (the lock sheet, with the verbatim
+prompt block) and `shot-log-template.md` (per-shot prompt, take, trims,
+continuity check, and defects kept on purpose).
