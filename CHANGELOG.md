@@ -3,6 +3,23 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.6.0] - 2026-12-14
+
+### Added
+
+- `vertical-framing` — new skill: compose AI video for 9:16 platforms.
+  The three frame zones (top/bottom platform dead zones, the stage),
+  reserving a fixed caption band before generating, subject placement and
+  movement that survive a narrow frame, generating vertical natively
+  versus reframing a horizontal master per shot, and a phone-preview QC
+  checklist. Ships with `vertical-frame-template.md` (zone map with pixel
+  bands, per-shot framing rows, reframe notes).
+- `continuity-supervisor` now ships `continuity-lock-template.md` (lock
+  sheet with the verbatim prompt block: subject, environment, light per
+  act, camera language, banned angles, motion state, chaining) and
+  `shot-log-template.md` (prompt, accepted take, trims, continuity check,
+  defects kept on purpose, decisions).
+
 ## [0.5.0] - 2026-12-14
 
 ### Added
