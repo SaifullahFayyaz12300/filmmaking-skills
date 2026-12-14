@@ -3,6 +3,25 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.5.0] - 2026-12-14
+
+### Added
+
+- `voice-direction` — new skill: direct AI voices that stay the same
+  person across clips. Verbatim voice lock + reference take, writing
+  lines a voice can actually say (short lines, one emotion, marked
+  stress, punctuation as direction, spell-for-the-ear), emotion by
+  intention instead of shouting, consistency rules (story order, chain
+  by ear, constant recording space, contrast lock), and when captions
+  and framing should carry what the voice cannot. Ships with
+  `voice-lock-template.md`.
+- `credit-saver` — substantially expanded with the corruption-angle
+  table: ten angles generators ruin (detailed rear badging, close
+  aerial colour shift, interior POV, prop-gripping hands, crowd faces,
+  in-scene text, mirrors, eating close-ups, multi-move camera, long
+  takes), what goes wrong in each, the safe alternative that tells the
+  same story, and rules for testing an angle once, cheaply.
+
 ## [0.4.0] - 2026-12-14
 
 ### Added
