@@ -22,6 +22,9 @@ every prompt:
 - Set — the character's home environment, described identically each time.
 
 Never paraphrase the lock between clips. Small wording changes drift the face.
+`identity-lock-template.md` in this folder is the fill-in version, with
+the verbatim lock block, reference-still record, and per-clip reject
+checklist.
 
 ## Performance rules
 
