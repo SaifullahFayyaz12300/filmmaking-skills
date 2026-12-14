@@ -12,9 +12,10 @@ that watch video and hear audio get the most from the QC checks.
 | Skill | What it does |
 |-------|--------------|
 | [`credit-saver`](skills/credit-saver/) | Make AI video with far fewer generation credits: plan first, approve cheap stills, generate once, salvage clean seconds instead of regenerating. |
-| [`hollywood-character`](skills/hollywood-character/) | Give a generated character Hollywood-level life and believable performance: identity lock, restrained acting, no fake crowd reactions. |
+| [`hollywood-character`](skills/hollywood-character/) | Give a generated character Hollywood-level life and believable performance: identity lock (with template), restrained acting, no fake crowd reactions. |
 | [`continuity-supervisor`](skills/continuity-supervisor/) | Remember the past across clips: subject, wardrobe, light, environment, and motion state stay continuous from shot to shot. |
 | [`streaming-editor`](skills/streaming-editor/) | Edit to streaming-platform standards: measured loudness, caption rules, invisible joins, pass/fail QC. Ships with edit-decision and QC templates. |
+| [`script-doctor`](skills/script-doctor/) | Fix the script before generating: two-second hook, one idea, one beat per clip, retention checks, loopable ending. Ships with a script brief template. |
 | [`thumbnail-design`](skills/thumbnail-design/) | Thumbnails that earn the click: one promise, three elements maximum, readable at phone size, a three-concept A/B system. Ships with a thumbnail brief template. |
 
 Credit-saving is a headline concern of this library, not an afterthought:
