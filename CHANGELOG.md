@@ -3,6 +3,22 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.3.0] - 2026-12-14
+
+### Added
+
+- `script-doctor` — new skill: fix a short-form script before generating
+  anything. Two-second hook rules (start mid-action, one question, write
+  the hook last), one beat and one action per generated clip, short-line
+  dialogue discipline, writing only what generates cleanly (no prop
+  handling, crowd faces, or in-scene text), a timed retention checklist,
+  common script diseases, and a 40-second four-clip worked skeleton.
+  Ships with `script-brief-template.md` (hook options, beat sheet, locks,
+  generation-risk scan).
+- `hollywood-character` now ships `identity-lock-template.md`: the
+  verbatim lock block, approved-still record, performance notes, and a
+  per-clip reject-on-sight checklist.
+
 ## [0.2.0] - 2026-12-13
 
 ### Added
