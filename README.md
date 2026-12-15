@@ -14,12 +14,13 @@ that watch video and hear audio get the most from the QC checks.
 | [`credit-saver`](skills/credit-saver/) | Make AI video with far fewer generation credits: plan first, approve cheap stills, generate once, salvage clean seconds instead of regenerating. |
 | [`hollywood-character`](skills/hollywood-character/) | Give a generated character Hollywood-level life and believable performance: identity lock (with template), restrained acting, no fake crowd reactions. |
 | [`continuity-supervisor`](skills/continuity-supervisor/) | Remember the past across clips: subject, wardrobe, light, environment, and motion state stay continuous from shot to shot. Ships with continuity-lock and shot-log templates. |
-| [`streaming-editor`](skills/streaming-editor/) | Edit to streaming-platform standards: measured loudness, caption rules, invisible joins, pass/fail QC. Ships with edit-decision and QC templates. |
+| [`streaming-editor`](skills/streaming-editor/) | Edit to streaming-platform standards: measured loudness, caption rules, invisible joins, pass/fail QC. Ships with edit-decision, caption style-card, and QC templates. |
 | [`script-doctor`](skills/script-doctor/) | Fix the script before generating: two-second hook, one idea, one beat per clip, retention checks, loopable ending. Ships with a script brief template. |
 | [`sound-design`](skills/sound-design/) | Sound that sells realism: voice on top, sync effects, one unbroken ambience bed across joins, music with a job. Ships with a sound cue sheet template. |
 | [`voice-direction`](skills/voice-direction/) | Direct AI voices that stay the same person: voice lock (with template), short-line delivery, emotion without shouting, captions that carry the rest. |
 | [`vertical-framing`](skills/vertical-framing/) | Compose for 9:16: platform dead zones, a caption band reserved before generating, subject placement, and reframing horizontal masters per shot. Ships with a frame sheet template. |
 | [`thumbnail-design`](skills/thumbnail-design/) | Thumbnails that earn the click: one promise, three elements maximum, readable at phone size, a three-concept A/B system. Ships with a thumbnail brief template. |
+| [`code-video`](skills/code-video/) | Cinematic video from code: a coding model executes the director's shot list literally — camera moves, light, exact text and timing — then frame-checks every shot pass/fail and fixes only what failed. Ships with director-brief and shot-score templates. |
 
 Credit-saving is a headline concern of this library, not an afterthought:
 most generation credits are burned on preventable failures — drifted faces,
