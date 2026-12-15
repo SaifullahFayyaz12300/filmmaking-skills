@@ -3,6 +3,28 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.7.0] - 2026-12-15
+
+### Added
+
+- `code-video` — new skill: cinematic video made from code with a coding
+  model (Claude, Gemini, or any model that writes and runs code; Remotion
+  or an equivalent frame renderer as the engine). Deliberately not a
+  promo-template skill: the director's shot list is executed literally —
+  one scene per shot, camera moves as interpolation between briefed
+  framings, light/palette/type as locked theme constants, on-screen text
+  verbatim from the brief, beat sync as frame arithmetic. Includes when
+  code beats generation (exact text, true numbers, landed timing,
+  repeatable versions, zero-credit inserts), the hybrid workflow
+  (generated clips + code exact layer), render settings, and the strict
+  improvement harness: render, extract frames, score every shot pass/fail
+  on composition/timing/text/continuity/camera, fix only failed shots,
+  re-render, repeat — capped at five rounds so it converges. Ships with
+  `director-brief-template.md` and `shot-score-template.md`.
+- `streaming-editor` now ships `caption-style-card-template.md`: captions
+  decided once per channel — type, size, emphasis word, position band
+  clear of platform UI, timing, contrast, and a per-video QC list.
+
 ## [0.6.0] - 2026-12-14
 
 ### Added
