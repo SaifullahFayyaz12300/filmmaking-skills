@@ -65,11 +65,14 @@ Edit and measure against these; do not eyeball them.
 
 ## Working files
 
-This skill ships with two templates; copy them per project and fill them in:
+This skill ships with three templates; copy them per project and fill them in:
 
 - `edit-decision-template.md` — the edit script: shot order, in/out points,
   join type, audio notes, caption cues. The edit is decided on paper before
   it is rendered.
+- `caption-style-card-template.md` — captions decided once per channel:
+  type, size, emphasis word, position band clear of platform UI, timing
+  and contrast rules. Every caption in the film obeys the card.
 - `qc-checklist.md` — the pass/fail QC sheet for the finished piece.
 
 ## Final QC (pass/fail, no maybes)
