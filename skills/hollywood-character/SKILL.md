@@ -26,6 +26,55 @@ Never paraphrase the lock between clips. Small wording changes drift the face.
 the verbatim lock block, reference-still record, and per-clip reject
 checklist.
 
+## Casting: choose the character before you lock them
+
+Casting is where a generated character is won or lost, and it is cheap:
+stills cost a fraction of clips, so cast from stills, never from video.
+
+1. **Write the role in one line first** — who they are to the audience
+   ("the scientist who explains the blunder", "the host who lands the
+   joke"), their age band, and the one trait that must read at thumbnail
+   size. If the trait cannot survive a phone screen, it is not casting,
+   it is decoration.
+2. **Generate a casting sheet, not a hero shot** — 6–12 stills of the
+   same brief with one variable changed at a time (hair, build, wardrobe
+   color, age). Changing everything at once teaches you nothing about
+   which choice carried the result. `casting-sheet-template.md` in this
+   folder scores the candidates.
+3. **Score for survivability, not beauty.** The winner is the face that
+   stays itself across angles and expressions, whose wardrobe contrasts
+   with the set, and whose silhouette is recognisable with the face
+   blurred. A striking face that drifts every clip is a failed casting.
+4. **Test the extremes before locking** — the chosen still must hold at
+   the widest and tightest framing the series will use, in the set's real
+   light, next to any co-host. Two characters cast separately often clash
+   (same hair, same palette, same height) when they finally share a frame.
+5. **Lock, then never re-cast silently.** The winning still becomes the
+   identity lock's reference. If a later episode truly needs a change,
+   change one locked element, note it in the lock with the date, and
+   treat the first clip after the change as a new approval gate.
+
+## Voice-lock: the second identity
+
+A face can stay perfect while the character still changes person every
+episode — through the voice. Lock it with the same discipline
+(`voice-direction` has the full method and its voice-lock template):
+
+- **One voice, one setting.** Same voice model/preset, same pace and
+  pitch settings, recorded in the identity lock. "Sounds similar" is
+  drift the audience hears before they see it.
+- **Cast the voice against the face.** A young face with an old voice (or
+  the reverse) reads as a dub. Generate the same test line — the
+  character's sign-off — in 3–4 candidate voices and pick against the
+  locked still, not in isolation.
+- **Signature line as the control sample.** Keep one approved recording
+  of the sign-off; every new episode's first line is compared to it
+  before the rest is generated. If it does not match, fix the settings,
+  not the script.
+- **Emotion range is part of the lock.** Note how this character sounds
+  excited, dry, and serious — as direction words reused verbatim — so
+  episode 10's excitement is the same person as episode 1's.
+
 ## Performance rules
 
 - **Restraint reads as real.** Big expressions, wide gestures, and constant
@@ -58,6 +107,7 @@ checklist.
 ## Common failures to reject on sight
 
 - Face or hairstyle changes between clips.
+- Voice no longer matches the signature-line control sample.
 - Wardrobe color shifts under different light.
 - Hands merging with props, extra fingers in close-up.
 - Exaggerated "acting" — mugging, over-gesturing, frozen grin.
