@@ -3,6 +3,92 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.10.0] - 2026-12-16
+
+### Added
+
+- `hollywood-character` substantially expanded: a casting method
+  (role-in-one-line, one-variable casting sheet from cheap stills,
+  scoring for survivability over beauty, extreme-framing and co-host
+  clash tests, no silent re-casting) and a voice-lock section (one
+  voice/setting, casting voice against face, signature line as the
+  control sample, locked emotion range), plus a fill-in
+  `casting-sheet-template.md`.
+- `vision-editor` prototype scripts (phase 2 of the skill): 
+  `scripts/extract_frames.py` samples head/fixed-rate/tail frames
+  via ffmpeg and writes a manifest the vision model reads with the
+  images; `scripts/score_shots.py` turns logged defect ranges into
+  clean ranges and a use / salvage / regenerate verdict per clip.
+  Stdlib only, with 9 unit tests in
+  `tools/test_vision_editor_scripts.py`.
+- `continuity-supervisor` now ships `reference-photo-checklist.md`:
+  what reference stills to capture per character (front/three-quarter/
+  profile/full body), wardrobe and story states, set and reverse
+  angle, hero props at story scale, vehicle (including roof for
+  aerials and the blank rear at chase distance), and one still per
+  act's light; naming/versioning and filing rules, when to re-shoot
+  (lock change, new angle/light, repeated QC failure — never
+  mid-sequence for looks), how to use references in prompts,
+  end-frame chaining, and QC, and the failure modes they catch
+  (poisoned reference, angle/light/state gaps, stale references,
+  reference soup, scale drift). `SKILL.md` gains a Reference photos
+  section pointing to it.
+
+## [0.9.0] - 2026-12-15
+
+### Added
+
+- `vision-editor` — new skill: an AI editor with eyes, not a manual
+  timeline clone. Four phases with a document between each:
+  perception (frame sampling at 1–2 fps plus head/tail frames, shot
+  identification, motion state, transcript, broken-second detection
+  across the known failure classes — duplicated subjects,
+  hallucinated text, identity drift, appearing objects), decision
+  (the `studio` editor role cuts on paper: best takes, trims inside
+  clean ranges, salvage vs regenerate priced by the producer, join
+  types), execution (code assembles exactly the decision list —
+  audio crossfades at every join, captions from transcript timings,
+  one loudness target, 16:9 + 9:16 from the same list), and a QC
+  harness that frame-checks the output, fixes only failed shots,
+  and caps rounds. Outputs beyond the film: QC and salvage reports,
+  captions file, thumbnail picks, shorts cutdowns, titles/tags from
+  what the film actually shows, and a continuity report. Ships with
+  clip-review and edit-decision templates.
+
+## [0.8.0] - 2026-12-15
+
+### Added
+
+- `studio` — new skill: the whole film studio as role parts. One AI
+  plays each role in turn — producer (budget/credits, schedule,
+  greenlight; playbook `credit-saver`), director (vision, shot list
+  lock; `script-doctor`), camera director/DP (angles, movement,
+  lighting per shot; `vertical-framing`/`code-video`), editor (cut,
+  pacing, sound; `streaming-editor`, `sound-design`), and continuity
+  + QC (gates the result; `continuity-supervisor`) — so no single
+  role does everything unchecked. Seven workflow stages with entry
+  and exit gates (greenlight → shot list lock → per-shot spec →
+  generation → assembly → QC gate → delivery): each role checks the
+  previous role's document before accepting, and a failed gate sends
+  work back to the owning role with specific defects, never silently
+  fixed downstream. Includes what every handoff document must
+  contain, role-switching discipline (announce the role, only that
+  role's authority, producer/director/QC precedence rules for
+  disagreements), solo-mode scaling (same gates, shorter documents),
+  and failure modes (role bleed, rubber-stamp QC, director generating
+  before producer greenlight). Ships with
+  `production-board-template.md` (stage/role/gate status board with
+  credits plan-vs-spent and a sent-back log) and
+  `handoff-template.md` (role-to-role handoff with acceptance
+  checklist and accept/send-back verdict).
+- `credit-saver` now ships `generation-log-template.md` (per-generation
+  log: shot, prompt version, setting, cost, verdict, clean seconds
+  salvaged, failure cause, plus a per-shot roll-up and lessons
+  section) and `credit-budget-worksheet.md` (plan vs actual credits
+  per shot/act, contingency for known-risk shots and spares, and
+  cost-per-finished-second at close-out), referenced from the
+  generation-log and budget-check sections of the skill.
+
 ## [0.7.0] - 2026-12-15
 
 ### Added
