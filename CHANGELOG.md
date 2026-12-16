@@ -3,6 +3,42 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.12.0] - 2026-12-16
+
+### Added
+
+- `hook-writing` — new skill: writing the first seconds that stop
+  the scroll and earn the next minute, for AI-generated short and
+  long video. The hook as a promise plus exactly one open loop,
+  with the payoff written down with its timestamp at hook-writing
+  time (bait-and-switch kills retention and trust; title, thumbnail,
+  and hook make one promise together). The first frame as the hook
+  before any words (scale shock, mid-action, the impossible image,
+  readable muted at phone-thumbnail size, matching the thumbnail's
+  promise), and first-line rules (start mid-thought, no greeting,
+  intro, or logo, concrete numbers/names over vague superlatives,
+  one idea, spoken in under three seconds for shorts, first words
+  captioned big in the reserved caption band). Seven hook types with
+  when to use each (question, contradiction/myth-bust, result-first,
+  stakes/deadline, pattern interrupt, direct callout, story
+  drop-in), structure by length (0–2s visual, 2–5s verbal promise,
+  re-hooks at 15–30s and each act turn with loops stacked and never
+  all closed at once, loopable ending feeding back into the hook for
+  shorts), and AI-generation specifics (the hook shot is the most
+  expensive shot — approve the still first, generate it last with
+  the best take, single locked angle, motion already underway at
+  frame one, no fake crowd reaction, text added in the edit and
+  never generated). Writing process: ten variants across types,
+  scored against fixed criteria rather than taste, then timed
+  read-aloud, mute, and phone-size tests. A common-failures table
+  (greeting open, "in this video", slow logo, vague superlative,
+  promise not in the video, question answered instantly, hook
+  needing explanation, thumbnail/frame mismatch) with fixes, and a
+  measurable pass/fail QC checklist. Ships with
+  `hook-sheet-template.md` (promise and open loop, first frame and
+  first line specs, hook type, ten-variant scoring table, re-hook
+  and payoff timestamps, generation plan, hook QC).
+
 ## [0.11.0] - 2026-12-16
 
 ### Added
