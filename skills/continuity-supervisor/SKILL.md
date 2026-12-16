@@ -59,6 +59,31 @@ A clip that fails any check is regenerated or trimmed to its clean seconds.
 Never average two wrongs into the edit and hope nobody notices; viewers
 notice continuity breaks before they notice anything else.
 
+## Reference photos
+
+The lock says what must stay true; reference stills are how you prove
+it and how you make the generator produce it. Before production,
+capture and approve one clean reference per thing that must not
+change — character (front, three-quarter, profile, full body),
+wardrobe and its story states, set and reverse angle, hero props at
+story scale, vehicle from the angles and distances actually shot
+(including roof for aerials and the blank rear at chase distance),
+and one still per act's light. Check every reference at full
+resolution before approving it: a reference carrying hallucinated
+text, a drifted face, or the wrong trim reproduces its error in
+every clip that uses it. Name and version references
+(`ref_<subject>_<view>_<state>_<light>_v<n>.png`), attach the single
+matching still to each prompt alongside the verbatim lock block,
+animate verified stills for hero shots, chain from the previous
+clip's final frame, and QC new clips against the reference set
+side-by-side — never against memory. Re-shoot references when the
+lock changes, a new angle or light enters the shot list, or the same
+reference fails QC twice; never mid-sequence just to improve a
+subject that is already continuous. The full per-subject checklist,
+naming/filing rules, re-shoot triggers, prompt/QC usage, and failure
+modes (poisoned reference, angle/light/state gaps, stale references,
+reference soup, scale drift) are in `reference-photo-checklist.md`.
+
 ## The log
 
 Keep a shot log: shot number, prompt used, take accepted, trims applied,
@@ -67,5 +92,8 @@ visible for two seconds), record the decision so it is not re-litigated
 every review.
 
 Ships with `continuity-lock-template.md` (the lock sheet, with the verbatim
-prompt block) and `shot-log-template.md` (per-shot prompt, take, trims,
-continuity check, and defects kept on purpose).
+prompt block), `shot-log-template.md` (per-shot prompt, take, trims,
+continuity check, and defects kept on purpose), and
+`reference-photo-checklist.md` (what reference stills to capture per
+character/wardrobe/set/prop/vehicle/light, naming, re-shoot triggers,
+and how to use them in prompts and QC).
