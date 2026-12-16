@@ -3,6 +3,31 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.11.0] - 2026-12-16
+
+### Added
+
+- `color-grade` — new skill: the grade as a continuity tool for clips
+  generated separately, each inventing its own white balance, exposure,
+  and saturation. The look is defined before generation (palette with
+  one accent, contrast, saturation level, natural skin as the anchor,
+  black/white points, light quality) and approved on a cheap hero frame
+  per act; one look per act/location, changed only at motivated cuts
+  with skin or the accent held constant. Prompt wording for color
+  consistency (a verbatim look block pasted unchanged into every prompt,
+  a plain avoid-list, asking for clean and slightly flat rather than a
+  baked-in grade), fixing mismatched clips in post in strict order
+  (white balance, exposure, contrast and points, saturation — match
+  loud clips down — then the creative look identically on every clip),
+  LUT discipline (after matching, never instead of it; partial strength;
+  skin checked after), delivery in Rec.709 SDR with an HDR caution for
+  generated sources, phone-first grading, a common-failures table
+  (orange skin, crushed blacks, neon saturation, look drifting shot to
+  shot, warm/cold cuts, washed-out uploads, banding) with fixes, and a
+  pass/fail QC checklist. Ships with `grade-sheet-template.md` (delivery
+  decisions, per-act look block with the verbatim prompt text,
+  per-clip match log, failure watch, grade QC).
+
 ## [0.10.0] - 2026-12-16
 
 ### Added
