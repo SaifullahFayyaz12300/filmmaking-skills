@@ -69,8 +69,10 @@ should have answered.
 
 ## The generation log
 
-Keep a log: shot, prompt used, cost, verdict, defect if rejected. Two
-rules make it pay:
+Keep a log: shot, prompt used, cost, verdict, defect if rejected
+(template: `generation-log-template.md` — one row per generation with
+prompt version, cost, verdict, clean seconds salvaged, and failure
+cause, plus a per-shot roll-up). Two rules make it pay:
 
 - Never repeat a prompt shape that already failed twice — change the
   angle, the framing, or the approach, not just the adjectives.
@@ -82,7 +84,11 @@ rules make it pay:
 Before production, estimate: shots × expected attempts. With this skill,
 target **1.2 attempts per finished shot** instead of the usual 3–5. If a
 single shot passes 3 attempts, stop and redesign the shot — the problem is
-the shot design, not luck.
+the shot design, not luck. Track plan against actual on
+`credit-budget-worksheet.md`: planned vs actual credits per shot/act,
+a contingency line for known-risk shots and spares, and the
+cost-per-finished-second at close-out — the number that tells you
+whether the next production's budget is honest.
 
 ## Corruption angles: what generators ruin, and the safe alternative
 
@@ -116,3 +122,8 @@ Rules for using the table:
 - When a corruption angle is unavoidable (the story needs that rear
   chase), budget it as a known-risk shot with a planned spare — not as
   a surprise.
+
+Ships with `generation-log-template.md` (per-generation log with
+verdicts, salvaged seconds, and failure causes) and
+`credit-budget-worksheet.md` (plan vs actual credits, contingency,
+and cost-per-finished-second).
