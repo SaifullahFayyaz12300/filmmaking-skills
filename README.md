@@ -11,8 +11,8 @@ that watch video and hear audio get the most from the QC checks.
 
 | Skill | What it does |
 |-------|--------------|
-| [`credit-saver`](skills/credit-saver/) | Make AI video with far fewer generation credits: plan first, approve cheap stills, generate once, salvage clean seconds instead of regenerating. |
-| [`hollywood-character`](skills/hollywood-character/) | Give a generated character Hollywood-level life and believable performance: identity lock (with template), restrained acting, no fake crowd reactions. |
+| [`credit-saver`](skills/credit-saver/) | Make AI video with far fewer generation credits: plan first, approve cheap stills, generate once, salvage clean seconds instead of regenerating. Ships with generation-log and credit-budget worksheet templates. |
+| [`hollywood-character`](skills/hollywood-character/) | Give a generated character Hollywood-level life and believable performance: casting from stills (with casting-sheet template), identity + voice lock, restrained acting, no fake crowd reactions. |
 | [`continuity-supervisor`](skills/continuity-supervisor/) | Remember the past across clips: subject, wardrobe, light, environment, and motion state stay continuous from shot to shot. Ships with continuity-lock and shot-log templates. |
 | [`streaming-editor`](skills/streaming-editor/) | Edit to streaming-platform standards: measured loudness, caption rules, invisible joins, pass/fail QC. Ships with edit-decision, caption style-card, and QC templates. |
 | [`script-doctor`](skills/script-doctor/) | Fix the script before generating: two-second hook, one idea, one beat per clip, retention checks, loopable ending. Ships with a script brief template. |
@@ -21,6 +21,8 @@ that watch video and hear audio get the most from the QC checks.
 | [`vertical-framing`](skills/vertical-framing/) | Compose for 9:16: platform dead zones, a caption band reserved before generating, subject placement, and reframing horizontal masters per shot. Ships with a frame sheet template. |
 | [`thumbnail-design`](skills/thumbnail-design/) | Thumbnails that earn the click: one promise, three elements maximum, readable at phone size, a three-concept A/B system. Ships with a thumbnail brief template. |
 | [`code-video`](skills/code-video/) | Cinematic video from code: a coding model executes the director's shot list literally — camera moves, light, exact text and timing — then frame-checks every shot pass/fail and fixes only what failed. Ships with director-brief and shot-score templates. |
+| [`studio`](skills/studio/) | The whole film studio as role parts: one AI plays producer, director, camera director/DP, editor, and continuity/QC in turn — each role working from its own skill in this library — with gated handoffs (greenlight → shot list lock → per-shot spec → generation → assembly → QC gate → delivery) so no role works unchecked. Ships with production-board and handoff templates. |
+| [`vision-editor`](skills/vision-editor/) | Edit with eyes: a vision model watches every clip frame by frame, finds the broken seconds (duplicated subjects, hallucinated text, identity drift), the editor role decides the cut on paper — best takes, trims, salvage vs regenerate — and code executes it exactly (joins with audio crossfades, big-bold captions, one loudness target, 16:9 + 9:16). QC frame-checks the output and only failed shots get fixed. Ships with clip-review and edit-decision templates plus prototype scripts (frame extraction + shot scoring). |
 
 Credit-saving is a headline concern of this library, not an afterthought:
 most generation credits are burned on preventable failures — drifted faces,
