@@ -31,6 +31,13 @@ that watch video and hear audio get the most from the QC checks.
 | [`style-presets`](skills/style-presets/) | Pick a locked look before generating: 20 viral Shorts presets and 20 long-form presets (stickman explainer/comedy, countdown, myth-vs-fact, neon tech, luxury product, dark horror, documentary, finance charts, true crime, and more), each with best-for, look, palette/type, motion/cuts, captions/audio, structure, avoid list, and a verbatim prompt block — plus 12 medium options (stickman, whiteboard, 2D, 3D, live-action look, real footage, paper collage, clay stop-motion, screen/UI, data-viz code, photo/archive, miniature diorama) that combine with any style. Style is the look, medium is how it is made; everything universal, any topic/genre/model, and users add their own presets with the style-card template, validated by `tools/check_styles.py`. |
 
 | [`lighting-design`](skills/lighting-design/) | Mood from light alone: decide source, direction, quality, colour temperature, and ratio before generating — golden hour, neon night, horror shadow, practicals that motivate the light — with one locked lighting plot per act, shadow-direction and time-of-day continuity across clips, verbatim lighting lines in prompts, and pass/fail lighting QC. Universal: any film, genre, medium, or model. Ships with a lighting-plot template. |
+| [`series-bible`](skills/series-bible/) | Lock a series identity in one versioned bible document: characters, sets, props, wardrobe, voice, visual rules, episode structure, recurring gags and sign-off — sorted into never-changes / changes-by-rule / free, with continuity carried across episodes, a changelog entry per episode, and pass/fail series QC. Universal: any series, genre, medium, or model. Ships with a series-bible template. |
+
+**Worked example:** [examples/40-second-short](examples/40-second-short/production-plan.md)
+plans a generic 40-second vertical short end to end — brief, hook,
+beat map, shot list, locks, lighting, sound, credit budget,
+generation order, QC, delivery — with each section naming the skill
+that governs it. See [examples/](examples/README.md).
 
 Credit-saving is a headline concern of this library, not an afterthought:
 most generation credits are burned on preventable failures — drifted faces,

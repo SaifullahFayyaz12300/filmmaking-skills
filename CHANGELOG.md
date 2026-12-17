@@ -3,6 +3,37 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.18.0] - 2026-12-17
+
+### Added
+
+- `series-bible` — new skill: lock a series identity in one
+  versioned bible document so episode twelve looks, sounds, and
+  behaves like episode one, whoever or whatever makes it.
+  Characters (identity, performance, relationships), sets and
+  locations (master stills, allowed angles, locked light), props
+  and handling rules, wardrobe, voice and sound identity, visual
+  rules (style, palette, camera grammar, captions, negative list),
+  episode structure with timings and a one-new-thing rule,
+  recurring gags, opening ritual, and verbatim sign-off — every
+  element sorted into never-changes / changes-by-rule / free.
+  Continuity across episodes (reset vs carry-over, carried-state
+  list), update discipline (version the bible, changelog entry per
+  episode, freeze during production), handoffs to
+  `continuity-supervisor`, `hollywood-character`, and `studio`,
+  common-failure table, and pass/fail series QC. Universal — any
+  series, genre, medium, or model. Ships with
+  `series-bible-template.md`. 19 skills total.
+- Worked example: `examples/40-second-short/production-plan.md` —
+  a complete production plan for a generic 40-second vertical
+  short (a lighthouse keeper's cat during a storm blackout):
+  brief, hook, beat map, nine-shot list with no shot over five
+  seconds, character/continuity locks, lighting plot summary,
+  sound and caption plan, credit budget, generation order, QC
+  checklist, and delivery specs, each section naming the skill
+  that governs it. Indexed from `examples/README.md` and linked
+  from the README.
+
 ## [0.17.0] - 2026-12-17
 
 ### Added
