@@ -3,6 +3,53 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.15.0] - 2026-12-17
+
+### Added
+
+- `shot-design` — new skill: designing each shot before generating,
+  chosen for what AI video survives rather than what a real camera
+  could do. The governing rule — one shot size, one angle, at most
+  one camera movement and one action per clip, with size/angle
+  changes made by cutting to a chained next clip instead of
+  morphing inside a generation. The shot size ladder from extreme
+  wide to extreme close-up with what each size is for in generated
+  video, cut-don't-zoom, step-don't-teleport, wider-is-safer
+  (corruption needs resolved detail), and size carrying the beat.
+  Camera angle (eye-level, low, high, overhead, dutch,
+  over-the-shoulder) for what each says, plus angle locks — identity
+  survives only from approved angles, new angles get an approved
+  still first, angle and light never change together. A movement
+  vocabulary (locked-off, pan, tilt, dolly/push-in, pull-back,
+  tracking, crane, orbit, handheld, interior POV) ranked by
+  generation-corruption risk: single-angle locked-off safest, one
+  move per clip maximum with multi-move prompts as the top failure
+  mode, orbit inventing the subject's far side, interior POV
+  push-in most failure-prone, rear views kept wide so panels never
+  resolve into hallucinated badging, moves described mechanically,
+  and a safe-alternatives table (two locked angles for an orbit,
+  exterior tracking for interior POV, cut for zoom, edit-added
+  shake for handheld). Lens language as feel rather than pretend
+  optics (wide distortion, normal, telephoto compression, shallow
+  vs deep focus) kept consistent per sequence. Composition: rule
+  of thirds, headroom and lead room stated explicitly,
+  foreground/midground/background depth, one subject reading first
+  at phone size, and caption-band / 9:16 safe-zone clearance
+  decided before generating. Coverage planning: master plus
+  inserts by default, single hero shot when one image is the beat,
+  shot/reverse-shot limits in generation, screen direction and the
+  180-degree rule written into every spec, eyeline matching, and
+  planned spares as coverage. Writing the shot spec into the prompt
+  in fixed order (subject, action, size, angle, movement, lens
+  feel, light, environment, exclusions) with start/end motion
+  states designed as a pair for chaining, an eight-step shot list
+  workflow with a written fallback per shot, a common-failures
+  table, and pass/fail shot design QC. Ships with
+  `shot-list-template.md` (sequence locks, per-shot table with
+  beat, size, angle, movement and risk, lens feel, action,
+  start/end motion state, and fallback, fixed-order prompt blocks,
+  known-risk shots and spares, QC).
+
 ## [0.14.0] - 2026-12-17
 
 ### Changed
