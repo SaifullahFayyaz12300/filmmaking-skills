@@ -28,6 +28,8 @@ that watch video and hear audio get the most from the QC checks.
 | [`pacing`](skills/pacing/) | Pace a video so viewers stay: the beat (one change) as the unit, one beat per generated clip, cut on change not on the clock — enter late, leave early, trim padded heads and tails before regenerating — beat density by format, escalation instead of equivalent-beat montages, breathers placed after peaks with a quiet change of their own, dialogue/caption and music-tempo pacing, and a 1.5× dead-seconds pass fixed by trim or cut before credits. Ships with a pacing map template. |
 | [`shot-design`](skills/shot-design/) | Design each shot before generating: one size, one angle, at most one move per clip — the shot size ladder (extreme wide to extreme close-up) with cut-don't-zoom and wider-is-safer rules, camera angle and angle locks, a movement vocabulary ranked by generation-corruption risk (locked-off safest, orbit and interior POV most failure-prone, rear views wide against hallucinated badging) with safe alternatives, lens feel and depth of field in prompts, composition with lead room, depth layers, and caption-band clearance, lean coverage (master plus inserts, shot/reverse-shot limits, screen direction and the 180-degree rule, eyeline), and the fixed prompt order with start/end motion states for chaining. Ships with a shot list template. |
 
+| [`style-presets`](skills/style-presets/) | Pick a locked look before generating: 20 viral Shorts presets and 20 long-form presets (stickman explainer/comedy, countdown, myth-vs-fact, neon tech, luxury product, dark horror, documentary, finance charts, true crime, and more), each with best-for, look, palette/type, motion/cuts, captions/audio, structure, avoid list, and a verbatim prompt block — plus 12 medium options (stickman, whiteboard, 2D, 3D, live-action look, real footage, paper collage, clay stop-motion, screen/UI, data-viz code, photo/archive, miniature diorama) that combine with any style. Style is the look, medium is how it is made; everything universal, any topic/genre/model, and users add their own presets with the style-card template, validated by `tools/check_styles.py`. |
+
 Credit-saving is a headline concern of this library, not an afterthought:
 most generation credits are burned on preventable failures — drifted faces,
 corrupted angles, continuity breaks — and every skill here is written to
@@ -61,7 +63,10 @@ picking skills can tell whether it applies. `tools/check_skills.py`
 validates every skill in this repo and checks that every relative
 markdown link (in skill files, templates, this README, and docs)
 points at a file that exists; CI runs it on each push. Its tests live
-in `tools/test_check_skills.py`.
+in `tools/test_check_skills.py`. `tools/check_styles.py`
+validates the style-presets catalogues (20 Shorts + 20 long-form
+presets, required fields, unique IDs, known mediums, prompt
+blocks that forbid generated text).
 
 ## License
 

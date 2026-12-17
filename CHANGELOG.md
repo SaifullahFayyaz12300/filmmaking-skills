@@ -3,6 +3,43 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.16.0] - 2026-12-17
+
+### Added
+
+- `style-presets` — new skill: pick a locked visual style before
+  generating, instead of every clip inventing its own palette,
+  captions, and rhythm. Two independent choices: style (the look,
+  mood, and rhythm) and medium (how it is made). 20 viral Shorts
+  presets in `shorts-styles.md` (stickman explainer, stickman
+  comedy, countdown listicle, myth vs fact, before/after, POV
+  scenario, mini documentary, neon tech, luxury product macro,
+  sports energy, dark horror, bright comedy, kids explainer, news
+  flash, cinematic mini-film, retro vintage, calm nature, science
+  lab, food close-up, true-crime case file) and 20 long-form
+  presets in `long-form-styles.md` (documentary deep dive,
+  cinematic film, minimal corporate, science lab, history archive,
+  finance & charts, travel journey, food craft, gaming quest,
+  romance drama, true-crime investigation, dark horror, bright
+  comedy, kids learning, news investigation, luxury brand film,
+  sports story, calm nature essay, retro vintage, stickman long
+  story). Every preset carries best-for, look, palette and type,
+  motion and cuts, captions and audio, structure, recommended
+  mediums, an avoid list, and a verbatim prompt block that forbids
+  generated text. `medium-options.md` defines 12 universal mediums
+  (stickman, whiteboard, 2D animation, 3D animation, live-action
+  look, real footage, paper collage, clay stop-motion, screen/UI,
+  data-viz code, photo/archive, miniature diorama) with what each
+  is best at, what breaks first, and how to lock it, plus hybrid
+  rules. Everything is universal — any topic, genre, channel, or
+  model — and users add their own presets with
+  `style-card-template.md` in the same field format.
+- `tools/check_styles.py` validates the catalogues: exactly 20 + 20
+  presets in sequence, every required field present, unique
+  portable IDs across both files, mediums that exist in
+  medium-options.md, and prompt blocks that forbid generated text.
+  Covered by 9 tests in `tools/test_check_styles.py`.
+
 ## [0.15.0] - 2026-12-17
 
 ### Added
