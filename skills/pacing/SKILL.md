@@ -166,6 +166,14 @@ regenerate to fix pacing that a trim can fix (see `credit-saver`).
       at most one deliberate off-beat accent.
 - [ ] Full cut watched at 1.5×; every attention drop noted and
       fixed by trim or cut before regeneration.
+- [ ] No shot longer than five seconds, opening included; the
+      visual cuts or visibly changes at least every five seconds
+      (wide/push/detail sub-shots inside a longer beat), verified
+      against the shot list with the longest shot reported.
+- [ ] No repetition: consecutive shots never share
+      location + scale + action, and transitions are varied and
+      motivated — never the same transition back-to-back, never
+      dull plain cuts throughout.
 
 Ships with `pacing-map-template.md` — the beat list, timeline plot,
 density and breather plan, and the dead-seconds pass, filled in

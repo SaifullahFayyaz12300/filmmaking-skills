@@ -46,8 +46,12 @@ before choosing an expensive medium for a simple idea.
 
 ### `2d-animation`
 
-- **Made of:** Flat drawn characters and backgrounds, thick
-  outlines, limited but expressive movement.
+- **Made of:** Cartoon — flat drawn characters and backgrounds,
+  thick outlines, limited but expressive movement. This is the cartoon
+  medium: if the brief says "cartoon", it means this option —
+  drawn 2D characters, not stickman and not 3D. For documentary
+  or explainer work that must feel real, prefer shaded 2D/3D-look
+  (`3d-animation` or textured code rendering) over flat cartoon.
 - **Best at:** Kids content, comedy, romance, horror with a
   graphic edge, character series.
 - **Breaks first:** Character identity drift between clips,

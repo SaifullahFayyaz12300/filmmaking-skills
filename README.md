@@ -30,6 +30,8 @@ that watch video and hear audio get the most from the QC checks.
 
 | [`style-presets`](skills/style-presets/) | Pick a locked look before generating: 20 viral Shorts presets and 20 long-form presets (stickman explainer/comedy, countdown, myth-vs-fact, neon tech, luxury product, dark horror, documentary, finance charts, true crime, and more), each with best-for, look, palette/type, motion/cuts, captions/audio, structure, avoid list, and a verbatim prompt block — plus 12 medium options (stickman, whiteboard, 2D, 3D, live-action look, real footage, paper collage, clay stop-motion, screen/UI, data-viz code, photo/archive, miniature diorama) that combine with any style. Style is the look, medium is how it is made; everything universal, any topic/genre/model, and users add their own presets with the style-card template, validated by `tools/check_styles.py`. |
 
+| [`lighting-design`](skills/lighting-design/) | Mood from light alone: decide source, direction, quality, colour temperature, and ratio before generating — golden hour, neon night, horror shadow, practicals that motivate the light — with one locked lighting plot per act, shadow-direction and time-of-day continuity across clips, verbatim lighting lines in prompts, and pass/fail lighting QC. Universal: any film, genre, medium, or model. Ships with a lighting-plot template. |
+
 Credit-saving is a headline concern of this library, not an afterthought:
 most generation credits are burned on preventable failures — drifted faces,
 corrupted angles, continuity breaks — and every skill here is written to

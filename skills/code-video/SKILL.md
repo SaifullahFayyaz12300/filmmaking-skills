@@ -37,6 +37,14 @@ or physics the audience must believe. The strongest films are usually
 hybrid: generated clips for the world, code for everything exact laid
 over or between them.
 
+## Connect the skill first, then make it
+
+Load this skill (and the chosen style preset, see `style-presets`)
+into the working context *before* writing any code, and write the
+director's brief and shot-score sheet before the first render.
+Making the video first and checking it against a brief invented
+afterwards is not the harness — it is a first draft with paperwork.
+
 ## The director's brief comes first
 
 Never start coding from a vibe. The input is a shot list — write it
@@ -103,6 +111,28 @@ Use it — never deliver a first render.
      from the previous shot
    - *Camera* — move starts and ends on the briefed framings, eases as
      directed, no drift after it should settle
+   - *Texture* — documentary/realistic work holds visible surface
+     texture (stone grain and joints, sand ripples, water, carved
+     relief, hammered metal, haze and dust); smooth flat colour
+     fails even when the structure is good
+   - *Motion* — no still-image feel: characters and world move in
+     every shot (walk cycles, flutter, blink, flowing water,
+     parallax). Verify with two frames about one second apart in
+     the same shot; they must visibly differ
+   - *Anti-repetition* — no repeated composition, background, or
+     walk framing; vary location, scale, angle, action, and palette
+     per shot. No two consecutive shots share
+     location + scale + action; machine-check the shot list where
+     possible
+   - *Transitions* — dull plain cuts/fades fail outside opening and
+     closing. Use motivated, varied transitions (whip pan, match
+     cut on a glow or shape, sparkle/splash/petal wipe, flash,
+     foreground wipe, zoom-through), never the same transition
+     back-to-back
+   - *Shot length* — no shot longer than five seconds, opening
+     included; the visual cuts or visibly changes at least every
+     five seconds (wide/push/detail sub-shots), verified against
+     the explicit shot list, longest shot reported
 4. **Fix only the failed shots.** A passing shot is locked; touching it
    re-opens its gates. Change the smallest thing that fixes the gate —
    a frame count, an offset, a size — not a redesign.

@@ -3,6 +3,41 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.17.0] - 2026-12-17
+
+### Added
+
+- `lighting-design` — new skill: mood from light alone. Decide
+  source (practicals that motivate the light), direction, quality
+  (hard/soft), colour temperature, and ratio (high/low-key) before
+  generating; mood recipes for golden hour, neon night, horror
+  shadow, documentary truth, luxury, kids/comedy, carried-source
+  interiors, and dawn/dusk beats; one locked lighting plot per act
+  with shadow-direction and time-of-day continuity across clips,
+  verbatim lighting lines in prompts or theme constants in code,
+  hero-frame approval, common-failure table, and pass/fail lighting
+  QC. Universal — any film, genre, medium (generated, code, 2D/3D,
+  documentary), or model. Ships with `lighting-plot-template.md`.
+  18 skills total.
+
+### Changed
+
+- `style-presets`: the `2d-animation` medium now names **cartoon**
+  explicitly so it is findable, and notes documentary/explainer
+  work that must feel real should prefer shaded 2D/3D-look over
+  flat cartoon.
+- `code-video`: connect/load the skill and write the brief and
+  shot-score sheet before rendering; harness gates extended with
+  texture (no smooth flat surfaces), motion (frames ~1s apart must
+  visibly differ), anti-repetition (no consecutive same
+  location+scale+action), transition variety (motivated, never
+  same back-to-back, no dull plain cuts), and the five-second
+  maximum shot length, opening included.
+- `pacing`: QC now includes the five-second shot cap and the
+  anti-repetition/transition-variety checks.
+- Universal audit: all skills grepped for project-specific
+  references; none found, nothing to generalize.
+
 ## [0.16.0] - 2026-12-17
 
 ### Added
