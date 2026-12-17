@@ -1,6 +1,6 @@
 ---
 name: studio
-description: Run the whole film studio as role parts — producer, director, camera, editor, and continuity/QC — with gated handoffs so no role works unchecked.
+description: Run the whole film studio as role parts — producer, director, camera, editor, and continuity/QC — with gated handoffs so no role works unchecked. Use when running a production end to end with gated roles.
 version: 0.1.0
 ---
 

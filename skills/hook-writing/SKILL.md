@@ -1,6 +1,6 @@
 ---
 name: hook-writing
-description: Write the first seconds that stop the scroll and earn the next minute — a promise plus an open loop, a first frame and first line that land muted at phone size, re-hooks for long-form, and pass/fail hook QC.
+description: Write the first seconds that stop the scroll and earn the next minute — a promise plus an open loop, a first frame and first line that land muted at phone size, re-hooks for long-form, and pass/fail hook QC. Use when writing a video opening.
 ---
 
 # Hook writing

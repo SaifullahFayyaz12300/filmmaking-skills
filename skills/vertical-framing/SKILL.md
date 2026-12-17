@@ -1,6 +1,6 @@
 ---
 name: vertical-framing
-description: Compose AI video for 9:16 vertical platforms — caption-safe zones, subject placement, and reframing horizontal shots without cropping the story out.
+description: Compose AI video for 9:16 vertical platforms — caption-safe zones, subject placement, and reframing horizontal shots without cropping the story out. Use when making or reframing video for vertical platforms.
 ---
 
 # Vertical framing

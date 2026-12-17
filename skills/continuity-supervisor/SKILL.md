@@ -1,6 +1,6 @@
 ---
 name: continuity-supervisor
-description: Keep characters, wardrobe, light, environment, and motion continuous across a sequence of AI-generated clips.
+description: Keep characters, wardrobe, light, environment, and motion continuous across a sequence of AI-generated clips. Use when a sequence spans multiple generated clips.
 ---
 
 # Continuity supervisor

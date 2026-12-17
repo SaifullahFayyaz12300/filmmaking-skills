@@ -3,6 +3,65 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.14.0] - 2026-12-17
+
+### Changed
+
+- `tools/check_skills.py` substantially upgraded. It now checks every
+  relative markdown link in the repo (SKILL.md files, templates,
+  README, docs, this changelog) and fails with file, line, and target
+  when one points at a file or directory that does not exist;
+  external links (http/https/mailto/any scheme), protocol-relative
+  links, and pure #anchors are ignored, #fragments are stripped
+  before checking, and links shown inside code blocks or inline code
+  are treated as examples. It also checks description quality, not
+  just presence: 20–280 characters, no TODO/placeholder text, not
+  ALL CAPS, and the description must say when to use the skill (a
+  "when" trigger) so a model picking skills can tell whether it
+  applies. Same invocation and FAIL-line output as before, non-zero
+  exit on any problem; the OK line now also reports how many
+  markdown files and relative links were checked. Covered by 16 new
+  tests in `tools/test_check_skills.py` (broken/good/fragment/
+  external/anchor/code-example links, reference links, and each
+  description rule), runnable under pytest or unittest.
+- All 15 skill descriptions gained a short "Use when ..." trigger
+  clause — none of them said when the skill applies, which the
+  upgraded checker now requires (and the README's skill format
+  already promised).
+
+## [0.13.0] - 2026-12-17
+
+### Added
+
+- `pacing` — new skill: pacing an AI-generated video so viewers
+  stay, decided on paper before generation and checked again at the
+  edit. The beat (the smallest unit where something changes) as the
+  planning unit instead of the second, with one beat per generated
+  clip — two beats in one clip rush and break continuity, a clip
+  with no beat is expensive wallpaper. Cut on change, not on the
+  clock: enter late with motion underway, leave early on the change,
+  and trim padded shot heads and tails before touching anything else
+  (also a quality rule, since drift and looping arrive late in a
+  clip). Beat-density starting points by format (shorts 2–4s,
+  episodes 4–7s, long-form 7–15s and deliberately varying,
+  cinematic one nameable change per shot), beats plotted on a
+  timeline so clusters and deserts show before they cost clips,
+  escalation over equivalent-beat montages, and breathers placed
+  after peaks — one per movement, each carrying one quiet change,
+  never opening the video. Dialogue and caption pacing (tight inside
+  exchanges, breathe at subject turns, caption changes on the words
+  that matter), music tempo chosen in the brief with cuts on accents
+  and one deliberate off-beat moment, and a dead-seconds pass over
+  the assembled cut at 1.5× speed fixed by trim, then cut, then —
+  only when the beat itself is missing — regeneration. A common-
+  failures table (wallpaper clips, equal-beat montage, padded
+  heads/tails, breather pile-up, uniform density, caption metronome,
+  regenerating a trim problem) and a pass/fail pacing QC checklist.
+  Ships with `pacing-map-template.md` (format and density target,
+  beat list with what each beat raises, timeline plot, escalation
+  and breather plan, entry/exit discipline, dead-seconds table,
+  pacing QC).
+
 ## [0.12.0] - 2026-12-16
 
 ### Added

@@ -1,6 +1,6 @@
 ---
 name: streaming-editor
-description: Edit AI-generated clips to streaming-platform editorial standards — measured loudness, caption rules, invisible joins, and a pass/fail QC pass. Model-agnostic.
+description: Edit AI-generated clips to streaming-platform editorial standards — measured loudness, caption rules, invisible joins, and a pass/fail QC pass. Model-agnostic. Use when preparing a final cut for a streaming platform.
 ---
 
 # Streaming editor

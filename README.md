@@ -25,6 +25,7 @@ that watch video and hear audio get the most from the QC checks.
 | [`vision-editor`](skills/vision-editor/) | Edit with eyes: a vision model watches every clip frame by frame, finds the broken seconds (duplicated subjects, hallucinated text, identity drift), the editor role decides the cut on paper — best takes, trims, salvage vs regenerate — and code executes it exactly (joins with audio crossfades, big-bold captions, one loudness target, 16:9 + 9:16). QC frame-checks the output and only failed shots get fixed. Ships with clip-review and edit-decision templates plus prototype scripts (frame extraction + shot scoring). |
 | [`color-grade`](skills/color-grade/) | One color look across separately generated clips: palette, contrast, saturation, skin tones, and black/white points defined before generation, a verbatim prompt look-block per act/location, mismatched clips matched in post (white balance and exposure first, creative look second), LUT discipline, Rec.709 SDR delivery, and pass/fail grade QC. Ships with a grade sheet template. |
 | [`hook-writing`](skills/hook-writing/) | Write the first seconds that stop the scroll: the hook as a promise plus one open loop that must be paid off, a first frame that reads muted at phone size, first-line rules (mid-thought, no greeting/intro/logo, concrete, under three seconds for shorts), seven hook types with when to use each, re-hooks stacked for long-form and a loopable ending for shorts, AI-generation rules for the hook shot (approve the still, generate it last, single locked angle, text added in edit), ten scored variants instead of taste, and pass/fail hook QC. Ships with a hook sheet template. |
+| [`pacing`](skills/pacing/) | Pace a video so viewers stay: the beat (one change) as the unit, one beat per generated clip, cut on change not on the clock — enter late, leave early, trim padded heads and tails before regenerating — beat density by format, escalation instead of equivalent-beat montages, breathers placed after peaks with a quiet change of their own, dialogue/caption and music-tempo pacing, and a 1.5× dead-seconds pass fixed by trim or cut before credits. Ships with a pacing map template. |
 
 Credit-saving is a headline concern of this library, not an afterthought:
 most generation credits are burned on preventable failures — drifted faces,
@@ -52,8 +53,14 @@ description: One line saying what the skill does and when to use it.
 # Instructions the model follows...
 ```
 
-The `name` must match the folder name. `tools/check_skills.py` validates
-every skill in this repo; CI runs it on each push.
+The `name` must match the folder name, and the `description` must say
+what the skill does and when to use it (a "Use when ..." trigger,
+20–280 characters, no placeholder text, not ALL CAPS) so a model
+picking skills can tell whether it applies. `tools/check_skills.py`
+validates every skill in this repo and checks that every relative
+markdown link (in skill files, templates, this README, and docs)
+points at a file that exists; CI runs it on each push. Its tests live
+in `tools/test_check_skills.py`.
 
 ## License
 

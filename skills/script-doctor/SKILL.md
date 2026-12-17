@@ -1,6 +1,6 @@
 ---
 name: script-doctor
-description: Fix a short-form video script before generating anything — hook in two seconds, one idea, rising beats, payoff that recontextualises the hook, loopable ending.
+description: Fix a short-form video script before generating anything — hook in two seconds, one idea, rising beats, payoff that recontextualises the hook, loopable ending. Use when a script needs fixing before generation.
 ---
 
 # Script doctor

@@ -1,6 +1,6 @@
 ---
 name: color-grade
-description: Define and hold one color look across AI-generated clips — palette and contrast locked before generation, mismatched clips matched in post, and a pass/fail grade QC.
+description: Define and hold one color look across AI-generated clips — palette and contrast locked before generation, mismatched clips matched in post, and a pass/fail grade QC. Use when clips generated separately must match as one film.
 ---
 
 # Color grade

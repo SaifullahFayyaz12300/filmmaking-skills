@@ -1,6 +1,6 @@
 ---
 name: pacing
-description: Pace an AI-generated video so viewers stay — one beat per clip, cut on change not on the clock, breathers placed on purpose, dead seconds found and removed before they cost a regeneration.
+description: Pace an AI-generated video so viewers stay — one beat per clip, cut on change not on the clock, breathers placed on purpose, dead seconds found and removed before they cost a regeneration. Use when planning beats or fixing a cut that drags.
 ---
 
 # Pacing

@@ -1,6 +1,6 @@
 ---
 name: sound-design
-description: Design the sound of an AI-generated video — dialogue, effects, ambience, and music that sell realism, bridge clip joins, and never fight the voice.
+description: Design the sound of an AI-generated video — dialogue, effects, ambience, and music that sell realism, bridge clip joins, and never fight the voice. Use when building or repairing a video soundtrack.
 ---
 
 # Sound design

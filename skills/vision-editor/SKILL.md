@@ -1,6 +1,6 @@
 ---
 name: vision-editor
-description: Edit with eyes — a vision model watches every clip, finds the broken seconds, decides the cut, and code executes it; QC frame-checks the result and only failures get fixed.
+description: Edit with eyes — a vision model watches every clip, finds the broken seconds, decides the cut, and code executes it; QC frame-checks the result and only failures get fixed. Use when editing generated clips by watching for defects.
 version: 0.1.0
 ---
 

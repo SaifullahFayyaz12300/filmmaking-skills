@@ -1,6 +1,6 @@
 ---
 name: voice-direction
-description: Direct AI voices that stay the same person across every clip — voice lock, short-line delivery, emotion without shouting, and captions that carry what the voice cannot.
+description: Direct AI voices that stay the same person across every clip — voice lock, short-line delivery, emotion without shouting, and captions that carry what the voice cannot. Use when directing AI dialogue or narration.
 ---
 
 # Voice direction

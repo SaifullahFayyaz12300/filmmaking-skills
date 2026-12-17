@@ -1,6 +1,6 @@
 ---
 name: credit-saver
-description: Make AI video with far fewer generation credits — plan first, approve cheap stills, generate once, and salvage clean seconds instead of regenerating.
+description: Make AI video with far fewer generation credits — plan first, approve cheap stills, generate once, and salvage clean seconds instead of regenerating. Use when planning or generating any AI video on a credit budget.
 ---
 
 # Credit saver

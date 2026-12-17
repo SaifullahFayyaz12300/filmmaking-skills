@@ -1,6 +1,6 @@
 ---
 name: code-video
-description: Make cinematic video from code with a coding model — the director's shot list executed literally, frame-checked shot by shot until every shot passes.
+description: Make cinematic video from code with a coding model — the director's shot list executed literally, frame-checked shot by shot until every shot passes. Use when exact text, timing, or repeatable renders matter.
 version: 0.1.0
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: thumbnail-design
-description: Design thumbnails that earn the click — one clear promise, three elements maximum, readable at phone size, honest to the video inside.
+description: Design thumbnails that earn the click — one clear promise, three elements maximum, readable at phone size, honest to the video inside. Use when packaging a video for its click.
 ---
 
 # Thumbnail design

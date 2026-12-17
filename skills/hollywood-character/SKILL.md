@@ -1,6 +1,6 @@
 ---
 name: hollywood-character
-description: Give an AI-generated character Hollywood-level life and believable performance across short generated clips.
+description: Give an AI-generated character Hollywood-level life and believable performance across short generated clips. Use when a character must stay believable across clips.
 ---
 
 # Hollywood character
