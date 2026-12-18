@@ -3,6 +3,35 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.19.0] - 2026-12-18
+
+### Added
+
+- `prompt-translator` — new skill: the disciplined middle step
+  between a director's intent and a model's instruction, where
+  most failed generations actually begin. One rule — translate,
+  never invent: every prompt element traces to the brief, script,
+  or a locked document, and gaps are flagged or marked as defaults
+  instead of quietly filled. A fixed prompt order (format line,
+  subject lock, setting lock, one action, camera, light, sound
+  intent, exclusions) with no silent slots, so absences are stated
+  ("no dialogue", "empty street") rather than improvised by the
+  model. Intent-to-visible-event translation table (feelings,
+  themes, and backstory become things a camera could record),
+  verbs over adjectives, counted nouns, dialogue verbatim or
+  absent. One action per clip with stated start/end states that
+  chain between shots, duration fitted to the action. A
+  three-source negative list (standing project exclusions, lock
+  exclusions, and the specific trap each shot invites), with
+  positive-fact phrasing for models that ignore "no". Lock blocks
+  copied verbatim and versioned on the prompt sheet, reference
+  discipline (a reference controls named aspects, text controls
+  the rest), one-variable retries logged instead of whole-prompt
+  rewrites, a worked micro-example, common-failure table, and
+  pass/fail prompt QC before any credit is spent. Universal — any
+  film, genre, medium, format, or model. Ships with
+  `prompt-sheet-template.md`. 20 skills total.
+
 ## [0.18.0] - 2026-12-17
 
 ### Added
