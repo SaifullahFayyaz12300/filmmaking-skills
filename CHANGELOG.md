@@ -3,6 +3,39 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.20.0] - 2026-12-18
+
+### Added
+
+- `salvage-editor` — new skill: rescuing usable film from flawed
+  AI generations instead of reflexively regenerating (or shipping
+  damage and hoping). One rule — salvage must be invisible at
+  phone size, muted, full speed, in sequence, or it is not
+  salvage. Five triage grades (clean, trim-salvageable,
+  repair-salvageable, cover-salvageable, dead) with decision rules
+  based on where the defect sits, what it sits on, how much clean
+  material covers the beat, and whether the beat exists at all.
+  Finding clean seconds by mapping defect onset rather than peak
+  (head/tail trims with safety margins, middle islands, splitting
+  one generation into two honest shots, join checks). A repair
+  toolbox: crop/reframe, speed ramp and slow-motion stretch,
+  freeze-and-push, reverse, loop/ping-pong, mask/blur/patch toward
+  plain unmarked surfaces, colour/exposure matching, audio
+  replacement and the unbroken ambience bed, caption/title cover,
+  cutaway/insert cover, and J/L audio leads — each with where it
+  turns visible. Cheapest-fix-first order of operations with
+  time-boxing, salvage-vs-regenerate economics (seconds kept vs
+  edit minutes vs credits × expected attempts, identity-lock
+  risk, deadline; always regenerate when identity breaks in a
+  hero close-up, the beat is missing, or the defect is the
+  subject), continuity re-checks after salvage (motion state,
+  light, screen direction, eyeline, caption safety, sound),
+  honest limits, common-failure table, and pass/fail QC.
+  Universal — any film, genre, medium, format, or model. Ships
+  with `salvage-log-template.md` (per-clip triage: defect, grade,
+  fix chosen, seconds kept, cost comparison, verdict). 21 skills
+  total.
+
 ## [0.19.0] - 2026-12-18
 
 ### Added
