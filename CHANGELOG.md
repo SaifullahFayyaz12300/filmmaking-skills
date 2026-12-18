@@ -3,6 +3,49 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.22.0] - 2026-12-18
+
+### Added
+
+- `trailer-cutting` — new skill: cutting trailers, teasers, and
+  vertical cutdowns from AI-generated footage. One rule — sell
+  the question, withhold the answer: a trailer is a promise, not
+  a summary. Promise, open question, and named withheld payoff
+  written before the cut (if the best shot is the payoff, the
+  trailer uses the second-best), plus the trailer's purpose
+  (awareness / decision / reminder). Structure by length: teaser
+  15–30 s (one idea, explains nothing), trailer 60–90 s (hook /
+  world / escalation / withheld climax + title, button beat after
+  the title), long ~2 min only with a second escalation wave and
+  a false-calm beat. Hook inside 3 seconds — no logos, no
+  establishing shots, mid-event, first frame reads muted, first
+  sound designed. Escalation beats raising one variable each
+  (stakes, scale, speed, number, intimacy, cost) while shot
+  lengths shrink and scale alternates, one quiet beat before the
+  climax, never escalating past the film's ceiling. Music as
+  skeleton: track structure mapped to movements, drop on the
+  withheld climax, one silence hit, signature sound at hook and
+  button, dialogue intelligible. Title-card discipline: all text
+  typeset in the edit and never generated, few cards with
+  read-aloud holds cut on music hits, real quotes only, end card
+  carrying the logistics, captions on every line. Dialogue lines
+  over voiceover (VO at most three promise lines, never plot
+  summary, one locked voice, button line chosen like a title).
+  Generation tactics: trailer-only hero shots from approved
+  stills (doubling as thumbnail/poster material), clean seconds
+  harvested from failed takes, corruption-prone angles (detailed
+  rear views, hands in close action, crowds, interior push-ins,
+  readable screens) kept out of hero moments, hero frames
+  pause-checked at full size, teaser-before-film as promise
+  testing, film locks matched, trailer budgeted as its own line.
+  Vertical cutdown as a re-cut (reframed per shot, shorter,
+  caption-led), common-failure table, and pass/fail QC watched
+  muted, with sound, and paused on hero frames. Universal — any
+  film, genre, medium, format, or model. Ships with
+  `trailer-beat-sheet-template.md` (promise/question/withheld
+  payoff, one row per beat, card plan, hero-shot safety). 23
+  skills total.
+
 ## [0.21.0] - 2026-12-18
 
 ### Added
