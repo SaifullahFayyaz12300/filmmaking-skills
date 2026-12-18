@@ -3,6 +3,37 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.21.0] - 2026-12-18
+
+### Added
+
+- `comedy-timing` — new skill: landing jokes in generated film,
+  where comedy usually dies from structure, not writing. One rule —
+  the audience must be able to predict wrongly, on time. Every joke
+  written as four beats before generating (setup plants the
+  expectation, pause lets prediction complete, punchline breaks it
+  in one instant and sits last in its line, shot, and caption,
+  reaction sizes the break). The pause directed as a held near-still
+  shot — locked camera, one held expression, ambience bed running,
+  length by format (0.3–0.6 s shorts, up to 3 s deadpan) — including
+  manufacturing a pause in the edit from a near-still frame. Joke
+  structures that survive generation (rule of three with matched
+  framing, callback with a clearly shown plant, one-variable
+  escalation, withheld-fact reveal as separate locked shots,
+  deadpan understatement, dialogue-free visual gags, tags) and the
+  ones to move into captions/objects/editing instead (lip-sync
+  wordplay, overlapping dialogue, micro-expression punchlines).
+  Caption timing so the last word is never spoiled, caption-as-
+  punchline placement, air after the laugh, cutting on the laugh
+  with hard punchline cuts and planned reaction coverage, joke
+  density by format, credit discipline (approve the joke read flat
+  on paper, one beat per clip, expression stills locked, held
+  states not expression journeys, no generated crowd laughter),
+  common-failure table, and pass/fail QC watched muted, with sound,
+  and at 1.5×. Universal — any film, genre, medium, format, or
+  model. Ships with `comedy-beat-sheet-template.md` (one row per
+  joke plus plant/callback tracking). 22 skills total.
+
 ## [0.20.0] - 2026-12-18
 
 ### Added
