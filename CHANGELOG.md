@@ -3,6 +3,32 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.24.0] - 2026-12-19
+
+### Added
+
+- `retention-reading` — new skill (25 skills): reading audience
+  retention honestly after publishing and fixing the right seconds.
+  The curve split into hook / body / ending zones judged separately
+  (never one number for a whole video); the shape named before
+  anything is touched — second-3 cliff, stairs, steady slope,
+  valley-and-recovery, replay spike, end cliff before the payoff —
+  with stand-ins (average view duration, swipe-away, replays,
+  moment-naming comments) used honestly when no curve exists;
+  every dip mapped to a timestamp, beat, and one named cause
+  (promise broken, nothing changed, lecture, visible damage,
+  payoff already given, confusion) after rewatching that second
+  muted at phone size; one decision per read — re-cut, re-hook,
+  repost, or leave it — cheapest sufficient fix first, exactly one
+  variable changed per version, prediction written before
+  publishing and scored after; honest-numbers rules (compare
+  against own same-format videos, small samples lie, retention is
+  not approval, click-through/retention trade-off); at most three
+  lessons carried into the next brief, with a repeated dip shape
+  promoted into the governing skill's checklist. Universal: any
+  film, genre, medium, platform, or model. Ships with a retention
+  sheet template.
+
 ## [0.23.0] - 2026-12-19
 
 ### Added
