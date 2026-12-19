@@ -3,6 +3,27 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.23.0] - 2026-12-19
+
+### Added
+
+- `dialogue-writing` — new skill (24 skills): writing spoken lines
+  for generated production. Want / obstacle / turn before any
+  dialogue; subtext over statement (deflection, displacement,
+  status play, the unsaid ending, one plain line allowed late);
+  voice fingerprints per speaker with a blindfold test;
+  exposition without the lecture (conflict, action with a label,
+  the newcomer, narration of the invisible — never narrating
+  what the picture already shows, no "as you know" lines);
+  lines built for generated voices and captions (one idea per
+  breath, pronunciation list, verbatim lock copied into prompts,
+  caption-timed key words, lip-sync economy with a caption-led
+  fallback cut, written silences); five rewrite passes (cut,
+  subtext, fingerprint, ear, caption), a failure table, and
+  pass/fail QC. Universal: any film, genre, medium, language, or
+  model. Ships with a dialogue sheet template (scene design,
+  fingerprints, means-vs-says lines, pronunciation list, passes).
+
 ## [0.22.0] - 2026-12-18
 
 ### Added
