@@ -3,6 +3,42 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.25.0] - 2026-12-19
+
+### Added
+
+- `music-video-beat` — new skill (26 skills): cutting visuals to
+  music so hits land, for music videos, montages, and any edit
+  where the track is the skeleton. One rule — the track is locked
+  first and the picture is cut to it. Beat grid built before
+  generating (BPM, seconds per beat, bar length, first true
+  downbeat rather than an assumed 0:00, grid verified at the final
+  chorus against tempo drift, 4/8-bar phrases); track sections
+  (intro, verse, build, drop/chorus, breakdown, final chorus,
+  outro) mapped to shot energy and cutting rate, rate ramping
+  into builds and no shot over five seconds at any tempo; cutting
+  on the beat with anticipation cuts and one deliberate off-beat
+  cut per section as punctuation; five hero downbeats listed
+  first, biggest image arriving on the biggest hit with contrast
+  before and room after; silence and the pause treated as planned
+  beats with ambience underneath, used once at full strength;
+  lyric-synced captions changing on sung beats, key word
+  emphasised on the downbeat, no captions over instrumental drops;
+  whole-bar loop points for shorts with a matched seam and the
+  hook at bar 1, tested over three loops; AI-generation specifics
+  (generate to fixed grid lengths plus trim handles, trim to the
+  beat in the edit, never trust generated audio sync, prompt the
+  hit not the rhythm, ±10% speed-ramps as a sync tool, still-first
+  hero frames); frame-accurate beat math for code video (frames
+  per beat = fps × 60 ÷ BPM, every beat computed from its absolute
+  beat number so rounding never accumulates, easing timed in
+  beats, verified against the waveform); transition-on-beat rules
+  (transitions centred on beats and resolving on the downbeat,
+  lengths specified in beats, varied by section); a worked
+  30-second / 120 BPM example with a full beat table, a failure
+  table, and pass/fail QC. Universal: any film, genre, medium,
+  platform, or model. Ships with a beat map template.
+
 ## [0.24.0] - 2026-12-19
 
 ### Added
