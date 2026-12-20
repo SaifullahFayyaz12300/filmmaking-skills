@@ -3,6 +3,96 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.27.0] - 2026-12-20
+
+### Added
+
+- `release-packaging` — new skill (28 skills): from finished cut
+  to published film, the packaging layer the other skills hand
+  off to. One rule — packaging is a promise the film must keep,
+  written from the film that exists, never the film you meant to
+  make, with every title, thumbnail, and description claim
+  checked against a timestamp in the final cut. Lock the cut
+  before packaging (version-named file, edit QC and frame QC
+  passed first, packaging written while the locked file plays,
+  facts frozen on the release pack, any re-edit a new version
+  with claims and chapters rechecked); one promise sentence the
+  title, thumbnail, and hook share, series episodes adding an
+  episode promise to the bible's series promise. Title system:
+  promise plus curiosity with the withheld outcome answered in
+  the film, a front-loaded searchable noun phrase readable
+  truncated, length by format, no clickbait the film does not
+  pay, ten variants across shapes scored before choosing (the
+  runners-up become the A/B candidates), series numbering kept
+  boring and consistent, said aloud once. Thumbnail handoff:
+  title and thumbnail never repeat each other, each carrying
+  half the promise, the brief naming the timestamp the image
+  honestly represents, short-form's first frame treated as the
+  thumbnail, trailer and packaging withholding the same payoff.
+  Description first two lines carrying the film, then chapters
+  from locked-file timestamps, credits and licence
+  attributions, links that serve the viewer, no keyword
+  stuffing; tags few and precise, misspellings only if genuinely
+  searched. Captions as a release asset: burned-in vs sidecar
+  per platform, the whole caption file proofread, language
+  versions checked by a reader of that language, audio
+  description where feasible, flashing-images check. Metadata
+  honesty: AI and synthetic-media disclosure in the platform's
+  own field where required, music, footage, likeness, and voice
+  rights verified, credits complete, metadata fields matching
+  the film. Formats and archive: per-platform exports from the
+  master (16:9, 9:16 reframed per shot, 1:1), loudness measured
+  per export, version-named files, master plus project files,
+  captions, and licences archived. Private-first upload
+  checklist watched on a phone as rendered, muted and captioned,
+  links clicked, chapters jumped, end screens and pinned
+  comments only where they serve. A/B discipline: one variable,
+  test length decided in advance, no daily churn, judged by
+  click-through and retention together; launch timing without
+  superstition, series cadence kept. Post-publish review loop:
+  prediction written before publishing, set checkpoints read
+  with retention-reading, packaging-fix vs film-fix decided
+  honestly, at most three lessons into the next brief and series
+  lessons versioned into the bible. Failure table and pass/fail
+  QC. Universal: any film, genre, medium, platform, or model.
+  Ships with a release pack template.
+
+## [0.26.0] - 2026-12-19
+
+### Added
+
+- `set-costume-design` — new skill (27 skills): designing places,
+  outfits, and props that tell the story and survive AI generation.
+  One rule — the audience reads set and costume before a word is
+  spoken, and the generator redraws both from your description
+  every clip, so design in locks, not adjectives. World rules
+  written first (era/place in one line, a material palette, a
+  colour palette with owners so the hero reads at thumbnail size,
+  wear level per place, a forbidden list that goes into the
+  negative prompt verbatim); each recurring location locked as a
+  layout sentence with landmarks and sides, a hero surface,
+  dressing in three layers (architecture, furniture, the three
+  small objects that say who lives there), density planned by shot
+  size, practical light sources placed with lighting, and entrance
+  geography — one-off locations get a short lock only. Costume
+  silhouette-first (unique per character, readable at phone size),
+  one signature item each, colour/value separation between
+  characters, fabric behaviour (structured garments survive
+  motion, flowing fabric melts), fit and wear as story, verbatim
+  outfit locks pasted unchanged, outfit changes as story beats.
+  Hero props locked like characters with a distinguishing mark and
+  a scale anchor, hands treated as the corruption risk, text
+  designed out of props and signs. Generation-safe dressing:
+  fewer, bigger, named things; mirrors, small-item crowds,
+  intricate patterns, and transparency kept static, distant, or
+  justified; full-room design so reverse angles match; centre-
+  column landmarks for 9:16; still-first approval for hero sets
+  and outfits. State changes (damage, dirt, moved furniture,
+  outfit changes) logged on the design sheet with their scene;
+  series sheets versioned in the bible. Failure table and
+  pass/fail QC. Universal: any film, genre, medium, platform, or
+  model. Ships with a design sheet template.
+
 ## [0.25.0] - 2026-12-19
 
 ### Added
