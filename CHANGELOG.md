@@ -3,6 +3,78 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.31.0] - 2026-12-21
+
+### Added
+
+- `cinematic-product-film` — new skill (33 skills): directing a
+  product or launch film as one continuous camera journey. One
+  action that matters, one traveller with a verb in every scene,
+  final hold designed first; scenes joined by handoffs (object,
+  gesture, light, travel) with matched exit/arrival values rather
+  than plain cuts; all motion sampled from one absolute film
+  clock with carry-through key velocity and no overshoot; music
+  locked first, hero landings settling on planned beats with
+  frame-exact math rounded once from the absolute beat; a
+  four-second teach-the-model exercise passed before scene work;
+  renders approved in reels with join inspection, beat audit,
+  constant-frame-rate verification, and identical picture across
+  audio mixes. Universal, original wording throughout. Ships
+  with journey-sheet and render-check templates.
+
+## [0.30.0] - 2026-12-21
+
+### Added
+
+- `localization-dubbing` — new skill (32 skills): adapting a
+  finished film for other languages and regions. One rule —
+  localize the locked cut, for timing and meaning, never word for
+  word, and never ship a language nobody fluent has watched end
+  to end. Form decided per language from the audience (subtitles,
+  dub, both, or voice-over for documentary/unscripted), with
+  same-language captions still owed on dubbed versions and fewer
+  checked languages preferred over many unchecked ones. Source
+  package built once and reused: locked, version-named cut,
+  dialogue list transcribed from the final mix with timecodes and
+  speakers, music-and-effects track (or an honest rebuild plan,
+  never a ducked original), glossary and name lock, per-scene
+  intent notes, on-screen-text inventory, and a pronunciation
+  guide. Translation per timed line — idioms, jokes, and insults
+  recreated to do the same job at the same beat, register and
+  formal/informal address matched as content, numbers/units/dates
+  converted or kept consistently, condensation allowed and
+  distortion not, punchline position locked to the source beat.
+  Subtitle craft: two lines maximum, roughly 35–42 characters per
+  line for Latin scripts, reading-speed ceiling around 17
+  characters per second for adults and lower for children,
+  minimum display, phrase-boundary breaks, timing that never
+  shows a subtitle before its words, shot-change discipline,
+  speaker labels, and script/glyph testing in the rendered file.
+  Dub adaptation in three fits — isochrony to the timecode window,
+  visible lip events matched in close-up and relaxed in wide or
+  off-screen shots, performance fit for breaths, pauses, laughter,
+  and overlaps — with lines trimmed in wording, never
+  time-stretched in the mix, and songs decided explicitly. Voice
+  casting and continuity: one locked voice per character per
+  language, cast for age band, energy, and status, reference lines
+  and pronunciation choices recorded and inherited across
+  episodes, generated voices locked by exact settings and tested
+  on names and the catchphrase first. On-screen text treated item
+  by item — forced narratives for story-critical signs and
+  letters, title cards re-typeset in the edit, decoration left as
+  texture or replaced by decision, generated gibberish treated as
+  damage and never translated. Cultural, rating,
+  sensitive-content, everyday-life, and rights checks signed off
+  for the specific region. Mix to the source loudness and
+  intelligibility standard, sync checked on phone speaker and
+  headphones, file naming carrying film/version/language/form,
+  and a per-language archive for the next episode to inherit. Six
+  QC gates per language — adaptation, timing/sync, voice, picture
+  text, cultural/legal, and a fluent full watch of the delivered
+  file — plus a failure table and pass/fail QC. Universal: any
+  film, genre, medium, platform, or model. Ships with a
+  localization plan template.
+
 ## [0.29.0] - 2026-12-21
 
 ### Added
