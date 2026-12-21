@@ -3,6 +3,63 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.29.0] - 2026-12-21
+
+### Added
+
+- `production-scheduling` — new skill (31 skills): scheduling
+  generated/AI film production so it finishes on time without
+  wasting credits on work done in the wrong order. One rule —
+  nothing expensive starts until the cheap thing it depends on is
+  approved, and the deadline is met by working backwards from it,
+  not forwards from today. Seven gates in order (brief →
+  script/beat sheet → stills → locks → generate → edit/QC →
+  release), each a check with an owner and an exit condition,
+  failed work returning to the stage that owns it, and a change
+  after its gate reopening that gate for everything downstream.
+  Backwards planning: release, QC-and-fix, edit, generation,
+  stills/locks, and script blocks subtracted from the release
+  moment in order, gate dates written on the board, and exactly
+  three honest moves when the plan does not fit (cut shots, cut
+  scope, move the deadline). The critical path named as the
+  longest dependency chain, float tasks identified, path tasks
+  given first claim on time, budget, and review slots, and the
+  path shortened by parallel branches or de-chaining, never by
+  skipping gates. Generation batched by lock, location, and
+  character rather than story order — lock loaded once, drift
+  caught inside the batch, a bad lock costing one batch — with
+  batches ordered by risk, a test shot first, hero shots last in
+  their batch, chained shots in chain order, and batch size
+  capped at same-day review capacity. Attempts budgets per shot
+  class priced before generation (standard ~1.2 average,
+  known-risk 2–3 or redesigned to the safe alternative, hero
+  most with an approved still, plus planned spares), a
+  stop-and-decide rule when a budget runs out (salvage, redesign,
+  cover, or formally move budget — never silent overspend or
+  identical retries), and whole-film reforecast when a batch
+  lands about a quarter over budget. Parallel versus serial made
+  explicit: stills, separate-lock batches, sound/caption prep,
+  packaging drafts, and finished-act edits can run alongside;
+  script→stills→locks→generation, chains, review-before-batch,
+  edit lock before final captions/grade/packaging, and QC before
+  release cannot. Scheduled review points with owners and
+  recorded verdicts from brief check to private-upload check.
+  Buffer and contingency as explicit reserves — time buffer
+  placed before edit lock and release and reported daily, credit
+  contingency earmarked for hero/risk/QC fixes, a pre-agreed
+  scope cut list, and fallback beats for corruption-prone turns.
+  A daily board as the single source of truth during generation
+  and edit (critical path today, blockers, buffer and budget
+  balances), fixed failure/retry slots with diagnosis before
+  regeneration, one variable per retry, salvage before
+  regeneration, and two slot failures meaning redesign. Dated
+  handoffs between studio roles with receiver acceptance checks.
+  Scheduling scaled by format (short compressed without skipping
+  gates, episode inheriting locks with cadence protected,
+  long-form by act with milestone rough cuts), a failure table,
+  and pass/fail QC. Universal: any film, genre, medium,
+  platform, or model. Ships with a schedule board template.
+
 ## [0.28.0] - 2026-12-20
 
 ### Added
