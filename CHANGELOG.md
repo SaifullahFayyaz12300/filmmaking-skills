@@ -3,6 +3,44 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.32.0] - 2026-12-21
+
+### Added
+
+- `audience-testing` — new skill (34 skills): testing a cut with
+  real viewers before release. One rule — the audience reports its
+  experience, the filmmakers keep the decisions. The decision,
+  two to five falsifiable hypotheses, and pass marks are written
+  before recruiting, with locked elements named and testing done
+  as early as the question allows (table read, animatic, rough
+  cut, near-final). Recruit the intended audience with fresh eyes
+  only — friends, family, and makers debug the questions, never
+  form the sample — small samples reported as honest counts,
+  segments recruited and reported separately, access versions
+  screened as delivered with their users, consent obtained and
+  notes anonymised. Show one locked, version-named cut cold, in
+  the real viewing context, uninterrupted, with no explaining
+  introduction, and film and packaging tested as distinct
+  questions. Observe behaviour against timecode in silence —
+  never defend or explain — then ask in order: unaided recall
+  first, comprehension probes from the hypotheses, emotion by
+  moment tied to timecode, intent and recommendation in the
+  viewer's own words, suggestions last and filed as symptoms to
+  diagnose rather than instructions. Read results with
+  observation, inference, and decision in separate columns,
+  patterns over volume, segments split before averaging,
+  contradictions treated as information, verbatim quotes kept,
+  and findings triangulated against published retention data.
+  Every finding gets a fix / defer / reject verdict with a
+  reason, ranked by severity × frequency ÷ cost with generation
+  credits counted, moments viewers loved protected during fixes,
+  retests changing one variable for fresh viewers against the
+  preset pass marks, and a stop rule set in advance. Method
+  scaled by format (shorts, episodes, long-form, trailers and
+  packaging, unfinished work), with a failure table and pass/fail
+  QC. Universal: any film, genre, medium, platform, or model.
+  Ships with a test screening template.
+
 ## [0.31.0] - 2026-12-21
 
 ### Added
