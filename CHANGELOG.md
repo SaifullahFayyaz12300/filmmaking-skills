@@ -3,6 +3,110 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.28.0] - 2026-12-20
+
+### Added
+
+- `accessibility-design` — new skill (29 skills): designing a film
+  everyone can follow, the access layer the other skills hand off
+  to. One rule — access is designed in from the brief, not bolted
+  on after the cut, because captions squeezed over a finished frame
+  cover faces and description squeezed into a finished soundtrack
+  has nowhere to speak. Access plan written before generating:
+  audiences named in plain terms (muted, deaf or hard of hearing,
+  blind or low vision, other languages, flashing/motion sensitive,
+  young or new readers, small screens), deliverables decided per
+  platform, minimum/standard/extended tiers chosen honestly so a
+  skipped item is a decision and packaging never claims access the
+  film does not have, series access locks reused every episode.
+  Captions, subtitles, and transcripts kept distinct — same-language
+  captions carry dialogue, speakers, and meaningful sounds;
+  subtitles carry translated dialogue; a transcript carries the
+  whole film as text. Captions verbatim in meaning and condensed
+  only for reading speed, never censoring or changing who is right;
+  speaker labels when not obvious; story-carrying sounds captioned;
+  reading-speed ceiling and minimum durations with the fix in the
+  edit, not smaller text; line breaks at phrase boundaries; timing
+  with the words so punchlines and reveals are never spoiled; big,
+  plain, high-contrast style checked at phone size over the busiest
+  frames, kept in the reserved caption band and clear of faces;
+  whole file proofread as text and the muted watch passed.
+  Subtitles translated for meaning from the checked caption file,
+  idioms and register recreated, script direction and glyph
+  coverage tested with the actual words, forced narratives for
+  story-critical signs and letters, each language checked by a
+  reader of it, fewer checked languages over many unchecked.
+  Audio description written into pauses planned before the edit
+  locks: present tense, plain and specific, characters introduced
+  by name, visual jokes and on-screen text described, never talking
+  over punchlines or deliberate silence, distinct steady voice
+  ducking music never dialogue, no spoilers or interpretation,
+  screen-covered retell test. On-screen text typeset in the edit
+  and never generated into the picture, sized for the smallest real
+  screen, held long enough to read twice, high contrast on a calm
+  background, clear of the caption band and platform furniture,
+  charts labelled directly with the takeaway said in words,
+  thumbnail text under the same rules. Colour and clarity:
+  contrast measured to the 4.5:1 aim (3:1 very large) on actual
+  frames, meaning never encoded in colour alone, separation by
+  brightness first with a greyscale check on hero frames, grade
+  keeping faces and story objects readable, darkest sequence
+  checked at half brightness. Flashing, motion, and sensory
+  safety: rapid flashing designed out (no more than three flashes
+  in any one-second span, large-area high-contrast saturated-red
+  flashing treated as most dangerous), a warning never a substitute
+  for a safe cut, the finished cut checked for generated flicker,
+  sickening motion and sound ambushes avoided, content warnings
+  specific and early. Sound access beyond captions: dialogue
+  intelligible above music and effects, consistent measured
+  loudness, mono compatibility, transcript published and linked.
+  Plain language and cognitive access: one idea at a time, terms
+  defined, structure signposted with chapters and recaps,
+  consistent names everywhere, pacing beats after reveals, numbers
+  spoken and shown together. Platform checks: sidecar caption
+  files where supported and burned-in where the format demands,
+  never relying on automatic captions alone, private upload checked
+  as rendered (captions on/off, each language, AD track, transcript
+  link, warnings), metadata claiming only access that exists,
+  access defects corrected after release like any other defect.
+  Stage-by-stage table from brief to after release, failure table,
+  and pass/fail QC. Universal: any film, genre, medium, platform,
+  or model. Ships with an accessibility plan template.
+
+- `story-structure` — new skill (30 skills): the story spine the
+  other skills assume, built before a script or a single generation.
+  One rule — every beat exists because the beat before it caused it,
+  and the ending is decided before the middle is written. Premise in
+  one sentence (inciting event, concrete filmable goal, visible
+  opposition, cost of failure in things the audience has seen;
+  documentary/explainer form with the question as protagonist);
+  want vs need with the flaw between them, colliding at the climax
+  so the protagonist gets the want only by becoming what they need,
+  abandons it, or loses the need; supporting characters with wants
+  that collide rather than help or explain. Spine beats as turns,
+  not events — opening image with the flaw in action, inciting
+  incident, attempts escalating one variable at a time, midpoint
+  reversal, lowest point the audience believes, climax caused by
+  the protagonist's decision and never by luck, rescue, or a new
+  rule, final image echoing or inverting the opening — scaled by
+  format (shorts compress to want/obstacle/turn/payoff, episodes
+  close one spine and open one thread, long-form expands attempts,
+  nonlinear writes the causal chain in order first and anchors every
+  jump). Causality audit: beats joined by therefore/but, never "and
+  then"; deletable or swappable beats cut; coincidence starts
+  trouble but never solves it; subplots collide with the main line
+  at midpoint or climax or are cut. Setup/payoff ledger: every
+  setup fires, every payoff planted in action a movement earlier,
+  rule of three for attempts and warnings. Stakes anchored to a
+  face, place, or object before they go global; clocks stated early
+  and run honestly; opposition that adapts. Generated-production
+  rules: ending written first, one beat one clip, modular scenes
+  handing clear states forward, payoff shots as hero shots with
+  approved stills, fallback beats for corruption-prone turns, no
+  structural rescue expected from the edit. Failure table and
+  pass/fail QC. Universal: any film, genre, medium, platform, or
+  model. Ships with a story beat sheet template.
+
 ## [0.27.0] - 2026-12-20
 
 ### Added
