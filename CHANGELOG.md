@@ -7,6 +7,46 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- `title-sequence-design` — new skill (38 skills): designing
+  opening titles, cards, lower thirds, and end credits for any
+  film. One rule — every word on screen is typeset in the edit,
+  held long enough to read twice, and earns its seconds, or it
+  is cut; text generated into picture hallucinates spelling and
+  cannot be corrected, translated, or made accessible. Job
+  before look: the promise in one sentence, placement (cold
+  open, title first, over the opening scene, or end credits
+  only), duration budget against the film's length, credit
+  obligations collected before design, and versions owed
+  (clean, localized, vertical, trailer, accessible).
+  Typography as casting: one family and two weights at most,
+  font licence checked before locking and filed, case, spacing,
+  and alignment written as reusable rules, size and contrast
+  tested at phone size over the busiest frame, logos and
+  wordmarks from supplied artwork never a model's memory.
+  Timing and motion: read-twice holds, one idea per card,
+  motion from the film's visual grammar that never fights
+  reading, entrances landing on musical beats with the main
+  title as the hero downbeat, safe areas clearing the caption
+  band, platform furniture, and the 9:16 reframe per card, and
+  flashing designed out. Structure scaled by format
+  (hook-first shorts, locked series ritual with the episode
+  title as the one variable, long-form title as a turn,
+  documentary plainness, product end card). Lower thirds
+  verified for spelling, one fact, first appearance only, clear
+  of faces and action. End credits as the receipt: completeness
+  over beauty, proofread against the obligation list by a
+  second reader, exact licence credit lines for music, fonts,
+  footage, and generated provenance, crawl or cards chosen
+  deliberately with speed set by reading not track length,
+  post-credit material planned and signalled, and the credit
+  block archived as plain text beside the master. Title music
+  spotted and cleared like any cue, signature sting or
+  deliberate silence, dialogue never competing with reading.
+  Localized cards re-typeset from the text archive with glyph
+  testing, clean version delivered so titles never need
+  painting out. Failure table and pass/fail QC. Universal: any
+  film, genre, medium, platform, or model. Ships with a
+  title-sequence template.
 - `vfx-design` — new skill (37 skills): planning visual effects
   for any film before shooting, generating, or compositing.
   One rule — the effect is invisible or it is the point, decided
