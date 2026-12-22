@@ -3,6 +3,90 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.33.0] - 2026-12-22
+
+### Added
+
+- `music-supervision` — new skill (36 skills): choosing,
+  licensing, and placing music for any film before an uncleared
+  cue can get it muted, blocked, or re-edited after release.
+  One rule — no cue is locked until its job is written down and
+  its rights are cleared for the actual release. Spotting
+  before searching: cues rather than wall-to-wall coverage,
+  deliberate silence as a decision, one-sentence job per cue,
+  entry and exit points, dialogue load, series identity.
+  Briefs by emotion direction (start, turn, leave-behind),
+  tempo in BPM against the cutting rate, instrumentation and
+  forbidden elements, shape over time with loop/sting/stems
+  needs, references as properties never titles to copy, and
+  budget stated in the brief; candidates judged in the scene
+  at mix level under dialogue. Temp-track discipline: labelled
+  TEMP everywhere, temped only with replaceable music near the
+  real budget, replacement brief written while the temp plays,
+  temp love judged against the written job, temp never
+  published or delivered. Sourcing routes compared: original
+  score, licensed commercial recordings, production/library
+  music, royalty-free as a licence model rather than free,
+  public-domain composition versus protected recording,
+  Creative Commons conditions, platform-library boundaries,
+  and AI-generated music. Licensing as specific rights:
+  composition (sync) and master cleared separately, scope by
+  media, territory, term, and exclusivity, trailers/cutdowns/
+  ads and series reuse as separate rights, editing rights,
+  fees and exact credit lines, performance reporting, expiry
+  diaried, and licence paper filed with the archive. Cue sheet
+  completed from the locked cut — every audible cue a row,
+  timecodes measured and re-measured after re-edits, honest
+  temp/cleared/replaced status. AI-generated music gates:
+  terms saved as they stood at generation, disclosure where
+  required, no imitation briefs for artists, melodies, or
+  lyrics, provenance log per cue, whole-cue listen in the mix
+  for structure, loop seams, gibberish vocals, endings, and
+  stem-separation artefacts. Dialogue-first placement:
+  arrangement as the first duck, smooth manual or sidechain
+  ducking, measured loudness and true peak, phone-speaker and
+  mono checks, captioned story-carrying lyrics. Budget and
+  clearance scheduled early with a cleared fallback per
+  featured cue and a rights holder's silence treated as no.
+  Method scaled by format (shorts, series, documentary world
+  music, commercial scope, trailers), with a failure table and
+  pass/fail QC. Universal: any film, genre, medium, platform,
+  or model. Ships with a cue sheet template.
+- `location-scouting` — new skill (35 skills): choosing and
+  verifying locations before credits, travel, or a shoot day
+  are spent. One rule — scout the hour, the angle, and the
+  sound, not the postcard: every decision verified at the
+  planned shoot hour, from the planned camera positions, under
+  shoot conditions, or recorded as unverified. Brief turned
+  into criteria first (story job, action geography, must-haves
+  and disqualifying must-not-haves, format and generation
+  needs, constraints), candidates desk-scouted cheaply and
+  killed on paper, a primary plus alternative plus fallback
+  carried through verification, generated and hybrid places
+  scouted like real ones. Scout checklist covering light at
+  the shoot hour (sun path, windows, practicals, night
+  behaviour), sound (two-minute listen, periodic vs
+  unpredictable noise, room tone, ambience recording), access,
+  power and logistics, written permits and rights with items
+  to avoid, dress out, or clear, a safety walk with a named
+  stop authority, weather behaviour with a scouted and
+  permitted cover set and a written decision point, and
+  continuity across clips and days (landmarks, layout sentence,
+  what changes by itself, return-visit feasibility). Reference
+  pack specified: angles and reverses, detail frames, scale
+  frame, motion walkthrough, ambience, plan sketch — plus
+  approved reference stills and a second-angle return test
+  before committing generated scenes. Scored decision with
+  safety, permission, and must-not-have failures never averaged
+  away; primary and backup locked in writing; handoffs to
+  shot-design, lighting-design, continuity-supervisor,
+  production-scheduling, and set-costume-design; re-verification
+  inside the final week. Method scaled by format (shorts,
+  episodes/series, documentary, product/commercial, fully
+  generated), with a failure table and pass/fail QC. Universal:
+  any film, genre, medium, platform, or model. Ships with a
+  location scout template.
+
 ## [0.32.0] - 2026-12-21
 
 ### Added
