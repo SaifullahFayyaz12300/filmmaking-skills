@@ -3,6 +3,52 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.34.0] - 2026-12-22
+
+### Added
+
+- `vfx-design` — new skill (37 skills): planning visual effects
+  for any film before shooting, generating, or compositing.
+  One rule — the effect is invisible or it is the point, decided
+  before building it, never accidentally in between. Breakdown
+  first: the belief in one sentence, the story beat, duration
+  and scrutiny, every contact point listed, camera behaviour
+  and parallax, what already exists. Method chosen per element,
+  not per film: practical for touch, close-ups, and real mess;
+  digital compositing for exact matches to a real place;
+  generated for wide impossible subjects from a locked approved
+  still, never as a substitute for a plate still needed — with
+  hybrid stacks (practical foreground, digital extension,
+  generated sky) treated as normal. Plates and clean plates
+  captured before removal or extension, with handles, reference
+  passes, empty-environment versions for generated work, and
+  plates named and filed like money. Tracking given distinct
+  features across frame and depth, removable markers only,
+  parallax as the truth test, locked or single-axis cameras as
+  the cheapest effect, tracks proven with a test element at
+  frame edges and fastest movement. Compositing order back to
+  front: background, midground, hero element with its shadow
+  and reflection, foreground occluders, atmosphere by depth,
+  light interaction (spill, flicker, shadow response), and
+  finish over the unified shot. Matching the three tells:
+  edges against focus, motion blur, and spill; light direction,
+  colour, and black/white points against the plate with contact
+  shadow as the grounding cue; grain, noise, and sharpness
+  matched with final grain over the whole composite.
+  Simulation reserved for large, long, central, interacting
+  elements; cheats — library elements, phase-varied loops,
+  sound selling mass, reaction shots — for the small, brief,
+  distant, and covered, with element scale as the cheat-killer
+  and practical safety never cheated. Cost and credit risk
+  priced before building: attempts budgets per shot class with
+  stop-and-redesign rules, the hardest second tested first,
+  fallbacks written in advance, version discipline, and element
+  licences plus generated provenance carried to release.
+  Method scaled by format (shorts, series recipes, documentary
+  honesty line, product exactness, trailer scrutiny), with a
+  failure table and pass/fail QC. Universal: any film, genre,
+  medium, platform, or model. Ships with a vfx-shot template.
+
 ## [0.33.0] - 2026-12-22
 
 ### Added
