@@ -3,6 +3,64 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.35.0] - 2026-12-23
+
+### Added
+
+- `interview-direction` — new skill (40 skills): directing
+  interviews and talking-head segments for any film, live,
+  generated, or hybrid. One rule — the answer is the film; the
+  question is scaffolding, and the interview is built backwards
+  from answers that stand alone. Before contact: the segment
+  job in one sentence, why this subject (witness,
+  decision-maker, expert, or the person it happened to), the
+  three answers the piece cannot exist without, and
+  out-of-bounds topics written down and honoured. Question
+  design: open never yes/no, one idea per question, story
+  prompts over opinion prompts, short questions and long
+  silences with no encouragement noises landing on answers,
+  following the answer over the list, asking for self-contained
+  full-sentence answers, the hard question placed after
+  rapport, the two closing questions, and never feeding the
+  line. Pre-interview off camera that notes stories without
+  rehearsing words; consent in plain words (recording, where
+  it may appear, how it may be edited, captioned, translated,
+  excerpted) with safeguarding and guardian consent where they
+  apply and the freedom to pause or stop; comfort as a
+  technical requirement; one voice talking to the subject;
+  mechanics explained once. Eyeline decided and held — direct
+  to lens or interviewer beside the lens at eye height — camera
+  height as status, framing safe for the caption band and the
+  9:16 reframe, two planned sizes, deliberate cutaways, a
+  background that tells the truth quietly. Light and exposure
+  for skin first, microphone closer than the picture with a
+  backup track and headphone monitoring, the room listened to
+  before recording, wardrobe and jewellery checks. Session
+  craft: clean starts and ends with handles, room tone per
+  setup, free restarts from the top of the thought, strong
+  answers timecoded as they happen, names and figures on the
+  record and verified afterwards, emotion never a target —
+  distress stops the session and the subject decides. Generated
+  and hybrid interviewees: identity and voice locked before
+  performance and held verbatim, answers written one idea per
+  breath and generated one thought per clip, lip-sync economy
+  (close-ups spent on short lines, cutaways and voice-over
+  picture carrying length, restrained movement on a locked
+  camera), caption-led fallback instead of shipping visible
+  mouth damage, salvage before regenerating, likeness consent
+  covering words as well as face, honest synthetic and
+  translation disclosure, and hybrid joins that never mislead
+  about what was witnessed. Edit structure: answer-first,
+  cutting on thought with cutaway cover and unbroken room tone,
+  questions kept only where they earn their place, facts
+  checked without altering testimony, and the hard line —
+  shortening is editing, rearranging words so the subject
+  claims what they did not is fabrication; negations,
+  qualifiers, and conditions stay attached to their claims.
+  Failure table and pass/fail QC. Universal: any film, genre,
+  medium, platform, or model. Ships with an interview sheet
+  template.
+
 ## [0.34.0] - 2026-12-22
 
 ### Added
