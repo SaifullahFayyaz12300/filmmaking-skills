@@ -3,6 +3,56 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.36.0] - 2026-12-23
+
+### Added
+
+- `animation-direction` — new skill (41 skills): directing
+  animated performance for any film in 2D, 3D, stop-motion,
+  puppet, motion-graphics, generated, or hybrid animation.
+  One rule — animation is not movement, it is the change
+  between poses, so poses and timing are directed first and
+  smooth movement between wrong poses is still wrong.
+  Movement language locked before animating: medium and its
+  honest limits, frame rate and stepping on ones/twos/threes
+  with locked rules for mixing, one exaggeration scale for
+  the whole film, and what never moves decided on purpose.
+  Key poses approved as stills and passing the silhouette
+  test at phone size, each with a line of action, asymmetry,
+  staged clear space, and hands and props posed with weight.
+  Timing and spacing directed as separate numbers: easing by
+  default with constant speed reserved for machines,
+  anticipation before and overshoot-and-settle after every
+  big move, holds protected as acting with one living
+  element, follow-through and overlap staggered so nothing
+  stops all at once, and arcs checked on nose, wrist, and
+  prop tip. Weight shown by resistance and consequence;
+  squash and stretch preserving volume within the locked
+  scale, melting treated as damage; one secondary motion
+  planned per major action. Faces: eyes lead and head
+  follows, blinks on thought changes, expression extremes
+  approved per character, lip-sync by a small mouth-shape
+  set with the change landing before the sound, close-ups
+  spent on short lines with a caption-led fallback, faces
+  cheated toward camera. Per-character movement locks —
+  posture, tempo, gesture size, walk cycle with planted feet
+  that never slide, signature habits, what they never do —
+  crowds in offset layers below principal detail, and
+  animals animated from their own anatomy. Camera animated
+  with easing and stepping matched to the characters,
+  backgrounds giving silhouettes clear space and value
+  separation, parallax in rated layers, effects locked per
+  design and obeying wind, gravity, and light. Generated
+  animation directed by approved start and end pose stills
+  with one action per clip chained at holds, known
+  corruptions budgeted and salvaged before regenerating,
+  hybrid joins matched in stepping, blur, contact shadow,
+  and eyeline, and on-model frame checks at first, middle,
+  and last frames. Failure table and pass/fail QC including
+  the muted phone-size watch. Universal: any film, genre,
+  medium, platform, or model. Ships with an animation sheet
+  template.
+
 ## [0.35.0] - 2026-12-23
 
 ### Added
