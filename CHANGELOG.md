@@ -7,6 +7,50 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- `stunt-action-design` — new skill (39 skills): designing
+  action and stunt sequences for any film before shooting,
+  generating, animating, or coding them. One rule — the
+  audience must always know who wants what, where everyone is,
+  and what just changed, or the action is cut down until they
+  do. Action as a story beat first: want as a visible verb,
+  an obstacle that can win, a turn that changes position,
+  relationship, or cost, escalation raising one variable per
+  beat, and character visible in how this person fights,
+  flees, or falls. Geography before choreography: establishing
+  shot of the whole arena, screen direction held, the
+  180-degree rule crossed only visibly, landmarks passed in
+  fixed order, distances shown honestly and updated. Beats
+  readable one at a time: one action per shot or clip,
+  anticipation, action, reaction, recovery, cause before
+  effect, readable silhouettes, fast beats contrasted with
+  held ones, a written end state chaining into the next beat.
+  Camera for clarity before impact: locked wide as the safe
+  base generation corrupts least, hero impact framed with
+  contact, both parties, and force direction, corruption-prone
+  orbits, whip pans, interior views, and close rear views
+  kept wide, brief, or absent, speed ramps and impact frames
+  spent at the turn. Safety by design, principles only: real
+  action only with trained professionals, rehearsal,
+  protection, medical cover, and permits, otherwise
+  redesigned, generated, animated, or cut; never imitate or
+  invite imitation; generated action has no performer risk
+  but still shows consequence and never glorifies real
+  recklessness; crowds and collisions never spectacle filler;
+  honest warnings and ratings. Physics believability: weight,
+  momentum and overshoot, planted contact frame-checked at
+  landings, damage and exhaustion carried forward, scale
+  honest to the establishing shot. Sound sells impact in
+  synced layers with silence spent once and the aftermath
+  audible; editing cuts on impact or decision, shot lengths
+  follow beat weight, the aftermath of the biggest moment is
+  held. Generation tactics: approve stills first, single
+  angle and single action per clip with chained start/end
+  states, hero impact beats budgeted, fallback beats written
+  in advance, clean seconds salvaged before regenerating.
+  Failure table and pass/fail QC including the muted
+  phone-size test. Universal: any film, genre, medium,
+  platform, or model. Ships with an action-beat sheet
+  template.
 - `title-sequence-design` — new skill (38 skills): designing
   opening titles, cards, lower thirds, and end credits for any
   film. One rule — every word on screen is typeset in the edit,
