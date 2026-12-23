@@ -3,6 +3,50 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.37.0] - 2026-12-23
+
+### Added
+
+- `documentary-direction` — new skill (42 skills): directing
+  documentary and factual film that earns belief, on any
+  topic, live, archive-built, generated, or hybrid. One rule
+  — a documentary is a promise, and every shot either keeps
+  it or breaks it; drama comes from real stakes and real
+  evidence arranged well, never from invention. The truth
+  contract first: the promise in one sentence, informed and
+  specific consent (recording, where it may appear, editing,
+  captioning, translation, excerpting, synthetic treatment)
+  with extra care and guardian consent where they apply, a
+  do-no-harm check per scene, a genuine right of reply for
+  anyone criticised, and no staging passed off as found
+  reality. Research as a claim ledger: every factual claim
+  sourced and strength-rated, primary sources over retellings,
+  two independent sources for load-bearing claims, uncertainty
+  labelled on screen in the grammar of the film itself, and
+  the locked cut fact-checked line by line because edits move
+  claims next to pictures they no longer describe. One leading
+  mode per sequence: interview as testimony to corroborate,
+  archive with provenance verified item by item and never
+  silently illustrating a different event, observational
+  patience without intervention, presenter as guide not
+  witness. Structure as question, evidence in rising order,
+  and a turn earned from evidence the audience sees arrive,
+  closing at exactly the strength the ledger allows.
+  Narration as argument written from the ledger, never
+  upgrading or contradicting the picture; sync sound as
+  evidence and silence given their share. Reenactment and
+  AI-generated material labelled at point of use, built from
+  sourced description with details checked against inventing
+  facts, likeness and voice only with explicit consent,
+  provenance logged, and generated material never
+  impersonating record. Releases, archive and music rights,
+  and defamation, privacy, and proceedings risks checked
+  before release; captions, audio description, graphics, and
+  translations carrying the same claims, uncertainty, and
+  disclosures as the spoken film. Failure table and pass/fail
+  QC. Universal: any topic, genre, platform, length, or
+  model. Ships with a documentary treatment template.
+
 ## [0.36.0] - 2026-12-23
 
 ### Added
