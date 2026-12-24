@@ -3,6 +3,234 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.40.0] - 2026-12-24
+
+### Added
+
+- `makeup-hair-design` — new skill (45 skills): makeup and
+  hair as storytelling and continuity craft, for any film,
+  genre, platform, or model, live, generated, or hybrid.
+  One rule — makeup and hair are story state, not
+  decoration applied per shot; every look is designed
+  from the character's arc, locked as a named reference
+  state, and changed only by a story event the audience
+  can account for. Character-readable design: the story
+  job in one sentence, the character's own logic for
+  looking as they do, identity anchors that never change
+  (moles, scars, hairline, freckle patterns with
+  positions), readability judged at the widest and closest
+  shot sizes and at phone size, and contrast within the
+  company so principals stay distinguishable by hair
+  silhouette, colour value, and grooming level. A state
+  map instead of a single look: base and every condition
+  the story produces named, ordered by story time, each
+  with a beginning cause and an end, one attributable
+  variable per transition, effort range designed so
+  collapse and recovery measure the arc, and background
+  grooming levels varied like real people. Progression as
+  written sequences: ageing and de-ageing through ordered
+  signals (greying pattern, hairline, skin texture,
+  grooming habits of the age) tested in motion and
+  close-up; injury on a timeline by story day — fresh,
+  healing, healed — with placement anchored to facial
+  landmarks and never mirroring between clips; illness,
+  exhaustion, and hardship dosed to story scale within
+  rating limits; weather and environment acting on the
+  look with logged duration, so wet hair dries over a
+  scene instead of resetting at the cut; recovery
+  reversing the signals in believable order. Continuity
+  locks and reference states: reference images front,
+  three-quarter, and profile plus anchor detail, a written
+  lock covering hair and face that a replacement artist
+  or a prompt can copy, checks against the reference and
+  story-adjacent shots with sides verified for camera
+  angle, every change logged with its story cause, and
+  series inheritance versioned rather than drifted into.
+  Period, place, and culture without stereotypes: dated,
+  specific research by place and class, cultural and
+  religious practice shaped by consultants from that
+  community with guidance recorded, no caricature
+  shortcuts for villainy, worth, or identity, skin tone
+  never used to cast across ethnicity, and modern beauty
+  defaults treated as a period of their own. Practical
+  craft on real shoots: approval under the film's light,
+  lens, and grade at the closest shot size; application,
+  reset, and removal time scheduled honestly; hygiene
+  non-negotiable with single-use applicators and decanted
+  products; allergies asked in advance, new products and
+  adhesives patch-tested, removal planned, reactions
+  stopping work; wigs handled as continuity objects and
+  real hair protected; prosthetics rehearsal-tested for
+  comfort and performance. Generated and hybrid media:
+  locks written as visible facts (length against a
+  landmark, parting side, colour in plain words, anchors
+  with positions, age as signals rather than a number)
+  and repeated verbatim per state, exclusions named
+  against the model's decorative defaults, corruption
+  risks — hair merging with similar-value backgrounds,
+  braids reweaving, wet hair drying mid-clip, facial-hair
+  flicker, multiplying accessories, wandering injury —
+  mitigated by simpler architecture, value separation,
+  and frame checks at start, middle, and end, with beauty
+  drift rejected as a fail rather than accepted as a
+  bonus and hybrid joins matched on the lock. Format fit
+  for vertical shorts, series, honest before-and-after
+  advertising, documentary contributors who must look
+  like themselves, and animation model sheets. Failure
+  table and pass/fail QC. Universal: any film, genre,
+  medium, platform, or model. Ships with a makeup-hair
+  sheet template.
+
+## [0.39.0] - 2026-12-24
+
+### Added
+
+- `casting-direction` — new skill (44 skills): choosing
+  who plays every part, for any film, genre, platform, or
+  model, live, generated, or hybrid. One rule — cast for
+  the hardest scene and the whole arc, not the headshot,
+  the best single line, or the first strong impression;
+  every step replaces liking with evidence gathered before
+  money, credits, and schedules depend on the choice. Role
+  breakdowns written before any names or generated stills:
+  story job and arc, hardest, ordinary, and key
+  relationship scenes, must / should / never requirements,
+  playable age range, emotional and physical range rather
+  than a single type note, voice and silhouette as hearable
+  and visible facts, and practical terms — dates, pay,
+  usage, intimacy, stunt, animal, and night work — stated
+  up front. The ensemble cast as relationships, not a row
+  of soloists: a relationship map per significant pair,
+  voices, silhouettes, and rhythms distinguishable with
+  eyes closed and sound off, families and groups coherent
+  without cloning, star power matched to what each role
+  actually needs. Search by more than one route — agents,
+  open calls, schools, community, targeted approaches,
+  non-actors — with a truthful casting notice, accessible
+  applying, applicant material consented, restricted, and
+  retention-dated, a search log, and never a fee charged
+  to applicants. Auditions designed as fair experiments
+  that predict the film: same sides, preparation, and
+  recording conditions for every candidate, peak plus
+  ordinary listening plus bounded skill tests, one directed
+  adjustment to measure directability, and absolute
+  boundaries — no nudity, intimacy, humiliation, or danger
+  auditioned, children with guardians present in short
+  sessions with their own willingness checked. Scoring
+  from a rubric written before viewing, with quoted
+  evidence, muted and audio-only passes in shuffled order,
+  independent panel scores, named bias guards, notes that
+  describe the work and never the person's worth, and
+  claims that matter verified rather than believed.
+  Callbacks pairing finalists in rotation so chemistry is
+  compared, camera and voice tests as the film will
+  actually shoot and mix, a full table read while recasting
+  is still cheap, and transformation — ageing, injury,
+  disguise, double role — tested before the offer.
+  Generated performers cast with the same discipline: a
+  slate rather than one hero still, tested across angles,
+  expressions, costume, light, and motion, identity
+  stability across separately generated clips scored
+  against a pass mark set in advance, voice cast separately
+  and paired deliberately, cloned voices treated as
+  likeness, accidental resemblance to real people checked
+  before lock, reference provenance logged, and a tested
+  fallback persona kept against model drift, with hybrid
+  doubles tested at the join. Offers stating the whole
+  deal, synthetic treatment named and agreed separately or
+  not at all, holds and reserves honest, every critical
+  role backed by a named reserve with a stated trigger,
+  minors and vulnerable performers protected by guardian
+  or advocate, and recasting treated as an early decision
+  rather than a drift. Supporting, background, crowd,
+  voice-extra, and animal casting each given breakdown
+  discipline, featured background held continuous, crowds
+  given real small tasks instead of fake reactions, and
+  animals cast with handlers holding stop authority.
+  Authenticity the story depends on genuinely cast and
+  consulted, accent coached rather than mimicked and tested
+  under emotion, age cast honestly, and production limits
+  recorded instead of wished away. Decision from the board
+  in one meeting with dissent recorded, cast locked and
+  handed to scheduling, costume, voice, and continuity,
+  every candidate informed promptly, and tapes archived or
+  deleted on schedule. Failure table and pass/fail QC.
+  Universal: any film, genre, medium, platform, or model.
+  Ships with a casting board template.
+
+## [0.38.0] - 2026-12-24
+
+### Added
+
+- `legal-clearance` — new skill (43 skills): clearing every
+  right a film touches before it blocks release, for any
+  film, genre, platform, or model, live, generated, or
+  hybrid. One rule — if it is recognisable, assume someone
+  has rights in it until written permission for the exact
+  use is held, or a recorded, advised reason it is not
+  needed; "found online," "only a few seconds," "public
+  place," and an owner who never replied are not
+  permissions, and silence is a no. Clearance starts as an
+  inventory: the script, shot list, and sound plan broken
+  down for rights before production and the locked cut
+  checked against the log afterwards, one row per item in a
+  clearance log, exposure-rated featured versus incidental,
+  against a release scope — media, territory, term,
+  versions — written first, with one named owner of the
+  log. People: specific plain-words releases covering
+  recording, editing, excerpts, translation, and synthetic
+  treatment; crowds and bystanders released or redesigned;
+  guardian consent for minors and extra care for anyone who
+  cannot freely refuse; likeness and voice as rights
+  separate from performance, lookalikes and soundalikes
+  treated as clearance items, public figures not public
+  property, and deceased people handled through estates
+  where that applies. Privacy and defamation flags: claims
+  about identifiable living people evidenced with a right
+  of reply and legal review, private data and minors'
+  identities protected, covert recording and active legal
+  proceedings lawyer-first. Locations permitted in writing
+  by whoever controls them, municipal permits and insurance
+  separate, distinctive property, animals, vehicles, and
+  plates accounted for. Music as two rights per cue —
+  composition and recording cleared separately, in-scene
+  sources counted, library, royalty-free, platform, and
+  AI-generated terms saved at date of use, a cleared
+  fallback for every featured cue. Archive, stock, stills,
+  screenshots, quoted text, artwork, and fonts licensed for
+  the actual use with inner limits (editorial versus
+  commercial, missing model or property releases) read, and
+  orphan or old material never treated as free. Trademarks
+  and visible text: featured distinguished from incidental,
+  implied endorsement as the trap, brands dressed out or
+  fictionalised before shooting, generated frames checked
+  for hallucinated near-real logos, and fictional brands,
+  titles, and character names conflict-checked. Synthetic
+  performers and cloned voices only on explicit agreement
+  for the synthetic use itself, reference material and
+  model terms logged as part of chain of title, accidental
+  resemblance to a real person checked before release, and
+  disclosure made and recorded. Every grant stating media,
+  territory, term, exclusivity, transfer to distributors,
+  editing and translation rights, exact credit, and
+  conditions, with expiry dates diaried and the whole log
+  re-run item by item whenever the release scope grows.
+  Clear-before-production versus fix-in-post decision rules:
+  featured, irreplaceable, minor, private, covert, and
+  replica items clear before a camera rolls or a credit is
+  spent; fix in post only for incidental, replaceable items
+  with a real, budgeted, owned fix verified on the locked
+  cut. The log kept as a complete chain of title with the
+  underlying documents filed, honest status words, and
+  sign-off by name and date against the locked cut; named
+  triggers for getting a qualified lawyer in the relevant
+  jurisdiction; fair use and its equivalents treated as
+  advised conclusions, never starting points; and a plain
+  statement that the skill is a working method, not legal
+  advice. Failure table and pass/fail QC. Universal: any
+  film, genre, medium, platform, or model. Ships with a
+  clearance log template.
+
 ## [0.37.0] - 2026-12-23
 
 ### Added
