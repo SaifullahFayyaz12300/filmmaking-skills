@@ -3,6 +3,93 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.44.0] - 2026-12-25
+
+### Added
+
+- `drone-aerial-direction` — new skill (49 skills): directing
+  drone and aerial shots in any film, genre, platform, or
+  model, live, generated, or hybrid. One rule — altitude must
+  be earned by the story, and the flight obeys physics, law,
+  and the people underneath it, never the other way round: a
+  shot that only says "look, a drone" spends attention and
+  risk for nothing, while geography, scale, isolation,
+  pursuit, or a pattern invisible from the ground earns every
+  metre. Earn the altitude: every shot given a one-sentence
+  story job the ground could not do as well — establishing
+  geography that orients the scenes after it, reveal with a
+  withheld fact, scale and isolation against a named anchor,
+  pursuit and tracking, top-down pattern, transition, point
+  of view obeying the flyer's physics, crane substitute
+  judged on smoothness. Altitude, speed, and lens language:
+  altitude stated against a visible anchor rather than sea
+  level, bands that change the shot's meaning, speed stated
+  against subject and ground because angular movement is
+  what the eye measures, acceleration eased with a written
+  profile, gimbal angle as composition, wide-and-close
+  versus long-and-distant as different shots, parallax
+  layers planned, one move per clip. Move grammar: rise,
+  descend, push in, pull back, orbit with the camera
+  travelling around a still subject and the background
+  rotating behind it, lead, follow, and side tracking,
+  flyby, top-down drift and rotate, spiral, fly-through, and
+  FPV dive, each with direction, what stays centred,
+  composed start and end frames, and screen direction written
+  into the plan. Planning a real flight: a qualified pilot
+  owning the flight with absolute abort authority and an
+  observer where required, the air scouted as well as the
+  ground — obstacles, emergency landing spots, lost-link and
+  return-to-home checked against real obstacles rather than
+  defaults — rehearsal without the subject, batteries and
+  light scheduled must-have first, communications tested with
+  a backup, abort criteria written before takeoff and an
+  abort thanked as a successful safety outcome. Safety, law,
+  and privacy: airspace and ground permission as separate
+  written confirmations, people, crowds, roads, and vehicles
+  setting the real boundary with the shot redesigned before
+  the boundary is negotiated, privacy designed into path and
+  framing because height sees over fences, wildlife and
+  animal distances with seasonal rules, insurance read
+  against the actual flight, and generated flight held to the
+  same honesty — no illegal or dangerous flying taught or
+  celebrated, no reference captured by flying unsafely for
+  real — a working method, not aviation or legal advice.
+  Weather and light: wind and gusts as the real limit, rain,
+  fog, and low cloud grounding and flattening, temperature
+  spending batteries, sun angle drawing the map with the
+  aircraft's own shadow placed or excluded, haze checked
+  against the farthest required detail, exposure and white
+  balance locked through the move over water, snow, and pale
+  roofs. Continuity with the ground: geography as a contract
+  approved in a still or map, screen direction and
+  orientation held, light, weather, wind, and subject state
+  matched across the cut, altitude progression telling the
+  story instead of random stock-footage jumps, joins designed
+  on occluders, landmarks, and matched movement, and sound
+  bridging the height with rotor noise almost never the right
+  answer. Generated aerials: prompts ordered place, subject,
+  camera, light, exclusions, with camera motion and subject
+  motion stated separately and stillness named — the town
+  layout does not change, only the camera rises — designed
+  against and checked frame by frame for morphing terrain and
+  water, multiplying roads, roofs, and buildings, duplicating
+  or reversing traffic and crowds, the turntable orbit that
+  rotates the subject instead of travelling the camera,
+  impossible flight physics, scale breathing and miniature
+  tilt-shift drift, hallucinated signs at near-readable
+  altitude, the aircraft's own shadow and propellers, and
+  postcard upgrade drift away from the ground scenes; a
+  geography still and a hero test of the hardest move before
+  credits are committed. Format fit for shorts and social
+  composed for vertical from the start, series establishing
+  shots kept consistent, documentary and news aerials treated
+  as evidence, advertising and property honest about
+  surroundings and distances, action tracking matched to
+  ground coverage, and nature patience over proximity, with
+  captions and description carrying story-carrying aerial
+  information, a failure table, and pass/fail QC. Ships with
+  a flight plan template.
+
 ## [0.43.0] - 2026-12-25
 
 ### Added
