@@ -3,6 +3,266 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.43.0] - 2026-12-25
+
+### Added
+
+- `animal-direction` — new skill (48 skills): directing
+  animals in any film, genre, platform, or model, live,
+  generated, or hybrid. One rule — the shot adapts to the
+  animal; the animal is never adapted to the shot by force,
+  fear, exhaustion, or trickery, and a generated animal is
+  held to the same truth: an animal cannot consent or say it
+  has had enough in words, so the production reads the body
+  and believes it, and animals read as real exactly when
+  behaviour, weight, and attention follow the species.
+  Welfare and safety first: welfare planned before casting,
+  scheduling, or prompting and outranking the shot list; a
+  qualified handler for the species holding absolute stop
+  authority; rest, water, shelter, and a quiet retreat space
+  scheduled rather than improvised; no punishment, fear,
+  startling, withheld food or water, or forced performance,
+  behaviour invited by reward, routine, and setup or not
+  filmed live; stress read from the body species by species,
+  signals named in prep and briefed to the crew, the first
+  clear signal pausing work; the set made safe for the animal
+  and from the animal, children and animals together doubly
+  protected, group numbers planned as groups with space and
+  escape routes; generated animals held to the same duty in
+  depiction — no cruelty, terror, or suffering as spectacle,
+  no reference captured by distressing a real animal.
+  Species behaviour: beats translated into what the species
+  does — orienting, sniffing, freezing, approaching,
+  settling, grooming — never human nodding, shrugging, or
+  smiling for the camera; attention following a species
+  grammar of prey scanning, predator fixing, social checking;
+  movement as anatomy in motion, gait, turning, stopping,
+  rising, and landing as species facts; social spacing cast,
+  not assumed; time, weather, and season as behaviour;
+  invented creatures inheriting one real body plan with
+  named changes and designed consequences. What generators
+  get wrong, designed against and checked frame by frame:
+  extra, merging, or sliding legs and wrong gait diagonals;
+  humanising eyes, drifting muzzles, multiplying ears and
+  flickering whiskers; crawling, mirroring, or melting fur
+  and feather pattern and wet coats drying mid-clip; scale
+  breathing against doors, people, and shadows; forking
+  tails and changing appendage counts; hands sinking into
+  fur, leads connected to nothing, carried animals with no
+  weight; background groups breeding, merging, and reacting
+  in unison; upgrade drift toward fluffier, younger, cuter
+  across retries, rejected as a fail. Casting and identity
+  lock: a written breakdown before candidates, temperament
+  as the qualification over beauty, doubles planned, matched,
+  and labelled by permitted shots, age and growth scheduled
+  or written into the story, ownership and permission settled
+  before the first take and wildlife observed, never baited
+  or handled for a shot without qualified authority; the lock
+  written as visible facts — size against a named scale
+  anchor, coat and each marking's position and side, face,
+  ears, eyes, tail, appendage count, collar or tack as worn
+  objects, one distinguishing mark — copied verbatim into
+  every prompt and handoff, with reference images approved
+  before production. One simple action per clip or take with
+  written start and end states chaining into the next clip,
+  cues invisible or honest with the handler placed where
+  story attention already is, the setup rehearsed rather
+  than the animal, speed and ground within comfort, human
+  performance adapted around the animal with contact
+  choreographed, attempts budgets with stop-and-redesign,
+  and fallbacks written before the day so a declined action
+  never pressures the animal. Handler and working day: one
+  cueing voice, setups at the animal's best hours, travel and
+  acclimatisation at the animal's pace, costume and equipment
+  fitted by the handler and removable instantly, veterinary
+  cover, emergency transport, and escape prevention checked
+  before arrival, the animal wrapped when its work ends and
+  incidents logged into the safety plan. Legal and honest
+  depiction pointers: species, transport, protected-animal,
+  and location permits confirmed in writing and folded into
+  the plan, insurance read against the actual animal work,
+  wildlife distance, baiting, nest, and seasonal rules under
+  qualified guidance, advertising and documentary claims true
+  to the animal, generated animals disclosed where the
+  context requires, agreements and records filed — a working
+  method, not veterinary or legal advice. Continuity across
+  clips checked against the lock: identity, markings and
+  their sides never mirroring, coat state, equipment,
+  position, posture, direction, gait, attention, group
+  spacing, and story state carried from end state to start
+  state, joins cut at holds, wet, mud, and wear moving one
+  way, series inheritance versioned. Sound species-true and
+  picture-true: the right vocalisation matched to visible
+  behaviour, body and surface sound synced to contact
+  selling weight, quiet and distance directed, no distress
+  audio as a shortcut, story-carrying animal sound captioned.
+  Format fit for shorts, series, documentary and natural
+  history, advertising, animation and invented creatures, and
+  background animals. Failure table and pass/fail QC.
+  Universal: any film, genre, medium, platform, or model,
+  live, generated, or hybrid. Ships with an animal plan
+  template.
+
+## [0.42.0] - 2026-12-25
+
+### Added
+
+- `production-safety` — new skill (47 skills): production
+  safety planned before the schedule, for any film, genre,
+  platform, or model, live, generated, or hybrid. One rule
+  — safety is designed before the schedule, and anyone may
+  stop the work: a hazard found after the call sheet is a
+  negotiation against money already spent, the same hazard
+  at script stage is a line changed or a shot redesigned;
+  stopping is easy and protected, restarting is deliberate
+  and named. Hazard identification before the schedule:
+  the script broken down for danger, not just elements,
+  the production itself included as a hazard source —
+  equipment, cables, vehicles between setups, catering,
+  visitors, the journey home — every location walked and
+  photographed for hazards before committing, the people
+  who will do the work asked early, unknowns treated as
+  hazards until resolved with an owner and a date, and
+  identification reopened on every change. Risk assessment
+  in writing: likelihood and severity rated separately
+  against the worst credible outcome, inherent and
+  residual ratings, controls strongest-first — eliminate,
+  substitute, separate, procedures, protective equipment
+  last — an accept line set before the day, competence
+  matched to the hazard, and the reasoning recorded, not
+  just the score. Roles and stop-work authority: one named
+  safety owner per production and per day, everyone may
+  stop work without argument or penalty, only named people
+  restart it, daily briefings specific to today and
+  checked for understanding, no lone working with serious
+  hazards, authority rehearsed before it is needed.
+  Location, weather, and environment: weather thresholds
+  written in prep, night work lit for movement with
+  transport home planned, water and heights under
+  qualified cover with engineered answers, ground and
+  structures checked, the public separated, emergency
+  access kept clear, the place left as found. Vehicles,
+  electrical, fire, and lookalikes: qualified rested
+  drivers and planned routes, electrical work belonging
+  to qualified people with cables routed and protected,
+  fire and effects as specialist work or generated
+  instead, firearms-lookalikes treated as the real thing
+  in every handling rule under a named armourer and never
+  carried in public view, machinery and moving scenery
+  with exclusion zones and rehearsed movement. People who
+  need specific protection: children within legal hours
+  with guardian present and their own agreement honoured,
+  crowds counted with usable exits, animals under
+  qualified handlers with absolute stop authority,
+  intimate and demanding material bounded in writing,
+  anyone who cannot freely refuse given a genuine exit,
+  and private information held by named people only.
+  Fatigue, hours, and welfare: hours, turnaround, breaks,
+  and travel set within law and honest limits and
+  defended when the schedule slips, fatigue assessed
+  across the production, welfare basics provided, health
+  information invited privately and acted on.
+  Communication and emergency readiness: the emergency
+  plan written before the work and briefed daily, first
+  aid matched to the risk, communications tested with a
+  backup, and when something happens people first, then
+  record. Permits, insurance, and the paper interface:
+  permission to be there kept separate from safety to
+  work, permit conditions folded into the plan, insurance
+  verified against the actual activities, qualifications
+  seen and recorded, records kept findable — a working
+  method, not legal advice. Generated and hybrid media
+  safety: dangerous reference never captured for real,
+  digital doubles only on explicit synthetic-use consent,
+  generated danger neither teaching nor inviting real
+  harm, synthetic people endangering no real person, no
+  model trusted as a safety authority, hybrid joins
+  keeping the safe half safe. Incidents, near misses, and
+  learning: everything logged, causes investigated rather
+  than culprits, corrective actions owned and dated, the
+  lesson shared without private details. Format fit for
+  solo creators, shorts and social speed pressure,
+  documentary volatility, honest product demonstration,
+  and series inheritance. Failure table and pass/fail QC.
+  Universal: any film, genre, medium, platform, or model,
+  live, generated, or hybrid. Ships with a safety plan
+  template.
+
+## [0.41.0] - 2026-12-24
+
+### Added
+
+- `props-design` — new skill (46 skills): props as story
+  state with a biography, not dressing placed per shot,
+  for any film, genre, platform, or model, live,
+  generated, or hybrid. One rule — every significant
+  object is designed from its story job, locked as a
+  named reference state, and changed only by an event
+  the audience can account for. Classification before
+  design: hero, working, background, consumable, or cut,
+  with the cut list enforced because every prop on
+  screen is a continuity obligation and a corruption
+  opportunity. Hero design: story job in one sentence,
+  scale stated against the hand and body and judged at
+  the shot sizes and screen size used, material as
+  behaviour — weight, sound, flex, reflection, how it
+  breaks — wear as biography with the pattern designed,
+  not just the amount, pristine chosen rather than
+  defaulted into, one distinguishing mark recorded with
+  its side, and colour value separating from hands,
+  costume, and surfaces. State map and continuity:
+  named states ordered by story time tracking position,
+  orientation, hand and grip, open/closed, on/off,
+  contents and fill level, damage, and where the prop
+  was left; one attributable change at a time; resets
+  photographed from the camera's side; series
+  inheritance versioned. Hands and interaction: grip,
+  weight, and handedness locked, action beats in order
+  with the state after each, mechanisms tested or
+  honestly faked by framing, contact truthful where it
+  is the story, consumable levels moving one direction
+  unless refilled on screen. Duplicates, spares,
+  sacrificial and breakaway versions planned from the
+  action and schedule, matched on the lock, labelled by
+  permitted shots, consumables stocked by reset count,
+  custody held by one named person. Safety and legal
+  lookalikes: dangerous objects designed safe first —
+  inert, blunted, de-powered, or substituted under
+  local rules; money, documents, badges, uniforms, and
+  seals clearly fictional, reading as their category at
+  distance and invented up close; brands and logos
+  cleared or replaced with invented equivalents; sacred
+  and restricted objects consultant-guided; food, skin,
+  and child safety checked; animals never props.
+  Period, place, and class from dated, specific
+  research, technology capability defined and agreed
+  with the script. Generated and hybrid media: prompt
+  order subject, action, hero prop lock, state, hand
+  contact, background few and plain; locks written as
+  visible facts and repeated verbatim per state; text
+  and logos forbidden by design, story text added in
+  the edit; extra objects, second copies, refills, and
+  repairs named as exclusions; corruption angles —
+  fingers merging into grips, duplication, hand swaps,
+  scale breathing, transparent and reflective contents,
+  chains and straps reweaving, mechanisms opening the
+  wrong way, contents refilling, damage healing,
+  background clutter breeding — mitigated by fewer
+  props, simpler silhouettes, one hand and one action
+  per clip, hero inserts, and frame checks at start,
+  middle, and end, with upgrade drift rejected as a
+  fail rather than accepted as a bonus and hybrid joins
+  matched on the lock. Practical craft: materials
+  approved under the film's light, lens, and grade,
+  sourcing and ageing scheduled honestly, maintenance,
+  labelled transport, and custody assigned. Format fit
+  for vertical shorts, series, honest product claims,
+  documentary permission and return, and animation
+  model sheets. Failure table and pass/fail QC.
+  Universal: any film, genre, medium, platform, or
+  model, live, generated, or hybrid. Ships with a props
+  sheet template.
+
 ## [0.40.0] - 2026-12-24
 
 ### Added
