@@ -1,6 +1,6 @@
 ---
 name: location-scouting
-description: Choose and verify locations before generating or shooting: brief-to-location criteria, scout checklist for light, sound, access, permits and safety, reference pack, and weather backup. Use when picking or checking any film location.
+description: Choose, verify, and lock locations for any film, live or AI-generated: brief-to-location criteria, scout checklist for light, sound, access, permits and safety, backups, continuity, and generation locks. Use when picking or checking a place.
 version: 0.1.0
 ---
 
@@ -30,7 +30,13 @@ decides source, direction, and ratio; [set-costume-design](../set-costume-design
 dresses and locks recurring sets; [continuity-supervisor](../continuity-supervisor/SKILL.md)
 holds the place identical across clips and days;
 [production-scheduling](../production-scheduling/SKILL.md) puts
-scouting, permits, and backups on the calendar. This skill finds
+scouting, permits, and backups on the calendar;
+[legal-clearance](../legal-clearance/SKILL.md) clears rights in
+what the place contains; [production-safety](../production-safety/SKILL.md)
+owns the safety plan the scout feeds; [accessibility-design](../accessibility-design/SKILL.md)
+owns access for cast, crew, and audience;
+[drone-aerial-direction](../drone-aerial-direction/SKILL.md) owns
+any shot that leaves the ground over the place. This skill finds
 and verifies the place those skills then work in.
 
 ## 1. Turn the brief into location criteria
@@ -246,8 +252,11 @@ once).
   named, not averaged away. A location that fails safety,
   permission, or a must-not-have is out regardless of its total.
 - **Lock one primary and one backup** per scene group, with
-  dates, hours, and conditions in writing. Everything else is
-  released politely and promptly — owners remember.
+  dates, hours, and conditions in writing, and condense the
+  winner onto the one-page
+  [location sheet](location-sheet-template.md) the shoot day
+  or generation batch will actually work from. Everything else
+  is released politely and promptly — owners remember.
 - **Hand off in writing:** camera geography and angle limits to
   [shot-design](../shot-design/SKILL.md); sun, window, and
   practical facts to [lighting-design](../lighting-design/SKILL.md);
@@ -287,7 +296,139 @@ once).
   generate clips. Treat a failed reverse-angle test exactly like
   a failed scout — choose another place or fewer angles.
 
-## 7. Failure table
+## 7. Read the place like a camera
+
+A scout that only lists facilities misses what the audience
+will actually see. Walk the playing area and read it in layers:
+
+- **Thresholds and depth.** Doors, gates, arches, bends, and
+  level changes are story machinery: entrances, reveals,
+  separations, escapes. Note where a subject can appear,
+  disappear, be framed inside a frame, or be held at a
+  distance — and whether foreground, midground, and background
+  each have something to say, or the shot will be a flat wall
+  behind a face.
+- **Background behaviour.** What moves behind the subject
+  without being asked — traffic, water, trees, crowds,
+  screens, animals? Living backgrounds give production value
+  and continuity risk in the same breath. Decide per angle:
+  welcome it, control it, or choose the angle that excludes it.
+- **Texture, palette, and wear.** Surfaces read at phone size
+  before detail does. Record the dominant colours, materials,
+  and state of repair, and check them against wardrobe, skin
+  tones, product colours, and the film's palette. A place whose
+  colours fight every costume is expensive in every frame.
+- **Scale anchors.** Features of known size — doors, steps,
+  railings, trees, vehicles — that tell the viewer (and a
+  generating model) how big everything is. Note where scale
+  could be misread: featureless walls, oversized furniture,
+  forced-perspective corners. Generated places drift in scale
+  exactly where anchors are missing.
+- **Negative space and caption room.** Where can titles,
+  captions, or a product sit without covering the action? In
+  vertical formats, check the caption band and platform dead
+  zones against the real background, not an imagined clean one.
+- **The unphotogenic truth.** The corner where equipment will
+  pile up, the wall every reverse angle will show, the ceiling
+  that swallows light. Scout the angles the film needs, not
+  the angles the place advertises.
+
+Interiors, exteriors, and built or virtual places each fail
+differently. Interiors fail on space (no room for the camera
+the scene needs), window control, and echo. Exteriors fail on
+weather, sound, public control, and light that will not wait.
+Built and virtual places fail on belief: repeated textures,
+weightless materials, and geography that changes between
+angles. Name the failure mode your candidate invites and
+check for it on purpose.
+
+## 8. Compare true cost, then tech-scout the winner
+
+The cheapest location fee is rarely the cheapest location.
+Compare finalists on true cost:
+
+- **Control.** Can the production hold the place — stop
+  traffic, silence machinery, exclude the public, return
+  tomorrow — or does every take negotiate with the world?
+  Control is worth money; its absence is paid in retakes,
+  generated retries, and schedule slip.
+- **Travel and time.** Distance multiplied by people, days,
+  and equipment moves; a free place two hours away is a paid
+  place with worse light.
+- **Dressing and repair.** What must be added, hidden,
+  cleaned, or restored to make the place match the brief —
+  and, for generation, how much detail must be simplified or
+  excluded to keep the model honest.
+- **Risk.** The cost if the place fails on the day: a backup
+  already scouted and permitted is part of the price of the
+  primary, not an optional extra.
+
+Score finalists against the section 1 criteria with weights
+set before visiting — story job and action geography first,
+beauty last — and keep red lines absolute: safety, permission,
+and must-not-haves cannot be outscored by charm.
+
+Once a primary is locked, run a **tech scout** (in person, or
+as a directed walkthrough with the reference pack) with the
+people or prompts that will use the place: walk the blocking,
+stand at each camera position, confirm power, light, and
+sound decisions, rehearse the weather switch, and agree where
+equipment, cast holding, and the unit base sit. For generated
+scenes the tech scout is a test batch: the hero angle, the
+reverse, and one movement through the space, judged before
+the full generation order. Leave the place as found — scout
+and shoot alike: no damage, no litter, no trace that makes
+the next production unwelcome. Access is part of the read,
+too: step-free routes, seating, shade, toilets, and sensory
+load decide who can work in the place at all (see
+[accessibility-design](../accessibility-design/SKILL.md)).
+
+## 9. Lock the place for generation
+
+A generated location is locked, not described once and hoped
+for. Before the generation batch, write the location lock on
+the [location sheet](location-sheet-template.md):
+
+- **Layout sentence.** One sentence of geography that never
+  changes: what stands where, on which side, at what distance
+  — "stone steps rise left of the door; the window is right of
+  the door; the road bends away behind camera." Every prompt
+  for the place carries it unchanged.
+- **Fixed, movable, forbidden.** Fixed elements appear in
+  every angle that should see them; movable elements (chairs,
+  vehicles, dressing) have a home position and a logged state;
+  forbidden elements (signage, logos, modern intrusions,
+  extra doors) are named as exclusions, not left to chance.
+- **Light logic.** Where light comes from, at what hour, with
+  what colour and hardness, and what it does to faces and
+  surfaces. A place whose sun changes side between clips is
+  two places.
+- **Palette and materials.** The few colours and surfaces that
+  identify the place, stated plainly enough that a prompt, a
+  dressing list, or a colour grade can reproduce them.
+- **Prompt order.** Place first, then subject, then camera,
+  then light, then exclusions — with camera motion and subject
+  motion stated separately, and stillness named where the
+  place must not change: only the camera moves.
+- **Return test.** Generate the place from a second angle and
+  at a second moment before committing the scene. Check the
+  layout sentence against the result element by element:
+  landmarks present, sides correct, scale anchors honest, no
+  multiplied doors, windows, roads, or signs, no readable
+  invented text. A failed return test demotes the place to
+  one-shot use or sends the scene to a simpler location —
+  decided on stills and one test clip, not after a batch.
+- **Drift watch.** During the batch, compare each new clip's
+  geography against the lock before accepting it. Drift is
+  cheapest in the first clip that shows it; the fix is a
+  corrected lock or reference still, not a longer prompt
+  arguing with the last one.
+
+The same lock serves live shooting: it is the continuity
+record the crew dresses to, the second unit matches, and
+pickups are judged against weeks later.
+
+## 10. Failure table
 
 | Failure | Cause | Fix |
 |---------|-------|-----|
@@ -301,8 +442,15 @@ once).
 | Crew cannot reach the set | Access assumed from a map | Walk the route with equipment in mind; check power and unit base |
 | Neighbours shut the shoot down | Public impact never planned | Notify, permit, control crowds and noise hours |
 | Hazard found during the take | Safety walked by nobody | Safety walk on the scout; named stop authority; fail unsafe places |
+| Flat, lifeless frames in a lovely place | Depth, thresholds, and background never read | Read the place in layers; choose angles with foreground and background jobs |
+| Cheapest fee, most expensive day | Fee compared, control and travel ignored | Compare true cost: control, travel, dressing, risk |
+| Generated place changes layout each clip | No layout sentence or fixed/movable/forbidden lock | Write the location lock; carry it unchanged in every prompt |
+| Doors, windows, and signs multiply | Detail-heavy place, no return test | Simplify hero angles; second-angle return test before the batch |
+| Sun changes side between clips | Light logic never locked | Lock source, hour, colour, and hardness on the location sheet |
+| Scale reads wrong, subjects float | No scale anchors in frame or prompt | Note anchors on the scout; keep one in hero angles |
+| Next production refused the place | Place left damaged or dirty | Photograph arrival state; leave no trace; restore as agreed |
 
-## 8. Pass/fail QC
+## 11. Pass/fail QC
 
 The location passes only if all are true:
 
@@ -330,7 +478,24 @@ The location passes only if all are true:
       lighting, continuity, and scheduling
 - [ ] Re-verification scheduled inside the final week before
       the shoot or generation batch
+- [ ] Place read in layers: thresholds, depth, background
+      behaviour, texture and palette, scale anchors, caption
+      room — and the unphotogenic angles included
+- [ ] Finalists compared on true cost (control, travel,
+      dressing, risk) with weights set before visiting and
+      red lines absolute
+- [ ] Tech scout or test batch run with the people or prompts
+      that will use the place; blocking walked, weather switch
+      rehearsed, access checked, leave-no-trace agreed
+- [ ] Location lock written on the location sheet: layout
+      sentence, fixed / movable / forbidden elements, light
+      logic, palette and materials, prompt order, return-test
+      result, drift watch during the batch
 
 Any unchecked box is a fail with a named fix, not a judgement call.
 
-Template: [location-scout-template.md](location-scout-template.md).
+Templates: [location-scout-template.md](location-scout-template.md)
+(one sheet per candidate, filled across the scout) and
+[location-sheet-template.md](location-sheet-template.md) (the
+one-page lock for the chosen place: shoot day or generation
+batch).

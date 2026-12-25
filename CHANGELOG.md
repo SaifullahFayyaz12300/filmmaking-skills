@@ -3,6 +3,62 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.45.0] - 2026-12-25
+
+### Changed
+
+- `location-scouting` — deepened (49 skills): choosing,
+  verifying, and locking locations for any film, genre,
+  platform, or model, live, generated, or hybrid, brought to
+  the depth of the recent skills. The governing rule is
+  unchanged — scout the hour, the angle, and the sound, not
+  the postcard — and the existing method stands: brief-to-
+  location criteria with must-haves and disqualifiers, cheap
+  desk scouting with a primary, alternative, and fallback,
+  the scout checklist (light at the shoot hour, a two-minute
+  sound listen, access, power, and logistics, written permits
+  and rights, a safety walk with stop authority, weather
+  behaviour with a scouted cover set and written decision
+  point, continuity across clips and days), the reference
+  pack, scored decisions, and written handoffs. New depth in
+  three areas. Reading the place like a camera: thresholds
+  and depth as story machinery, background behaviour welcomed,
+  controlled, or excluded per angle, texture, palette, and
+  wear checked against wardrobe and product colours, scale
+  anchors named where scale could be misread, negative space
+  and caption room checked against the real background, the
+  unphotogenic angles scouted on purpose, and interiors,
+  exteriors, and built or virtual places each checked for
+  their own failure mode — space, window control, and echo;
+  weather, sound, and public control; repeated textures and
+  geography that changes between angles. True cost and the
+  tech scout: finalists compared on control, travel and time,
+  dressing and repair, and risk, with weights set before
+  visiting and safety, permission, and must-not-haves as
+  absolute red lines no score can outvote; the locked primary
+  then tech-scouted with the people or prompts that will use
+  it — blocking walked, camera positions stood at, the
+  weather switch rehearsed, access checked, leave-no-trace
+  agreed — or, for generated scenes, a test batch of hero
+  angle, reverse, and one movement judged before the full
+  generation order. Locking the place for generation: a
+  written location lock with a layout sentence carried
+  unchanged in every prompt, fixed, movable, and forbidden
+  elements, locked light logic, palette and materials, prompt
+  order with camera and subject motion stated separately and
+  stillness named, a second-angle return test checked element
+  by element (landmarks, sides, scale, no multiplied doors,
+  windows, roads, or signs, no readable invented text) that
+  demotes a failing place to one-shot use before the batch,
+  and a drift watch that fixes the lock or reference still
+  rather than arguing with the last prompt; the same lock
+  serves live continuity and pickups. Failure table and
+  pass/fail QC extended to match. Ships with a new location
+  sheet template — the one-page lock for the chosen place,
+  covering the lock itself, reference pack, shoot-day facts,
+  generation-batch checks, handoffs, and re-verification —
+  alongside the existing location scout template.
+
 ## [0.44.0] - 2026-12-25
 
 ### Added
