@@ -3,6 +3,59 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.48.0] - 2026-12-26
+
+### Added
+
+- `food-direction` — new skill (52 skills): directing food
+  and drink in any film, genre, platform, or model, live,
+  generated, or hybrid. One rule — food on screen must
+  look, move, and change like food, fresh when it should
+  be fresh, hot when it should be hot, eaten when it is
+  eaten, and no shot is worth an allergic reaction, a
+  burn, spoiled food served as safe, or a performer forced
+  to swallow. Earn the food: every sequence given a
+  one-sentence story job an empty table could not do as
+  well — appetite, care, status and place, conflict,
+  comedy, disgust or danger, time and season, absence.
+  The food lock written before the shot list: dish as
+  visible facts copied verbatim, state rung on a named
+  ladder, freshness signals protected, texture and how it
+  breaks, temperature as behaviour, hands, mouths, and
+  tools, sound state, duplicates and the camera-fresh
+  clock, and exclusions. Each state directed by its
+  physics — raw surfaces reading true, cooking changing
+  over time with heat from a source, plating composed for
+  the shot size, eating that changes plate, food, face,
+  and hands, aftermath directed rather than reset. Shot,
+  light, and sound selling the state honestly: steam
+  rising and thinning from hot food only, gloss and
+  moisture at the locked level, colour kept edible, focus
+  as appetite's editor, sizzle and crunch fading as food
+  cools and plates empty. People carrying the meal
+  truthfully, with costume and makeup tracked through it.
+  Source chosen per sequence — real, substitute,
+  practical, generated, or implied — against control,
+  repeatability, safety, cost, and honesty, with written
+  fallbacks for the dish that fails and the performer who
+  cannot eat it. Safety, hygiene, and consent written
+  before the meal: allergies asked and believed,
+  ingredients known, hygiene and temperature limits held,
+  eating agreed take by take with substitutes and a spit
+  arrangement, alcohol substituted, waste planned, named
+  stop authority, stop honoured — a working method, not
+  food-safety or medical advice. Continuity across clips:
+  state ladder per dish, portion, position, bite side, and
+  glass level held, freshness joins matched, evidence
+  persisting. Generated food prompted from the lock with
+  evidence named, and checked frame by frame for plastic
+  surfaces, causeless steam, merging hands, uneaten bites,
+  lying texture, multiplying dishes, breathing scale,
+  invented text, culture as costume, and appetite drift,
+  with safe alternatives when a shot keeps failing. Honest
+  depiction, format fit, failure table, and pass/fail QC.
+  Ships with a food plan template.
+
 ## [0.47.0] - 2026-12-26
 
 ### Added
