@@ -3,6 +3,95 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.47.0] - 2026-12-26
+
+### Added
+
+- `weather-direction` — new skill (51 skills): directing
+  weather as storytelling in any film, genre, platform, or
+  model, live, generated, or hybrid. One rule — weather is
+  a force with a cause, a direction, and consequences,
+  never wallpaper, and no shot is worth a lightning strike,
+  a flooded road, a heat collapse, or a frozen performer.
+  Earn the weather: every sequence given a one-sentence
+  story job a neutral sky could not do as well — pressure,
+  mood, concealment, transformation, scale, comedy,
+  transition, deliberate calm. The weather lock written
+  before the shot list: type and rung on a named ladder,
+  direction, temperature as behaviour, visibility distance,
+  ground and sky state, sound state, evolution arc, and
+  exclusions. Each kind directed by its physics — rain
+  wetting in order and pooling, snow accumulating and
+  recording tracks, wind leaning everything one way in
+  gusts, fog layering with distance, heat showing in
+  behaviour and sourced shimmer, lightning with a storm and
+  a thunder delay. Light, camera, and sound agreeing with
+  the sky; people, costume, props, vehicles, and animals
+  carrying the weather truthfully. Source chosen per
+  sequence — real, practical, post/VFX, generated, or
+  implied — against control, repeatability, safety, and
+  cost, with written fallbacks for weather that does not
+  arrive and weather that arrives too much. Safety
+  thresholds written before the sky: lightning stand-down,
+  heat and cold limits, wind limits for structures and
+  aircraft, flood and visibility rules, audience flashing
+  limits, named stop authority, abort honoured — a working
+  method, not meteorological or safety advice. Continuity
+  across clips: state ladder per person and place,
+  direction held through reverses, intensity joins matched,
+  evidence persisting, light and sound moving with the arc.
+  Generated weather prompted from the lock with evidence
+  named, and checked frame by frame for precipitation
+  through cover, wrong-way fall, dry people, disagreeing
+  ground, fog walls, causeless lightning, melting heat,
+  resetting state, multiplying props, invented text, and
+  postcard drift, with safe alternatives when a shot keeps
+  failing. Honest depiction, format fit, failure table, and
+  pass/fail QC. Ships with a weather plan template.
+
+## [0.46.0] - 2026-12-26
+
+### Added
+
+- `underwater-direction` — new skill (50 skills): directing
+  underwater shots in any film, genre, platform, or model,
+  live, generated, or hybrid. One rule — water is a location
+  with its own physics and its own clock, never a blue
+  filter, and no shot is worth a held breath, a forced
+  descent, or a disturbed animal. Earn the submersion:
+  every shot given a one-sentence story job the surface
+  could not do as well — immersion, discovery, danger,
+  freedom, scale, transition, point of view, concealment.
+  Choose the water before the shot — ocean, reef, wreck,
+  lake, river, pool, tank, aquarium, or generated — locked
+  in writing with visibility range, depth band, temperature,
+  current, bottom, entry and exit, and a fallback if
+  conditions close in; overhead environments only with
+  specialists. Depth, light, and colour: colour leaving in
+  order, contrast falling off with distance, wide-and-close
+  framing, caustics and shafts only with a cause, honest
+  particles without backscatter, the bright surface ceiling.
+  Breath, buoyancy, and performance: air as a clock never
+  negotiated, qualified limits with safety cover, bodies at
+  water speed, hair and cloth floating, bubbles rising from
+  their source, no clear dialogue underwater. Camera as
+  directed drift, one move per take or clip, split-level
+  waterline placed on purpose, orientation readable. Safety,
+  wildlife, and place: named qualified supervision with
+  absolute stop authority, written plan and abort criteria
+  briefed on land, currents and entanglement designed
+  against, cold and fatigue scheduled against, wildlife
+  never touched, fed, chased, or cornered, leave no trace —
+  a working method, not diving or safety advice. Continuity
+  across the surface: wet state tracked, geography held,
+  sound crossing by design. Generated water prompted like a
+  dive plan and checked frame by frame for breathing without
+  air, returning gravity, impossible clarity, missing
+  ceilings, sinking bubbles, multiplying creatures, invented
+  text, dry performance, and postcard drift. Honest
+  depiction, format fit, failure table, and pass/fail QC.
+  Ships with an underwater plan template.
+
 ## [0.45.0] - 2026-12-25
 
 ### Changed
