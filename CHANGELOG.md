@@ -3,6 +3,80 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.49.0] - 2026-12-26
+
+### Added
+
+- `sports-direction` — new skill (53 skills): directing
+  sport and athletic action in any film, genre, platform,
+  or model, live, generated, or hybrid. One rule — sport
+  on screen must obey its own rules, its own clock, and
+  its own bodies, the score, the effort, and the fatigue
+  all earned in view, and no shot is worth an injury, a
+  concussion played for laughs, a child pushed past safe
+  effort, or a performer asked to do at full speed what
+  training has not prepared. Earn the sport: every
+  sequence given a one-sentence story job a kitchen
+  argument could not do as well — contest, belonging,
+  body and limit, status and place, ritual and season,
+  comedy, corruption, absence. The sport lock written
+  before the shot list: game as visible facts copied
+  verbatim, rules the audience needs and how the film
+  teaches them, score and clock rung on a named ladder,
+  bodies and ability with doubles placed, effort and
+  fatigue arc, kit and equipment state, crowd and sound
+  state, duplicates and resets, and exclusions. Each
+  kind directed by its logic — team ball sports with
+  geography, possession, and true numbers, racing against
+  a clock that is a character, combat and racket sports
+  where distance is the dialogue and contact has
+  consequences, training as repetition with variation,
+  watching sport with reaction timing after the event.
+  Shot, light, and sound selling the fixture honestly:
+  size chosen for geography or bodies, light sourced in
+  the venue, kit colours separable, surface changing
+  under play, effort evidence named per shot, crowd and
+  mix moving with the clock, text designed not
+  generated. People carrying the contest truthfully:
+  skill level as character, fatigue directed rather than
+  sprayed on, opponents with a plan, officials with a
+  standard, crowd cast not filled, no fake reactions, no
+  crowd appearing from an empty start. Source chosen per
+  sequence — real fixture, staged with athletes, staged
+  with performers, practical, generated, or implied —
+  against control, repeatability, safety, cost, and
+  honesty, with written fallbacks for the fixture that
+  fails and the passage a performer cannot do. Safety,
+  consent, and honesty written before the fixture:
+  medical state asked and believed, load and rest planned
+  like a training week, head-contact protocol governing
+  with no comedy exemption, children protected, qualified
+  supervision for water, height, speed, and animals,
+  likenesses and marks cleared, crowd safety planned,
+  named stop authority, stop honoured — a working
+  method, not medical, coaching, safeguarding, or legal
+  advice. Continuity across clips: score, clock,
+  possession, and direction held, bodies, bookings, and
+  injuries tracked, fatigue joins matched, surface and
+  weather evidence persisting, one ball accounted for,
+  crowd bed unbroken. Generated sport prompted from the
+  lock with evidence named, and checked frame by frame
+  for multiplying players, second balls, limb and kit
+  corruption, physics and rules lies, freshness reset,
+  crowd tells, invented text, and effort drift, with safe
+  alternatives when a shot keeps failing. Honest
+  depiction, format fit, failure table, and pass/fail QC.
+  Ships with a sports plan template.
+
+### Changed
+
+- README top rewritten: install and try commands first
+  (`pip install skill-pack`, then `skillpack install`
+  one skill from this repo), three starter skills named
+  (credit-saver, continuity-supervisor, script-doctor),
+  plain writing with no badges. Skill table unchanged
+  apart from the new row and count.
+
 ## [0.48.0] - 2026-12-26
 
 ### Added
