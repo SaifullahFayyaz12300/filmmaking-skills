@@ -3,6 +3,132 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.51.0] - 2026-12-27
+
+### Added
+
+- `horror-direction` — new skill (55 skills): directing
+  horror and suspense in any film, genre, platform, or
+  model, live, generated, or hybrid. One rule — dread is
+  built by withholding, and every scare spends it: the
+  audience must know enough to imagine something worse
+  than you can show, the threat must obey rules they can
+  learn, and no shot is worth a performer genuinely
+  terrified, an unsafe stunt in the dark, or a jump scare
+  bought with volume alone. Earn the fear: every
+  frightening sequence given a one-sentence story job —
+  reveal, cost, choice, turn, release — with escalation by
+  kind, unease to confirmation to contact to cost, never
+  only by size. The threat lock written before the shot
+  list: visible facts copied verbatim, what it wants, what
+  it can and cannot do, how it can be survived, exclusions,
+  and rule-breaks paid for in story rather than used for
+  convenience. Withholding as the main effect: effect
+  before cause, threat framed out then allowed to enter,
+  reaction held while the reveal is cut, one clear look
+  budgeted like money and then withdrawn, false scares
+  rationed and still made to reveal. Sound leads and
+  picture confirms: designed silence and a withdrawn room
+  tone, a rationed threat signature, off-screen sound
+  building unseen space, stings that earn their volume and
+  survive small speakers, breath and body sounds, music
+  that argues instead of announcing. Darkness that reads:
+  one motivated source per space, silhouette before detail,
+  honest geography, faces readable at the moment of
+  understanding, tested on a phone in a bright room, and
+  flicker and strobe treated as a safety issue, not style.
+  Performance as behaviour: a task fear interrupts, small
+  tells escalating, smart characters making hard choices,
+  screams as punctuation, and children and animals never
+  actually frightened. Source chosen per sequence —
+  practical, staged, implied, generated, or hybrid —
+  against control, repeatability, safety, cost, and
+  honesty, with written fallbacks. Safety and care written
+  before the scare: named stop authority, dark-set paths
+  and a lit route out, consent for touch, restraint, and
+  proximity, psychological load scheduled like physical
+  load, audience warnings and flashing-light limits — a
+  working method, not medical, psychological, safeguarding,
+  or legal advice. Continuity across clips: threat
+  knowledge, damage and evidence, light and sound state,
+  and performance state held at every join. Generated
+  horror checked frame by frame for almost-faces, hands
+  and contact, multiplying figures, invented text, physics
+  lies, and freshness reset, with safe alternatives when a
+  shot keeps failing. Format fit, failure table, and
+  pass/fail QC. Ships with a horror plan template.
+
+## [0.50.0] - 2026-12-27
+
+### Added
+
+- `dance-direction` — new skill (54 skills): directing
+  dance in any film, genre, platform, or model, live,
+  generated, or hybrid. One rule — dance on screen is
+  choreography for one camera, not for a room, every body
+  on a shared count, every formation readable from the
+  lens that is actually there, every landing earned by
+  the music, and no shot is worth a torn muscle, a
+  dropped partner, a child pushed past safe effort, or a
+  performer asked to repeat at full speed what rehearsal
+  has not prepared. Earn the dance: every sequence given
+  a one-sentence story job a kitchen conversation could
+  not do as well — joy and release, seduction and
+  courtship, belonging and ritual, contest and status,
+  work and discipline, comedy and humiliation, grief and
+  absence, transformation. The dance lock written before
+  the shot list: dance as visible facts copied verbatim,
+  track counted with tempo, phrase starts, and edit
+  points, phrase map of named sections and counts, bodies
+  and ability with doubles placed, effort and breath arc,
+  costume and floor state, room and sound state,
+  duplicates and resets, and exclusions. Choreography for
+  camera, not stage: facing the lens that exists,
+  formations as pictures readable at the planned shot
+  size, spacing that keeps bodies separate, depth and
+  levels, travel with a held screen direction, stillness
+  directed, unison, canon, and counterpoint chosen per
+  phrase, partner work as contact with counts, entrances
+  and exits counted. Counts, beats, and music sync: one
+  phrase map for dancers, camera, editor, and prompt,
+  landings on named counts with preparation counted
+  before them, musicality beyond the downbeat, playback
+  the dancers hear matching the edit, tempo honest in
+  breath, hair, and cloth, silence and breakdowns
+  choreographed. Camera movement and coverage: the camera
+  dances or watches per phrase, moves counted with
+  composed start and end frames, wide for formation,
+  medium for partner work, close for effort, feet and
+  hands covered as evidence, cuts landing on counts, lens
+  and distance as claims, light sourced in the room,
+  costume colours separable, text designed not generated.
+  Source chosen per sequence — real dancers, staged with
+  dancers, staged with performers, practical, generated,
+  or implied — against control, repeatability, safety,
+  cost, and honesty, with written fallbacks for the number
+  that fails and the phrase that cannot be done.
+  Rehearsal and safety written before the number: named
+  dance person with stop authority, phrases taught at
+  marking, half, then full speed with camera angles
+  rehearsed, medical state asked and believed, load
+  planned like a training week, partner work and lifts
+  rehearsed with bail-outs, children protected, consent
+  for touch and dignity agreed, floor inspected — a
+  working method, not medical, coaching, safeguarding, or
+  legal advice. Continuity across clips: phrase and count
+  state, formation, position, and facing held, partners
+  tracked, effort joins matched, costume and floor
+  evidence persisting, track unbroken across joins.
+  Generated dance prompted from the lock with evidence
+  named, and checked frame by frame for extra limbs,
+  sliding feet, partner merging, multiplying dancers,
+  count drift, costume and hair corruption, physics lies,
+  freshness reset, crowd tells, invented text, and
+  virtuosity drift, with safe alternatives when a shot
+  keeps failing. Honest depiction, format fit, failure
+  table, and pass/fail QC. Ships with a dance plan
+  template.
+
 ## [0.49.0] - 2026-12-26
 
 ### Added
