@@ -1,8 +1,6 @@
 # filmmaking-skills
 
-Working methods for AI filmmaking, written as skills any AI model can
-follow. Each skill is one folder with a `SKILL.md` instruction file and,
-for most of them, a plan template you fill in as you work.
+56 filmmaking methods any AI model can follow. One folder, one skill.
 
 ## Try it
 
