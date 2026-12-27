@@ -3,6 +3,56 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.52.0] - 2026-12-27
+
+### Added
+
+- `comedy-direction` — new skill (56 skills): directing
+  comedy in any film, genre, platform, or model, live,
+  generated, or hybrid, as the directing layer over
+  comedy-timing's beat mechanics. One rule — comedy is
+  character under pressure, played straight: the audience
+  laughs when someone they understand wants something
+  badly, meets a world that will not cooperate, and refuses
+  to admit defeat, and no joke is worth a performer
+  humiliated for real, a stunt nobody rehearsed, or a laugh
+  bought by punching at someone who cannot answer back.
+  Earn the laugh: every comic sequence given a
+  one-sentence story job — reveal, pressure, turn, release,
+  bonding — with escalation by kind, embarrassment to
+  exposure to consequence. The comedy lock written before
+  the shot list: kind of funny, whose point of view, the
+  comic engine, character comic facts copied verbatim, the
+  world's rules, and exclusions. Setup and payoff
+  architecture: plants shown plainly and early, payoffs
+  that change something, running gags escalating by one
+  variable, callbacks never explained. Performance as
+  restraint: play the want, never the joke, status as the
+  dial, the straight role directed as a lead, ensemble
+  rhythm over individual turns. Camera that protects
+  jokes: relationships framed, gag geography readable, a
+  still frame under moving comedy, shot size as joke size,
+  and no underlining moves. Editing that protects the
+  reaction and leaves air for the laugh. Visual gags and
+  physical comedy as rehearsed choreography, with the
+  aftermath held. Tone control and taste: who the joke is
+  on, dark comedy, cringe, and satire held to the lock.
+  Source chosen per sequence — real performers, staged,
+  practical, generated, or implied — against control,
+  repeatability, safety, cost, and honesty, with written
+  fallbacks. Safety and care written before the gag: named
+  stop authority, consent for touch, mess, and
+  embarrassment, no real humiliation as raw material — a
+  working method, not medical, psychological, safeguarding,
+  or legal advice. Continuity across clips: comic
+  knowledge, lies in progress, damage and evidence, and
+  performance state held at every join. Generated comedy
+  checked frame by frame for early reactions, melting
+  expressions, multiplying people, invented text, physics
+  lies, and freshness reset, with safe alternatives when a
+  shot keeps failing. Format fit, failure table, and
+  pass/fail QC. Ships with a comedy plan template.
+
 ## [0.51.0] - 2026-12-27
 
 ### Added
