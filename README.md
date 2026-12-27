@@ -6,7 +6,7 @@ Most AI film work wastes credits on preventable failures: the character changes 
 
 ## What is inside
 
-56 skills, each one folder with clear instructions and a plan template:
+57 skills, each one folder with clear instructions and a plan template:
 
 - **credit-saver** — plan first, approve cheap stills, generate once
 - **continuity-supervisor** — same subject, wardrobe, light and motion across clips

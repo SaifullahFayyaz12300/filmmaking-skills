@@ -3,6 +3,62 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.53.0] - 2026-12-27
+
+### Added
+
+- `romance-direction` — new skill (57 skills): directing
+  romance in any film, genre, platform, or model, live,
+  generated, or hybrid, as the directing layer over
+  story-structure's arc and dialogue-writing's words. One
+  rule — romance is two people changing each other's
+  behaviour over time: the audience believes love when each
+  does, risks, and gives up things for the other that they
+  would not do for anyone else, played at a distance the
+  story has earned, and no shot is worth a performer touched
+  beyond what was agreed, exposed for real, or humiliated,
+  and no romance is ever built on a minor. Earn the feeling:
+  every romantic sequence given a one-sentence story job —
+  reveal, pressure, turn, repair, rest — with escalation by
+  kind, noticing to choosing to confessing to costing to
+  staying. The romance lock written before the shot list:
+  kind of love, want vs need per person, why this person and
+  no other, character facts copied verbatim, the world's
+  rules, and exclusions. Chemistry as behaviour, not looks:
+  attention, adjustment, risk, play, friction with a fit, and
+  unglamorous care. Gaze and eyelines directed as an
+  instrument — the look held one beat too long, motivated
+  aversions, watching unobserved, eyelines meeting in every
+  reverse. The distance ladder climbed rung by rung, with
+  retreats kept, barriers that mean something, who closes
+  the distance, and a touch vocabulary spent in order.
+  Objects and places carrying feeling: the kept object, the
+  shared place, the task done together, absence staged.
+  Fair obstacles external and internal, confession as a
+  costly action, a refusal honoured, repair as changed
+  behaviour over time rather than a grand gesture, and
+  endings earned by choice, echoing the first image, never
+  rescued by coincidence. Consent and intimacy boundaries
+  written first: specific, prior, written, and revocable
+  consent, choreographed contact, closed set, barriers and
+  implication over exposure, no real humiliation or
+  exposure as raw material, minors an absolute line in any
+  form — a working method, not medical, psychological,
+  safeguarding, or legal advice. Camera framing the
+  relationship, shot size as intimacy size, reactions
+  protected with air. Source chosen per sequence — real
+  performers, staged, practical, generated, or implied —
+  against control, repeatability, safety, cost, and honesty,
+  with written fallbacks. Continuity across clips:
+  relationship state, ladder rung, objects and evidence, and
+  performance temperature held at every join. Generated
+  romance checked frame by frame for two-face identity
+  drift, hands and contact corruption, gaze direction
+  failure, early emotion, multiplying people, invented text
+  and jewellery, and freshness reset, with safe alternatives
+  when a shot keeps failing. Format fit, failure table, and
+  pass/fail QC. Ships with a romance plan template.
+
 ## [0.52.0] - 2026-12-27
 
 ### Added
