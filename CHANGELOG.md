@@ -3,6 +3,82 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.55.0] - 2026-12-28
+
+### Added
+
+- `mystery-direction` — new skill (59 skills): directing
+  mystery and investigation in any film, genre, platform, or
+  model, live, generated, or hybrid, as the puzzle layer
+  over story-structure's arc, distinct from
+  thriller-direction's forward suspense — mystery looks
+  backwards, asking what already happened and whether the
+  audience could fairly work it out. One rule — a mystery is
+  a fair contest between the film and the audience: every
+  fact needed for the answer is shown honestly before the
+  reveal, every false trail is planted from evidence that
+  truly exists in the story, and no solution is bought by
+  hiding the one fact that mattered, inventing a culprit the
+  film never introduced, or endangering anyone to stage the
+  question. Earn the question: every sequence given a
+  one-sentence story job — open, narrow, complicate,
+  misdirect fairly, answer in part, reveal — with escalation
+  by kind, curiosity to suspicion to contradiction to cost.
+  The mystery lock written before the shot list: central
+  question in plain words, true answer written first, the
+  suspect set with means, opportunity, and motive per
+  person including the true one, world rules established
+  before deduction needs them, exclusions, and the ending's
+  promise. Fair play kept in a clue ledger — fact shown,
+  likely conclusion, true meaning — clues shown clearly
+  enough to remember and re-read inside ordinary business,
+  one innocent first meaning each, investigator and
+  audience learning together, deduction shown in behaviour
+  rather than announced, and no new machinery carrying the
+  reveal. Suspects as people with wants beyond the secret
+  and innocent reasons to lie, cleared and convicted by
+  evidence rather than charm, the culprit's behaviour
+  readable twice, and an investigator with a method and a
+  priced-in flaw. Red herrings honestly planted from true
+  facts, rationed, clearing into a small truth of their
+  own, never fabricated evidence and never requiring the
+  investigator to ignore what the audience saw.
+  Investigation geography taught before it is needed:
+  distances and times as facts, the scene of the question
+  as a locked document, return visits re-reading the same
+  place, interview geography, and sides never mirrored.
+  Questioning that changes the ledger every time, answers
+  directed as behaviour, the same question asked twice,
+  silence as information, and power staged honestly. The
+  reveal cashed fairly: the answer reachable and audited
+  fact by fact, earlier scenes re-read rather than
+  contradicted, the chain shown briefly in behaviour,
+  understanding given a face, behaviour changing within a
+  beat, cost after truth, and ambiguity only where the
+  shown facts support it. Sound, light, and camera for
+  deduction: frame the evidence and the reader, shot size
+  as evidence size, sound as testimony, music that never
+  accuses one suspect. Safety, honesty, and care: staged
+  wrongdoing inside the safety plan with named stop
+  authority and inert props, consent for touch and
+  restraint, children and animals never actually
+  frightened, method shown at story level only and never
+  as a manual for wrongdoing, and real people never treated
+  as fictional suspects — a working method, not medical,
+  psychological, safeguarding, or legal advice. Source
+  chosen per sequence — real performers, staged, practical,
+  generated, or implied — with written fallbacks.
+  Continuity across clips: clue state, evidence, timeline,
+  knowledge, and performance state held at every join.
+  Generated mystery checked frame by frame for evidence
+  changing identity, invented text carrying the clue,
+  rearranging geography, knowledge leaking into
+  performance, multiplying people, hands and contact
+  corruption, early emotion, and freshness reset, with safe
+  alternatives when a shot keeps failing. Format fit,
+  failure table, and pass/fail QC. Ships with a mystery
+  plan template.
+
 ## [0.54.0] - 2026-12-28
 
 ### Added
