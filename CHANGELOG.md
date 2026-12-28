@@ -3,6 +3,157 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.57.0] - 2026-12-28
+
+### Added
+
+- `sci-fi-direction` — new skill (61 skills): directing
+  science-fiction scenes in any film, genre, platform, or
+  model, live, generated, or hybrid, as the world layer
+  over story-structure's arc, distinct from
+  thriller-direction's forward suspense,
+  mystery-direction's backward-looking puzzle,
+  horror-direction's dread, and western-direction's
+  frontier grammar — this skill owns whether the invented
+  world behaves the same way twice. One rule — science
+  fiction is a promise kept under pressure: the film may
+  invent any rule it can state, but once stated, the rule
+  binds the heroes exactly as it binds everyone else,
+  every piece of invented technology has a cost, a limit,
+  and a failure mode, and no spectacle is worth a
+  performer genuinely endangered, a real people's culture
+  worn as alien costume, or a climax bought by a
+  capability the film never established. Earn the wonder:
+  every sequence given a one-sentence story job — arrive,
+  demonstrate the rule, pay the cost, escalate the system,
+  confront the choice, return or fail to — with escalation
+  by kind, unfamiliar to costly to dangerous to a choice
+  that cannot be taken back. The sci-fi lock written
+  before the shot list: premise in plain words, miracle
+  budget, a contract per technology (does, cannot,
+  consumes, takes, fails), physical rules, the society the
+  rules built, exclusions, and the ending's promise.
+  Rules taught in ordinary use before they are spent,
+  limits binding the heroes first, failure planted
+  fairly, maintenance and scarcity as world-building, new
+  capability introduced like a character. Production
+  design as a language: silhouette first, materials
+  telling the economics, colour and light with sources,
+  interfaces as behaviour with text added in post,
+  cultures differing in logic rather than costume, wear
+  accumulating, eras evolving on purpose. Scale measured
+  against humans, distance as shown time, geography taught
+  before it is spent, gravity, air, and sky behaving in
+  every frame. People with wants beyond the premise,
+  competence in the hands, exposition smuggled in use,
+  non-human people with wants, limits, and standing,
+  antagonists with a logic the world explains. VFX shots
+  planned as plates plus elements: clean plates,
+  references, interaction and contact, camera behaviour
+  costed, previs for the expensive shots, practical
+  anchors where hands go, written fallbacks. Sound with a
+  consistent voice per technology, silence with physics,
+  atmosphere as information, alarms rationed and
+  meaningful, voices through systems intelligible. Safety,
+  honesty, and care: nobody genuinely endangered, suits
+  and sealed costumes planned as safety equipment, prop
+  weapons inert and controlled under the safety plan with
+  named stop authority, real cultures never alien
+  costumes, real science claims checked or labelled
+  invention, likeness and voice consented and cleared,
+  method at story level only, never a manual — a working
+  method, not scientific, medical, legal, or safety
+  advice. Source chosen per sequence — real, staged,
+  practical, generated, or implied — with a credit-saving
+  generation order: lock in words, cheap reference stills
+  approved, hardest interaction tested short, reusable
+  plates, ordinary coverage, expensive spectacle last.
+  Continuity across clips: rule, technology, geography,
+  body, society, and knowledge state held at every join.
+  Generated sci-fi checked frame by frame for morphing
+  technology, interface gibberish, scale drift, physics
+  forgetting itself, corrupting bodies and suits,
+  multiplying people and machines, rearranging geography,
+  freshness reset, and early emotion, with safe
+  alternatives when a shot keeps failing. Format fit,
+  failure table, and pass/fail QC. Ships with a sci-fi
+  plan template.
+
+## [0.56.0] - 2026-12-28
+
+### Added
+
+- `western-direction` — new skill (60 skills): directing
+  western and frontier scenes in any film, genre, platform,
+  or model, live, generated, or hybrid, as the frontier
+  layer over story-structure's arc, distinct from
+  thriller-direction's forward suspense and
+  mystery-direction's backward-looking puzzle — this skill
+  owns the ground both stand on: distance, code, and
+  consequence. One rule — a western is a code tested by
+  distance: the land is a real place with a real history
+  and people already in it, every journey costs the time,
+  water, and strength it should, every act of violence is
+  an accounting the film must settle, and no shot is worth
+  a rider, horse, or bystander genuinely endangered, a
+  real weapon handled casually, or a people's history worn
+  as a costume. Earn the horizon: every sequence given a
+  one-sentence story job — arrive, endure, belong or
+  refuse, test the code, confront, depart — with escalation
+  by kind, discomfort to scarcity to a broken rule to an
+  irreversible choice. The western lock written before the
+  shot list: place and period in plain words, who was
+  already here named with standing in the story, the code
+  stated as behaviour, distances as facts in hours, the
+  economy of the place, exclusions, and the ending's
+  promise. Land and distance as geography that charges
+  rent: the map taught before it is spent, distance shown
+  as time, water, forage, and shelter as plot, the horizon
+  as a direction, weather with a season and a memory, and
+  screen direction as a contract. The town as a community
+  machine: every building with a job, work visible, the
+  code enforced in small observances first, power with an
+  address, outsiders as a test, and celebration and
+  mourning beside hardship. People with wants beyond the
+  plot, competence in the hands, pasts carried rather than
+  recited, silence as a register, antagonists with a logic
+  the land explains, and women, children, elders, and
+  workers as people with standing. Arrival, departure,
+  staying, and returns priced at thresholds with keepers.
+  Confrontation directed as the accounting, not the
+  gunplay: the debt named before it is collected, words
+  carrying the first half, geography taught before it is
+  needed, violence brief, costly, and consequential, mercy
+  and refusal as climaxes, aftermath given its time, and
+  method at story level only, never a manual. Horses as
+  animals, not vehicles; tack, tools, and clothes showing
+  use; labour's rhythm and season; skill shown in
+  sequence; equipment failure as a story fact. Sound,
+  light, and camera for open country: the person framed
+  against distance, the horizon composed, light with an
+  hour and a cost, silence with a floor, off-screen sound
+  as early warning, music arguing rather than announcing,
+  and faces under hats readable on a small screen. Safety,
+  honesty, and care: nobody genuinely endangered, prop
+  weapons inert and controlled under the safety plan with
+  named stop authority, animals and children never
+  frightened or exhausted for effect, history never a
+  costume and stereotype never tradition, land claims and
+  historical violence given their weight or left alone,
+  real places and people cleared — a working method, not
+  historical, legal, medical, or animal-care advice.
+  Source chosen per sequence — real, staged, practical,
+  generated, or implied — with written fallbacks.
+  Continuity across clips: geography, bodies, animals,
+  wardrobe, community, and code state held at every join.
+  Generated western checked frame by frame for animal legs
+  and gait, hands and reins, hats and identity drift,
+  invented text, multiplying people and animals,
+  rearranging geography, freshness reset, and early
+  emotion, with safe alternatives when a shot keeps
+  failing. Format fit, failure table, and pass/fail QC.
+  Ships with a western plan template.
+
 ## [0.55.0] - 2026-12-28
 
 ### Added
