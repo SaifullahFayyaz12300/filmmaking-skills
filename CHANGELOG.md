@@ -3,6 +3,65 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.54.0] - 2026-12-28
+
+### Added
+
+- `thriller-direction` — new skill (58 skills): directing
+  suspense and thriller scenes in any film, genre, platform,
+  or model, live, generated, or hybrid, as the suspense
+  layer over story-structure's arc and horror-direction's
+  dread. One rule — suspense is a gap between what the
+  audience knows, what the character knows, and what is
+  about to happen: direct that gap on purpose, close it
+  only at a cost, and no shot is worth a performer genuinely
+  endangered, a real weapon handled casually, or a twist
+  bought by lying to the audience. Earn the tension: every
+  sequence given a one-sentence story job — question, cost,
+  choice, turn, release — with escalation by kind, doubt to
+  danger to deadline to cost. The suspense lock written
+  before the shot list: central question in plain words,
+  wants stated as behaviour, a readable clock, world rules,
+  exclusions, and the ending's promise. Information control
+  as the main instrument: a knowledge ledger per sequence —
+  audience knows, character knows, truth is — with
+  audience-ahead dread, character-ahead mystery, both-behind
+  investigation, false belief honestly held, one new fact
+  at a time, and withholding that pays interest and settles
+  on time. Escalation as narrowing, not just quickening:
+  options closing, cost rising, time compressing, proximity
+  closing, ratchets that cannot be undone, quiet as a rung,
+  false relief rationed. Reveals fair, planted plainly in
+  another meaning, recontextualising rather than
+  contradicting, and changing behaviour within a beat.
+  Chase and set-piece geography taught before it is needed:
+  screen direction as a contract, distance as the dial,
+  obstacles with logic, stillness inside motion, safety as
+  geography. Sound and light building dread without horror
+  gore: ordinary sound slightly wrong, silence with a
+  floor, off-screen sound, music that argues instead of
+  announcing, darkness that reads, implication over injury.
+  Performance as restraint under a task, small tells
+  escalating with the ledger, consistent lying signatures,
+  smart characters making hard choices. Safety, honesty,
+  and care written before the scare: named stop authority,
+  inert prop weapons, consent for touch and restraint,
+  children and animals never actually frightened, method
+  shown at story level only and never as a manual for harm
+  — a working method, not medical, psychological,
+  safeguarding, or legal advice. Source chosen per sequence
+  — real performers, staged, practical, generated, or
+  implied — with written fallbacks. Continuity across
+  clips: knowledge, evidence, clock, proximity, and
+  performance state held at every join. Generated thriller
+  checked frame by frame for knowledge leaking into
+  performance, evidence changing identity, invented text
+  carrying plot, rearranging geography, multiplying
+  people, hands and contact corruption, early emotion, and
+  freshness reset, with safe alternatives when a shot keeps
+  failing. Format fit, failure table, and pass/fail QC.
+  Ships with a thriller plan template.
+
 ## [0.53.0] - 2026-12-27
 
 ### Added
