@@ -3,6 +3,96 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.60.0] - 2026-12-29
+
+### Added
+
+- `war-direction` — new skill (64 skills): directing war
+  and battle scenes in any film, genre, platform, or
+  model, live, generated, or hybrid, as the war layer over
+  story-structure's arc, distinct from thriller-direction's
+  forward suspense, crime-direction's individual act and
+  accounting, sports-direction's agreed-rules contest, and
+  stunt-action-design's shot-by-shot dangerous action —
+  this skill owns the ground, the units on it, and the
+  cost of holding or losing it. One rule — war is
+  organised violence with a map, a roster, and a bill: the
+  audience must always be able to say where the objective
+  is, whose ground this is, what each side is trying to
+  do, and what the last exchange cost, and no shot is
+  worth a performer genuinely endangered, a real weapon
+  handled casually, suffering dressed up as spectacle, or
+  a victory bought by reinforcements, ammunition,
+  information, or courage the film never established. Earn
+  the battle: every sequence given a one-sentence story
+  job — mobilise or refuse, advance, hold, endure, decide,
+  withdraw, surrender, or return — with escalation by
+  kind, threatened to engaged to committed past easy
+  withdrawal to a choice about people that cannot be
+  taken back. The war lock written before the shot list:
+  premise in plain words, senior mode, moral contract,
+  forces as working systems with supply, medical, signals,
+  and transport, what force cannot settle, exclusions, and
+  the ending's promise. Modes directed as promises:
+  frontline competence under fire, siege endurance inside
+  shrinking margins, resistance and occupation on one
+  street, command at a distance from its cost, home
+  front, aftermath and return, comic war, and real wars
+  left to documentary truth claims. People with standing:
+  soldiers as people with a job, civilians never fleeing
+  wallpaper, the other side with logic not horns,
+  commanders paying in responsibility, medics, engineers,
+  signallers, cooks, and drivers carrying the war too, no
+  stereotype as shorthand, children and the vulnerable
+  protected in story and production. Battle geography the
+  audience can follow: map taught in calm use before it is
+  spent, one pointable objective, lines, sides, and screen
+  direction as contract, scale measured in time and
+  distance, terrain voting for both sides, ground
+  remembering damage. Units, orders, and supply as a
+  ledger that adds up: roster line per unit, strength
+  changing only on screen or by accounted report, orders
+  with source, route, and delay, supply as enough, short,
+  or gone, equipment keeping its physics, method at story
+  level only, never a manual. Point of view chosen per
+  sequence — soldier's ground, commander's map, civilian's
+  street, the other side's hour, witness and record — with
+  knowledge state tracked so surprise comes from planted
+  ignorance. Escalation by commitment and consequence with
+  every exchange priced, fatigue, fear, and grief
+  accumulating, the climax a decision rather than a
+  volume, aftermath given its time. Chaos composed in
+  readable beats with anchors and tracked faces, violence
+  brief, costly, and consequential, weapons as objects
+  with rules, animals given animal truth. Places locked
+  as state, uniforms and insignia cleared or clearly
+  invented, wear and damage accumulating, the town
+  remembering; sound as information with composed chaos,
+  camera behaviour costed, light with a source, music
+  entering after the choice. Safety, honesty, and care:
+  nobody genuinely endangered, prop weapons inert and
+  controlled under the safety plan with named stop
+  authority, children, animals, and bystanders protected,
+  staged fighting never mistaken for real, real people,
+  units, and wars handled honestly with invention
+  labelled, veterans and affected communities consulted
+  where claimed — a working method, not military, legal,
+  or safety advice. Source chosen per sequence — real,
+  staged, practical, generated, or implied — with a
+  credit-saving generation order: lock in words, cheap
+  reference stills approved, hardest interaction tested
+  short, reusable plates, ordinary coverage, expensive
+  spectacle last. Continuity across clips: ground, unit,
+  supply, body, civilian, knowledge, and design state held
+  at every join. Generated war checked frame by frame for
+  extra and merging limbs, morphing weapons, crowd
+  duplication, uniform and identity drift, gibberish
+  authority text, moving geography, vehicle morphing,
+  freshness reset, early emotion, and method creep, with
+  safe alternatives when a shot keeps failing. Format fit,
+  failure table, and pass/fail QC. Ships with a war plan
+  template.
+
 ## [0.59.0] - 2026-12-29
 
 ### Added
