@@ -3,6 +3,172 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.59.0] - 2026-12-29
+
+### Added
+
+- `crime-direction` — new skill (63 skills): directing crime
+  scenes in any film, genre, platform, or model, live,
+  generated, or hybrid, as the crime layer over
+  story-structure's arc, distinct from thriller-direction's
+  forward suspense and mystery-direction's backward-looking
+  puzzle — this skill owns the act, the evidence it leaves,
+  and the accounting that follows. One rule — crime is a debt
+  the film must settle: every act leaves evidence, a witness,
+  or a wound, the people harmed are people and not props, the
+  law and the street both have memories, and no shot is worth
+  a performer genuinely endangered, a real weapon handled
+  casually, harm dressed up as style, or a climax bought by
+  evidence, a confession, or a rescue the film never
+  established. Earn the crime: every sequence given a one-
+  sentence story job — commit or refuse, discover,
+  investigate, apply pressure, confront the choice, settle or
+  fail to — with escalation by kind, tempting to costly to
+  dangerous to a choice that cannot be taken back. The crime
+  lock written before the shot list: premise in plain words,
+  senior mode, moral contract, institutions as working systems
+  with budgets, shifts, rules, and blind spots, what the crime
+  cannot solve, exclusions, and the ending's promise. Modes
+  directed as promises: procedure's disciplined work, the
+  heist's plan meeting the world, noir's compromised choices,
+  organised crime's loyalty machine, courtroom aftermath,
+  comic caper, and true crime left to documentary truth
+  claims. Moral stakes and people: victims with standing,
+  offenders with logic not excuses, investigators and
+  community paying their share, no stereotype as shorthand,
+  charm audited, children and the vulnerable protected in
+  story and production. Evidence as state: a ledger per item,
+  chain of handling shown in ordinary work, fair clues, priced
+  absence, technology with angles, access, delay, and blind
+  spots, money and documents keeping their physics, error and
+  contamination paid for and never reset. Interrogation and
+  negotiation directed as rooms: geography taught before it is
+  spent, rights and rules real for heroes first, pressure
+  without cruelty as style, tells planted in behaviour,
+  bargain terms the audience can repeat, every questioning
+  scene ending in a state change. Chase, escape, and
+  surveillance on taught geography: screen direction as
+  contract, bodies and vehicles keeping their costs, watchers
+  with limits, thresholds priced, chases ending in a changed
+  state rather than a stop. Tension without glamour:
+  competence, endurance, and mercy admired, cruelty and
+  humiliation audited, violence brief, costly, and
+  consequential with aftermath given its time, method at story
+  level only, never a manual, crime wealth shown with its
+  upkeep, institutions failing and succeeding in specific
+  planted ways. Places locked as state, uniforms and insignia
+  cleared or clearly invented, clothes telling the economics,
+  wear accumulating, the street remembering; sound as
+  information, camera behaviour costed, light with a source
+  and a cost, music entering after the choice. Safety,
+  honesty, and care: nobody genuinely endangered, prop weapons
+  inert and controlled under the safety plan with named stop
+  authority, children, animals, and bystanders protected,
+  staged crime never mistaken for real, real people and cases
+  handled honestly, the unconvicted never presented as guilty,
+  speculation labelled, likeness and voice consented and
+  cleared — a working method, not legal, policing, or safety
+  advice. Source chosen per sequence — real, staged,
+  practical, generated, or implied — with a credit-saving
+  generation order: lock in words, cheap reference stills
+  approved, hardest interaction tested short, reusable plates,
+  ordinary coverage, expensive spectacle last. Continuity
+  across clips: evidence, place, geography, body, money,
+  institution, and knowledge state held at every join.
+  Generated crime checked frame by frame for morphing
+  evidence, gibberish authority text, identity drift, moving
+  geography, multiplying people, freshness reset, early
+  emotion, and method creep, with safe alternatives when a
+  shot keeps failing. Format fit, failure table, and pass/fail
+  QC. Ships with a crime plan template.
+
+## [0.58.0] - 2026-12-29
+
+### Added
+
+- `fantasy-direction` — new skill (62 skills): directing
+  fantasy scenes in any film, genre, platform, or model,
+  live, generated, or hybrid, as the wonder layer over
+  story-structure's arc, distinct from sci-fi-direction's
+  invented technology, western-direction's frontier
+  grammar, horror-direction's dread, and
+  mystery-direction's backward-looking puzzle — this skill
+  owns whether the magic behaves the same way twice. One
+  rule — fantasy is wonder with a price list: the film may
+  invent any magic it can state, but once stated, the rule
+  binds the heroes exactly as it binds everyone else, every
+  power has a cost, a limit, and a way it fails, and no
+  spectacle is worth a performer or animal genuinely
+  endangered, a real people's beliefs worn as costume, or
+  a climax bought by a spell, creature, or object the film
+  never established. Earn the wonder: every sequence given
+  a one-sentence story job — cross the threshold,
+  demonstrate the rule, pay the cost, deepen the world,
+  confront the choice, return or fail to — with escalation
+  by kind, unfamiliar to costly to dangerous to a choice
+  that cannot be taken back. The fantasy lock written
+  before the shot list: premise in plain words, wonder
+  budget, a contract per power (does, cannot, costs, takes,
+  fails), the world's rules of distance, season, death,
+  debt, names, and thresholds, the society the rules built,
+  exclusions, and the ending's promise. Magic taught in
+  ordinary use before it is spent, limits binding the
+  heroes first, failure planted fairly, upkeep and scarcity
+  as world-building, power with an address, new power
+  introduced like a character. Quest structure as a road
+  that charges rent: want and need travelling together,
+  each stage testing a different rule, the company cast by
+  friction, trials priced not decorated, the map taught
+  before it is spent, distance as shown time, the return
+  directed. Places and creatures locked as state:
+  silhouette first, materials telling the economics, colour
+  and light with sources, creature locks (size, anatomy,
+  gait, voice, distinguishing mark) and place locks
+  (layout, landmarks, sides, thresholds), peoples differing
+  in logic rather than costume, wear accumulating, eras
+  evolving on purpose. Scale measured against humans, the
+  vast kept vast, weather and season obeying the lock,
+  screen direction held, thresholds directed as beats.
+  People with wants beyond the quest, competence in the
+  hands, thinking creatures with wants, limits, and
+  standing, animal creatures with animal truth, antagonists
+  with a logic the world explains. Wonder versus
+  exposition: rules shown working and explained only as far
+  as the scene needs, exposition smuggled in use, the
+  newcomer acting rather than receiving lectures, some
+  doors left closed, names earned, wonder held in
+  stillness, prophecy, curse, and riddle wording locked and
+  paid exactly as written. Plates and interaction planned
+  before the day: clean plates, references, contact and
+  eyelines, practical anchors where hands go, camera
+  behaviour costed, previs for the expensive shots, written
+  fallbacks; sound with a consistent voice per power and
+  creature, atmosphere as information, light with a source
+  and a cost, music entering after the choice. Safety,
+  honesty, and care: nobody genuinely endangered, costumes
+  and armour planned as safety equipment, prop weapons
+  inert and controlled under the safety plan with named
+  stop authority, children and animals protected, real
+  beliefs never costumes, folklore and history claims
+  checked or labelled invention, likeness and voice
+  consented and cleared, method at story level only, never
+  a manual — a working method, not historical, religious,
+  legal, or safety advice. Source chosen per sequence —
+  real, staged, practical, generated, or implied — with a
+  credit-saving generation order: lock in words, cheap
+  reference stills approved, hardest interaction tested
+  short, reusable plates, ordinary coverage, expensive
+  spectacle last. Continuity across clips: rule, creature,
+  place, geography, body, society, and knowledge state held
+  at every join. Generated fantasy checked frame by frame
+  for morphing props and costumes, inconsistent magic
+  effects, gibberish text on scrolls, maps, and signs,
+  creature anatomy drift, scale drift, corrupting bodies,
+  multiplying people and creatures, rearranging geography,
+  freshness reset, and early emotion, with safe alternatives
+  when a shot keeps failing. Format fit, failure table, and
+  pass/fail QC. Ships with a fantasy plan template.
+
 ## [0.57.0] - 2026-12-28
 
 ### Added

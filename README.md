@@ -6,11 +6,11 @@ Most AI film work wastes credits on preventable failures: the character changes 
 
 ## What is inside
 
-61 skills, each one folder with clear instructions and a plan template:
+63 skills, each one folder with clear instructions and a plan template:
 
 - **credit-saver** — plan first, approve cheap stills, generate once
 - **continuity-supervisor** — same subject, wardrobe, light and motion across clips
-- **script-doctor**, **camera**, **lighting**, **editing**, and genre direction from documentary and horror to comedy, romance, thriller, mystery, western and sci-fi
+- **script-doctor**, **camera**, **lighting**, **editing**, and genre direction from documentary and horror to comedy, romance, thriller, mystery, crime, western, sci-fi and fantasy
 
 Every skill is universal: any film, any genre, any model.
 
