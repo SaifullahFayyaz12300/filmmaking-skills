@@ -3,6 +3,95 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.61.0] - 2026-12-29
+
+### Added
+
+- `travel-direction` — new skill (65 skills): directing
+  travel and journey scenes in any film, genre, platform,
+  or model, live, generated, or hybrid, as the travel
+  layer over story-structure's arc, distinct from
+  documentary-direction's truth claims and
+  location-scouting's choice of place — this skill owns
+  the route, the ledgers, what each place does to the
+  traveller, and whether arrival means more than stopping.
+  One rule — a journey is a change of place that must
+  produce a change of state: the audience must always be
+  able to say where the traveller is, where they are
+  trying to get to, what stands between, and what the
+  last stretch cost, and no shot is worth a performer
+  genuinely endangered on a road, cliff, or water, a real
+  community used as decoration, a sacred or private place
+  entered for flavour, or an arrival bought by a shortcut,
+  vehicle, helper, or knowledge the film never established.
+  Earn the journey: every sequence given a one-sentence
+  story job — depart, cross, endure, meet, arrive, or
+  return — with escalation by kind, comfortable to
+  unfamiliar to dependent on strangers to committed past
+  easy turning back to a choice about people that cannot
+  be taken back. The travel lock written before the shot
+  list: premise in plain words, senior mode, the
+  traveller's lack, what the destination promises and
+  cannot give, the route as a system with limits on
+  transport, money, documents, language, weather, and
+  daylight, exclusions, and the ending's promise. Modes
+  directed as promises: quest, road and drift, migration,
+  exile, and return, pilgrimage, tour and visit, commute
+  and working route, escape and pursuit, comic travel,
+  and invented-world travel whose rules bind the heroes
+  first. Journey structure: departure costing something
+  visible, transit built from changes of state rather than
+  changes of backdrop, waiting that pressures a decision,
+  arrival staged as an event and answering the departure,
+  return showing a changed traveller on the same road.
+  Place as character, with a job, a rule learned in
+  ordinary use, a keeper, a memory, and a refusal,
+  introduced in use rather than display and locked as
+  state. Route geography the audience can follow: map
+  taught in calm use before it is spent, one pointable
+  objective per leg, screen direction as contract, scale
+  measured in time and cost, thresholds marked, terrain
+  voting for everyone, getting lost legibly, and a route
+  ledger beside the shot list. Transport as a scene
+  partner with physics and state — fuel, fare, repairs,
+  paperwork, the work of loading and waiting, inside and
+  outside agreeing, speed as a story choice, breakdowns
+  as plot, animals and feet given their limits. Local
+  detail without stereotype: detail from work and routine
+  rather than festival alone, people with standing and
+  wants of their own, language handled honestly with the
+  understanding line held, faith and custom shown as
+  practice with privacy respected, no single-story places,
+  the traveller as the strange one, research and
+  consultation where real peoples and routes are claimed.
+  Weather and light tracked across locations: sun against
+  the hour and direction of travel, weather as a system
+  with a cause, climate on the body, interior light logic,
+  night as a different country. Sound of place locked per
+  location — bed, signals, silences — with arrival by ear,
+  transport keeping its voice, and music entering after
+  the place has spoken. The postcard montage refused:
+  travelling coverage that carries state, landmarks spent
+  rather than collected, faces in place, compression by
+  state change, and the mute-the-music test. Permits,
+  consent, and safety real for the actual route, places
+  left as found or better, packaging honest about staged,
+  generated, or composite journeys — a working method, not
+  legal or safety advice. Source chosen per sequence —
+  real, staged, generated, or implied — with a
+  credit-saving generation order: lock in words, cheap
+  reference stills approved, hardest interaction tested
+  short, reusable plates, ordinary coverage, expensive
+  spectacle last. Continuity across clips: route, ledger,
+  body, vehicle, company, place, and knowledge state held
+  at every join. Generated travel checked frame by frame
+  for moving geography, vehicle morphing, crowd
+  duplication and costume drift, gibberish signage, sun
+  and season reset, freshness reset, postcard creep, and
+  early emotion, with safe alternatives when a shot keeps
+  failing. Format fit, failure table, and pass/fail QC.
+  Ships with a travel plan template.
+
 ## [0.60.0] - 2026-12-29
 
 ### Added
