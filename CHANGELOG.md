@@ -3,6 +3,107 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.64.0] - 2026-12-30
+
+### Added
+
+- `musical-direction` — new skill (68 skills): directing musicals in any
+  film, genre, platform, or model, live, generated, or hybrid, as the
+  musical layer over story-structure's arc, distinct from music-
+  supervision's choosing, licensing, and placing music, music-video-
+  beat's cutting picture to a locked track's beat grid, and dance-
+  direction's bodies on a shared count and formations readable from the
+  lens — this skill owns the song as a story turn and the contract that
+  lets people sing. One rule — a song is a story turn, not decoration:
+  every number must change something the audience can name, a decision
+  made, a want admitted, a lie exposed, a relationship altered, a world
+  revealed, a price understood, and no number is worth a performer
+  genuinely endangered, a voice pushed past safe effort, a child worked
+  like an adult professional, a real singer's voice or likeness borrowed
+  without consent, or a tune, lyric, or arrangement used on the hope
+  that nobody will ask.
+  Earn the song: every number given a one-sentence story job — reveal,
+  decide, persuade, build the world, compress, release, or reframe —
+  with escalation by kind, a want sung privately to sung where it can be
+  heard to sung against opposition to sung at a price to sung by a
+  person the want has changed, decoration refused except in small
+  deliberate doses, and a cut test at every draft: remove the number and
+  read the scenes either side. The musical lock written before the song
+  list: premise in plain words, the contract for why people sing and how
+  the first number teaches it, senior mode, voice policy, music source
+  policy, number map with reprises marked, exclusions, and the ending's
+  promise. Modes directed as promises: integrated book, sung-through,
+  jukebox, performance, animated, biographical and catalogue, one-
+  number, comic and parody, and short-form, with the senior mode named
+  when they conflict.
+  Number types directed by job, each audited for its characteristic
+  failure: opening teaching contract, world, and want; I-want specific
+  enough for the ending to answer; charm priced so it cannot launder
+  behaviour; love duet as negotiation in harmony or counterpoint;
+  antagonist given the best argument sung temptingly; production scale
+  that turns, the crowd as society with allegiances; decision number
+  choosing at full price; lament given form and duration; reprise
+  returning with changed singer, lyric, context, or cost, never
+  nostalgia alone; finale settling only what the book repaired;
+  underscore and silence rationed so numbers punctuate. Book-to-song
+  thresholds directed as the fragile seconds they are: trigger in the
+  scene, first sung line continuing the spoken thought, other
+  characters' awareness decided and kept, the world changing by rules,
+  exit into a changed scene, applause, silence, and interruption spent
+  knowingly. Lyrics as dialogue carrying fact as well as feeling,
+  intelligible first time at real playback, character voice surviving
+  rhyme, verses advancing and choruses committing, the book protecting
+  the songs, and a lyric ledger kept beside the script.
+  Choreography for camera serving the turn — who moves first, joins,
+  refuses, or stays still as plot, formations designed for the lens and
+  the platform's frame, singing and dancing sharing one breath budget,
+  ensemble as society with subgroups and one dissenting body. Voice and
+  lip-sync held as continuity: one character, one singing voice
+  belonging to the speaking voice, casting for range and stamina,
+  dubbing and doubling credited, paid, and consented, playback and guide
+  vocal locked before the take or generation, mouths checked at phrase
+  joins, synthesised and cloned voices consented in writing and
+  disclosed, children's voices protected by limits and honesty.
+  Composition, arrangement, and architecture: motifs as promises
+  assigned sparingly and paid off, key, tempo, and metre as character,
+  orchestration following the contract, underscore knowing when to stop,
+  reprise architecture planned in the lock and protected in the edit,
+  demo locked before choreography, staging, or generation spend against
+  it.
+  Rehearsal as scene work — turn, lyric facts, movement at increasing
+  speed, camera geography — with vocal health and physical safety
+  planned like any other safety cover, named stop authority, children
+  and older performers given limits written for them, intimacy and
+  costume consented, ensemble welfare protected, covers and swings
+  planned before the day. Rights, clearance, and generated-music
+  caution: a song as several layered rights — composition, lyric,
+  arrangement, recording — cleared for the actual media, territories,
+  and term; jukebox and catalogue choices cleared early with replacement
+  briefs; public domain verified exactly; generated music checked
+  against the songs it resembles, tool terms and prompts on file,
+  disclosure made, never presented as a human performance or a cleared
+  catalogue song; style imitation kept within limits; choreography and
+  staging original or cleared; credits complete in film and metadata.
+  Accessibility and localisation: captions carrying the lyric,
+  description respecting the number, dubbed and subtitled versions
+  keeping facts, rhyme pressure, and the turn, loudness and clarity
+  checked at real playback.
+  Source chosen per number — real performance, staged, generated, or
+  implied — with a credit-saving generation order: lock in words, track
+  and guide vocal locked, cheap reference stills approved per place,
+  costume, and face, hardest interaction tested short, reusable plates
+  redressed by hour and occasion, ordinary coverage, expensive spectacle
+  last with fallbacks ready, and lettering kept out of generated range.
+  Continuity of want, lyric, voice, body, ensemble, place, object, and
+  relationship state held at every join. Generated musicals checked
+  frame by frame with the track playing for mouths that do not sing the
+  lyric, voice without a body, instruments that do not play,
+  choreography soup, identity drift in the chorus, borrowed likeness and
+  voice, familiar tunes in new clothes, gibberish text, emotion before
+  the turn, and geography swallowed by spectacle, with safe alternatives
+  when a shot keeps failing. Format fit, failure table, and pass/fail
+  QC. Ships with a musical plan template.
+
 ## [0.63.0] - 2026-12-30
 
 ### Added
