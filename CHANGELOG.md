@@ -3,6 +3,222 @@
 All notable changes to filmmaking-skills are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.63.0] - 2026-12-30
+
+### Added
+
+- `noir-direction` — new skill (67 skills): directing noir
+  and neo-noir in any film, genre, platform, or model,
+  live, generated, or hybrid, as the noir layer over
+  story-structure's arc, distinct from crime-direction's
+  procedure and evidence, thriller-direction's forward
+  suspense, and mystery-direction's backward puzzle — this
+  skill owns temptation, compromise, and what walking
+  toward the act does to a person who knows better. One
+  rule — noir is not darkness as decoration; it is a
+  person choosing, with open eyes, the thing that will
+  cost them: the audience must always be able to say what
+  was offered, why it tempted this person in particular,
+  what line was crossed and when, who else is paying, and
+  what the city, the job, or the system gains from the
+  choice, and no shot is worth a performer genuinely
+  endangered, harm or addiction dressed as style, a person
+  reduced to a fatal decoration, or an ending bought by a
+  rescue, a confession, or a sudden conscience the film
+  never planted.
+  Earn the darkness: every sequence given a one-sentence
+  story job — offer, bite, dig, trap, reckon, or pay —
+  with escalation by kind, a private weakness to an offer
+  that fits it exactly to a small compromise defended as
+  harmless to a second compromise made to protect the
+  first to the discovery that the system was counting on
+  all of it, and atmosphere refused except in small
+  deliberate doses. The noir lock written before the shot
+  list: premise in plain words, the specific weakness,
+  senior mode, the line, the fatalism setting, the fatal
+  figure, the system's one rule, exclusions, and the
+  ending's promise. Modes directed as promises: classic
+  detective, neo-noir, fatal-figure centred, heist gone
+  wrong, daylight and suburban, rural and small-town,
+  future and science-fiction, melodrama, and comic noir
+  with the bill kept real.
+  Moral ambiguity priced rather than foggy — unsure whom
+  to forgive, never unsure what happened: a code shown
+  working before it breaks, two true things at once, the
+  lesser evil priced, victims with standing and an
+  ordinary day, benefits of dirty acts shown landing, and
+  corruption with a payroll of people who sign, look away,
+  or would lose their jobs for honesty. The fatal figure
+  without cliché harm: a want that is not the protagonist,
+  a trap of their own, desire directed through attention
+  and shared risk rather than displayed by costume,
+  allowed to be right, an ending that belongs to them
+  rather than death as punishment for wanting things, and
+  the same rules for every gender and age.
+  The city as system — city, town, company, precinct,
+  family, or ship — with one rule proved repeatedly at
+  rising cost, districts with prices, institutions with
+  routines, weather as pressure that changes what
+  characters can do, the machine given tired human faces,
+  and escape routes priced so staying is a choice.
+  Investigation as digging rather than procedure: the
+  client lies first, each answer raises the price as well
+  as adding a fact, interviews directed as negotiations
+  and trades, the investigator implicated by the midpoint,
+  false solutions that feel good, the last fact reframing
+  earlier choices rather than merely surprising, and a
+  knowledge ledger kept beside the script.
+  Voiceover and confession given a listener, a motive, and
+  a specific unreliability, never narrating over a scene
+  the audience needs; dialogue as fencing where every
+  exchange changes what the speakers owe each other,
+  wisecracks as armour that cracks once in private, and
+  silence rationed so it can be heard. Shadow and low-key
+  light as story: every shadow with a source and a reason,
+  faces readable where intention lives and tested at phone
+  size, bright scenes so darkness means something, neon
+  with a landlord, costume as biography with wear
+  accumulating, and a camera that corners as choices
+  narrow.
+  Fatalism versus agency set in the lock — the trap was
+  real and so was the hand that walked into it — with the
+  ending's bill recognisable as the first offer grown up,
+  survival itself as a cost, redemption bought in the same
+  currency as the betrayal, and the system continuing in
+  one honest shot. Sound signatures locked per recurring
+  place, music entering after the choice rather than
+  before it, rooms with ears, and objects that testify
+  tracked in their own ledger. Safety, honesty, and care:
+  violence brief and consequential, addiction without
+  glamour or instruction, intimacy consented and
+  purposeful, real people, cases, and communities handled
+  honestly with speculation labelled, and despair plain.
+  Source chosen per sequence — real, staged, generated,
+  or implied — with a credit-saving generation order: lock
+  in words, cheap reference stills approved per place and
+  face, hardest interaction tested short, reusable plates
+  redressed by hour and weather, ordinary coverage,
+  expensive spectacle last with fallbacks ready, and
+  lettering kept out of generated range. Continuity of
+  compromise, knowledge, debt, body, place, object,
+  relationship, and weather-and-hour state held at every
+  join. Generated noir checked frame by frame for fake
+  neon, unreadable shadow, costume cliché, rain that
+  resets, identity drift in the dark, gibberish authority
+  text, early doom, borrowed likeness, and atmosphere
+  swallowing geography, with safe alternatives when a shot
+  keeps failing. Format fit, failure table, and pass/fail
+  QC. Ships with a noir plan template.
+
+## [0.62.0] - 2026-12-30
+
+### Added
+
+- `biographical-direction` — new skill (66 skills): directing
+  biographical and life-story films in any film, genre,
+  platform, or model, live, generated, or hybrid, as the life-
+  story layer over story-structure's arc, distinct from
+  documentary-direction's evidence claims and legal-
+  clearance's rights work — this skill owns which slice of a
+  life is told, what the film claims is true, what it has
+  invented, whose permission and privacy are touched, and
+  whether the person on screen is a human being or a statue
+  with a famous name. One rule — a life is not a list of
+  events and fame is not a story: the audience must always be
+  able to say whose life this is, what question the film is
+  asking about that life, what the person wants in the scene
+  in front of them, what the last choice cost, and what the
+  film is claiming really happened, and no shot is worth a
+  living person harmed by a claim the film cannot support, a
+  private grief mined for decoration, a family or community
+  used as scenery, or a dead person's face and voice made to
+  say things they never said without that invention being
+  owned plainly.
+  Earn the life: every sequence given a one-sentence story job
+  — form, strive, belong, break, reckon, or leave — with
+  escalation by kind, private want to public test to success
+  that changes the terms to a cost billed to someone else to a
+  choice between the story the person tells about themselves
+  and the truth other people lived, and résumé refused except
+  in small deliberate doses. The biographical lock written
+  before the shot list: premise in plain words, the question,
+  senior mode, claim level, the person's lack, public self and
+  private self, exclusions, and the ending's promise. Modes
+  directed as promises: cradle to grave, defining chapter,
+  portrait mosaic, dual timeline, witness and ensemble, rise
+  fall and return, work and craft, family and community life,
+  and openly fictionalized work labelled honestly.
+  Research as bookkeeping: a source ledger of primary,
+  witness, and secondary sources, disputed points written as
+  disagreement, unknowns named before anything is invented
+  into them, every load-bearing beat tagged documented,
+  inferred, compressed, or invented, and a true timeline kept
+  even when the film tells the story out of order, so ages,
+  deaths, works, and presence stay arithmetically possible.
+  Truth versus dramatization as a claim ladder — documentary
+  evidence, dramatized true story, inspired by, fictionalized
+  or composite — held by film, trailer, poster, and publicity
+  alike, with compression, composite characters, invented
+  dialogue, timeline shifts, private moments, and inner life
+  each carrying a duty, and none of them allowed to move
+  blame, manufacture causation, or put an unsupported public
+  confession into a real mouth.
+  Consent, rights, and privacy handled with caution rather
+  than paperwork — a working method, not legal advice, with
+  legal-clearance owning clearance: living subject agreement
+  and what it does not buy, refusal raising the bar, estates
+  and families treated as lenders of borrowed things, third
+  parties given the same care as the subject, minors and
+  vulnerable people protected, works and archives cleared or
+  designed around early, likeness, voice, and generated
+  resurrection only with permissions and labelling,
+  communities researched, consulted, and credited, and a
+  consent and rights log with a written fallback for every
+  scene depending on a pending permission.
+  Life-story structure built from choices, not milestones:
+  formation without determinism, the want against the need,
+  the seam between public and private self, turning points as
+  decisions under pressure, relationships as ledgers of given,
+  owed, promised, and broken, work shown as action with
+  collaborators credited in the story rather than only in the
+  credits, cost billed honestly, late reckoning that does not
+  look away, and an ending on what continues rather than only
+  on the death. The people around the subject given standing,
+  wants, competence, and a case — family not props, rivals not
+  caricatures, community as a place with rules, the crowd
+  inside the film changing across a lifetime.
+  Period detail directed as a specific year, place, class,
+  faith, trade, and income rather than a filter: an
+  anachronism ledger per era, money and work, language and
+  forms of address, manners and permission, media of the age
+  at its own speed, wear and repair, and no nostalgia varnish.
+  Aging and performance continuity across decades: casting
+  across ages by physical logic, mannerism rather than
+  impersonation, voice and body state locked per era,
+  generated identity held without drifting into a relative or
+  a generic famous face, and real photographs and archive
+  placed deliberately and labelled where the claim level
+  requires it. Private life, illness, addiction, faith, and
+  grief passing a necessity test, directed with dignity, no
+  how-to and no glamour, death directed plainly, and audience
+  care planned.
+  Motif objects, a place returned to, and a sound signature
+  rationed across decades so a lifetime has anchors. Source
+  chosen per sequence — real, staged, generated, or implied —
+  with a credit-saving generation order: lock in words, cheap
+  reference stills approved per era and age, hardest
+  interaction tested short, reusable plates redressed by
+  decade, ordinary coverage, expensive spectacle last with
+  fallbacks ready, and lettering kept out of generated range.
+  Continuity of identity, era, body, relationship, work,
+  object, knowledge, and claim state held at every join.
+  Generated biography checked frame by frame for identity
+  drift, era soup, crowd duplication, gibberish authority
+  text, freshness reset, statue acting, early emotion, and
+  borrowed likeness, with safe alternatives when a shot keeps
+  failing. Format fit, failure table, and pass/fail QC. Ships
+  with a biographical plan template.
+
 ## [0.61.0] - 2026-12-29
 
 ### Added
